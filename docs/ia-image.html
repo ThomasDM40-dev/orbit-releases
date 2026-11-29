@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IA pour l&#x27;image — Orbit</title>
 <link rel="icon" href="logos/orbit.png">
-<link rel="stylesheet" href="style.css?v=1795524430">
+<link rel="stylesheet" href="style.css?v=1795975948">
 </head>
 <body>
 <a class="skip" href="#content">Aller au contenu</a>
@@ -87,15 +87,31 @@ prompt, voir les logs, supprimer. <strong>Ajouter à la file d'attente</strong> 
 </ol>
 <p>Le <strong>Moteur</strong> se choisit au-dessus des outils :</p>
 <ul>
-<li><strong>FLUX Klein</strong> : comprend toute la scène, travaille sur l'image entière jusqu'à 1920 pixels ; carte NVIDIA et
-  moteur de <a href="ia-video-3d.html#paint-a-plate">Paint a plate</a>. Utilisé pour remplacer (l'effacement passe toujours
-  par LaMa, plus fiable) ;</li>
+<li><strong>FLUX Klein</strong> : le même moteur que la <a href="#barre-orbit-x-photoshop">barre Photoshop</a>. Seule la zone autour de
+  la sélection est recalculée, le reste de la photo reste identique au pixel. L'objet part en entier avec son
+  ombre et son reflet ; « derrière la théière », « devant la tasse » ou « remplace la tasse par une bougie » sont
+  compris ; l'ajout prend le flou de son plan (profondeur de champ), les tons et le grain de la photo. Chaque
+  génération donne <strong>3 variantes</strong> : choisissez avec les flèches <strong>‹ ›</strong>. Carte NVIDIA et moteur de
+  <a href="ia-video-3d.html#paint-a-plate">Paint a plate</a> ;</li>
 <li><strong>Standard</strong> : LaMa pour effacer, Stable Diffusion pour générer, avec trois niveaux : <strong>Rapide</strong> (PC modeste),
   <strong>Qualité</strong> (PC puissant) et <strong>SDXL HQ</strong> (carte NVIDIA, environ 6,5 Go la première fois).</li>
 </ul>
 <blockquote>
 <p>Pour remplacer un fond, sélectionnez le <strong>fond</strong>, pas le personnage : seule la zone sélectionnée change.</p>
 </blockquote>
+<h3 id="agrandir">Agrandir</h3>
+<p>Sans rien sélectionner, la section <strong>Agrandir</strong> agrandit toute la photo :</p>
+<ul>
+<li><strong>Étendre le cadre</strong> (<strong>+25 %</strong>, <strong>16:9</strong>, <strong>4:3</strong>, <strong>1:1</strong>, <strong>9:16</strong>) : le cadre s'agrandit et l'IA invente la
+  suite de la scène dans les marges (ciel, sol, décor), en 3 variantes. Demande FLUX Klein ;</li>
+<li><strong>Résolution ×2 / ×4</strong> : augmente la définition avec l'IA (Real-ESRGAN, téléchargé la première fois).</li>
+</ul>
+<h3 id="barre-orbit--photoshop">Barre Orbit × Photoshop</h3>
+<p>Dans Photoshop (toutes les versions installées, même plusieurs côte à côte), sélectionnez une zone : la barre
+d'Orbit apparaît sous la sélection, comme celle d'Adobe. <strong>Remplissage génératif</strong>, <strong>Supprimer</strong> et
+<strong>Agrandir</strong> y utilisent exactement le même moteur que la Gomme magique ; le résultat arrive comme un calque
+masqué (une seule étape d'historique, Ctrl+Z l'annule). Activez-la dans <strong>Paramètres › API &amp; intégrations ›
+Barre Photoshop</strong> ; masquez la barre d'Adobe dans <strong>Fenêtre › Barre des tâches contextuelle</strong>.</p>
 <h2 id="détourage-ia">Détourage IA</h2>
 <p>Retire l'arrière-plan d'une vidéo, sans fond vert.</p>
 <figure><a href="images/matting.jpg"><img alt="Le Détourage IA" src="images/matting.jpg" loading="lazy"></a><figcaption>Le Détourage IA</figcaption></figure>
@@ -140,11 +156,11 @@ prompt, voir les logs, supprimer. <strong>Ajouter à la file d'attente</strong> 
 </div>
 <footer class="foot">
   <span><img src="logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v0.86.1</span>
+  <span>v0.93.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Les noms et logos cités (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) appartiennent à leurs propriétaires ; ils désignent ici des sites et des logiciels compatibles.</small>
 </footer>
-<script src="pages.js?v=1795524430" defer></script>
-<script src="site.js?v=1795524430" defer></script>
+<script src="pages.js?v=1795975948" defer></script>
+<script src="site.js?v=1795975948" defer></script>
 </body>
 </html>

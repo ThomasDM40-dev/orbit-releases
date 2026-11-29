@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>L&#x27;interface — Orbit</title>
 <link rel="icon" href="logos/orbit.png">
-<link rel="stylesheet" href="style.css?v=1795524430">
+<link rel="stylesheet" href="style.css?v=1795975948">
 </head>
 <body>
 <a class="skip" href="#content">Aller au contenu</a>
@@ -66,11 +66,23 @@ que vous avez masqués.</p>
 <figure><a href="images/menu.jpg"><img alt="Le Menu" src="images/menu.jpg" loading="lazy"></a><figcaption>Le Menu</figcaption></figure>
 <p>À côté, l'icône de haut-parleur coupe ou remet les petits sons de l'interface.</p>
 <h2 id="lassistant-ia">L'assistant IA</h2>
-<p>Le bouton rond en bas à droite ouvre <strong>Orbit IA</strong>, un assistant qui connaît l'application. Demandez-lui en
-français ce que vous voulez faire (« compresse cette vidéo pour Discord », « où régler la qualité ? ») : il
-répond, ouvre le bon outil ou change un réglage pour vous. Vous pouvez aussi lui glisser un fichier.</p>
+<p>Le bouton rond en bas à droite (ou <strong>Ctrl+J</strong>) ouvre <strong>Orbit IA</strong>, un assistant qui connaît l'application.
+Demandez-lui ce que vous voulez faire, dans votre langue (« agrandis cette vidéo puis compresse-la pour Discord »,
+« où régler la qualité ? ») : il lance lui-même les outils d'Orbit et suit leur progression, ouvre le bon onglet,
+change un réglage ou répond à partir de ce guide. Les calculs lourds (IA sur la carte graphique) et les envois vers
+le Drive attendent votre accord. Glissez-lui un fichier : il affiche sa fiche (durée, résolution, poids) et des
+actions en un clic (agrandir, sous-titrer, détourer, séparer la voix…). La conversation est gardée ; l'icône
+crayon en démarre une nouvelle.</p>
+<p>Il vous aide aussi en dehors d'Orbit, sur votre PC : « est-ce que Python est installé ? », « installe Git »,
+« mets ma clé API dans la variable OPENAI_API_KEY », « trouve le fichier .env de mon projet ». Pour cela, il
+cherche et lit vos fichiers, cherche sur le web, puis lance des commandes PowerShell ou écrit des fichiers. Il
+affiche chaque commande et chaque fichier tels quels, et ne fait rien sans votre clic sur <strong>Exécuter</strong> ou
+<strong>Écrire</strong>. Les simples vérifications (version d'un programme, chemin d'un fichier) passent sans clic. Il refuse
+les suppressions en série et les commandes système, masque les clés qu'il lit, et ne touche jamais aux fichiers
+d'Orbit. Il ne donne que des liens vus dans ce guide ou dans une recherche : un lien qu'il aurait inventé est
+retiré de sa réponse.</p>
 <figure><a href="images/assistant.jpg"><img alt="L'assistant Orbit IA" src="images/assistant.jpg" loading="lazy"></a><figcaption>L'assistant Orbit IA</figcaption></figure>
-<p>L'assistant utilise une IA locale gratuite (environ 2 Go, téléchargée une fois, fonctionne hors connexion) ou,
+<p>L'assistant utilise une IA locale gratuite (environ 2,5 Go, téléchargée une fois, hors connexion, accélérée par la carte graphique quand elle le permet) ou,
 si vous ajoutez votre propre clé, Claude d'Anthropic : <strong>Réglages › IA &amp; Performance › Assistant IA</strong>.</p>
 <h2 id="le-centre-de-tâches">Le centre de tâches</h2>
 <p>Les traitements longs (conversions, rendus IA, encodages) apparaissent dans le <strong>centre de tâches</strong> avec leur
@@ -96,11 +108,11 @@ Menu clic droit Windows</strong>) pour compresser ou recadrer un fichier sans ou
 </div>
 <footer class="foot">
   <span><img src="logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v0.86.1</span>
+  <span>v0.93.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Les noms et logos cités (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) appartiennent à leurs propriétaires ; ils désignent ici des sites et des logiciels compatibles.</small>
 </footer>
-<script src="pages.js?v=1795524430" defer></script>
-<script src="site.js?v=1795524430" defer></script>
+<script src="pages.js?v=1795975948" defer></script>
+<script src="site.js?v=1795975948" defer></script>
 </body>
 </html>

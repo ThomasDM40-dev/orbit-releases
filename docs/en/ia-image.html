@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI for images — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1795524430">
+<link rel="stylesheet" href="../style.css?v=1795975948">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -84,15 +84,30 @@ the logs, delete. Adding to the queue chains several descriptions.</p>
 </ol>
 <p>The <strong>Engine</strong> is chosen above the tools:</p>
 <ul>
-<li><strong>FLUX Klein</strong>: understands the whole scene, works on the full image up to 1920 pixels; NVIDIA card and the
-  <a href="ia-video-3d.html#paint-a-plate">Paint a plate</a> engine. Used to replace (erasing always goes through LaMa, which
-  is more reliable);</li>
+<li><strong>FLUX Klein</strong>: the same engine as the <a href="#orbit-x-photoshop-bar">Photoshop bar</a>. Only the area around the
+  selection is recomputed, the rest of the photo stays identical, pixel for pixel. Objects go away whole with
+  their shadow and reflection; "behind the teapot", "in front of the cup" or "replace the cup with a candle" are
+  understood; the addition takes the blur of its plane (depth of field), the tone and the grain of the photo.
+  Every generation gives <strong>3 variations</strong>: pick one with the <strong>‹ ›</strong> arrows. NVIDIA card and the
+  <a href="ia-video-3d.html#paint-a-plate">Paint a plate</a> engine;</li>
 <li><strong>Standard</strong>: LaMa to erase, Stable Diffusion to generate, with three levels: <strong>Fast</strong> (modest PC),
   <strong>Quality</strong> (powerful PC) and <strong>SDXL HQ</strong> (NVIDIA card, about 6.5 GB the first time).</li>
 </ul>
 <blockquote>
 <p>To replace a background, select the <strong>background</strong>, not the person: only the selected area changes.</p>
 </blockquote>
+<h3 id="expand">Expand</h3>
+<p>Without selecting anything, the <strong>Expand</strong> section enlarges the whole photo:</p>
+<ul>
+<li><strong>Expand the frame</strong> (<strong>+25 %</strong>, <strong>16:9</strong>, <strong>4:3</strong>, <strong>1:1</strong>, <strong>9:16</strong>): the frame grows and the AI continues
+  the scene into the margins (sky, ground, surroundings), in 3 variations. Needs FLUX Klein;</li>
+<li><strong>Resolution ×2 / ×4</strong>: raises the definition with AI (Real-ESRGAN, downloaded the first time).</li>
+</ul>
+<h3 id="orbit--photoshop-bar">Orbit × Photoshop bar</h3>
+<p>In Photoshop (every installed version, even several side by side), select an area: Orbit's bar appears under
+the selection, like Adobe's. <strong>Generative fill</strong>, <strong>Remove</strong> and <strong>Expand</strong> use exactly the same engine as the
+Magic Eraser; the result arrives as a masked layer (one history step, Ctrl+Z undoes it). Turn it on in
+<strong>Settings › API &amp; integrations › Photoshop bar</strong>; hide Adobe's bar in <strong>Window › Contextual Task Bar</strong>.</p>
 <h2 id="ai-cutout">AI Cutout</h2>
 <p>Removes the background of a video, without a green screen.</p>
 <figure><a href="images/matting.jpg"><img alt="AI Cutout" src="images/matting.jpg" loading="lazy"></a><figcaption>AI Cutout</figcaption></figure>
@@ -137,11 +152,11 @@ Performance</strong> (live load and memory of the card).</p>
 </div>
 <footer class="foot">
   <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v0.86.1</span>
+  <span>v0.93.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1795524430" defer></script>
-<script src="../site.js?v=1795524430" defer></script>
+<script src="pages.js?v=1795975948" defer></script>
+<script src="../site.js?v=1795975948" defer></script>
 </body>
 </html>

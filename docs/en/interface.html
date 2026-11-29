@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The interface — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1795524430">
+<link rel="stylesheet" href="../style.css?v=1795975948">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -63,11 +63,20 @@ opens it.</p>
 <figure><a href="images/menu.jpg"><img alt="The Menu" src="images/menu.jpg" loading="lazy"></a><figcaption>The Menu</figcaption></figure>
 <p>Next to it, the speaker icon mutes or restores the small interface sounds.</p>
 <h2 id="the-ai-assistant">The AI assistant</h2>
-<p>The round button at the bottom right opens <strong>Orbit AI</strong>, an assistant that knows the app. Ask it what you want
-to do ("compress this video for Discord", "where do I set the quality?"): it answers, opens the right tool or
-changes a setting for you. You can also drop a file on it.</p>
+<p>The round button at the bottom right (or <strong>Ctrl+J</strong>) opens <strong>Orbit AI</strong>, an assistant that knows the app. Ask it
+what you want, in your language ("upscale this video then compress it for Discord", "where do I set the
+quality?"): it runs Orbit's tools itself and follows their progress, opens the right tab, changes a setting or
+answers from this guide. Heavy work (AI on the graphics card) and uploads to the Drive wait for your approval. Drop
+a file on it: it shows its details (duration, resolution, size) and one-click actions (upscale, subtitle, remove
+the background, split the vocals…). The conversation is kept; the pencil icon starts a new one.</p>
+<p>It also helps outside Orbit, on your PC: "is Python installed?", "install Git", "put my API key in
+OPENAI_API_KEY", "find my project's .env file". To do so, it searches and reads your files, searches the web,
+then runs PowerShell commands or writes files. It shows every command and file exactly as they are, and does
+nothing until you click <strong>Run</strong> or <strong>Write</strong>. Simple checks (a program's version, where a file is) run without a
+click. It refuses bulk deletes and system commands, masks the keys it reads, and never touches Orbit's own
+files. It only gives links seen in this guide or in a search: a link it made up is removed from its answer.</p>
 <figure><a href="images/assistant.jpg"><img alt="The Orbit AI assistant" src="images/assistant.jpg" loading="lazy"></a><figcaption>The Orbit AI assistant</figcaption></figure>
-<p>The assistant uses a free local AI (about 2 GB, downloaded once, works offline) or, if you add your own key,
+<p>The assistant uses a free local AI (about 2.5 GB, downloaded once, works offline, accelerated by the graphics card when it can) or, if you add your own key,
 Anthropic's Claude: <strong>Settings › AI &amp; Performance › AI Assistant</strong>.</p>
 <h2 id="task-center">Task center</h2>
 <p>Long jobs (conversions, AI renders, encodes) show up in the <strong>task center</strong> with their progress, even when you
@@ -92,11 +101,11 @@ crop a file without opening the app.</p>
 </div>
 <footer class="foot">
   <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v0.86.1</span>
+  <span>v0.93.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1795524430" defer></script>
-<script src="../site.js?v=1795524430" defer></script>
+<script src="pages.js?v=1795975948" defer></script>
+<script src="../site.js?v=1795975948" defer></script>
 </body>
 </html>
