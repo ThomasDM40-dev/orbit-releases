@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbit Link — Orbit</title>
+<link rel="icon" href="../logos/orbit.png">
+<link rel="stylesheet" href="../style.css?v=1797279618">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html"><img class="logo" src="../logos/orbit.png" alt="" width="28" height="28">Orbit <em>Documentation</em></a>
+  <a class="lang" href="../orbit-link.html">Français</a>
+</header>
+<div class="layout">
+  <nav class="side">
+    <a class="dl" href="https://github.com/ThomasDM40-dev/orbit-releases/releases/latest/download/Orbit-Installer.exe"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>Download Orbit</a>
+    <p class="dl-hint">Windows 10 and 11, 64-bit · free<br><a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">Release notes</a></p>
+    <details open><summary>Contents</summary><ul>
+<li><a href="index.html">Orbit</a></li>
+<li><a href="installation.html">Installation</a></li>
+<li><a href="interface.html">The interface</a></li>
+<li><a href="telechargements.html">Downloads</a></li>
+<li><a href="conversion.html">Conversion</a></li>
+<li><a href="ia-image.html">AI for images</a></li>
+<li><a href="ia-video-3d.html">AI for video and 3D</a></li>
+<li><a href="voix-musique-ia.html">Voice, dubbing and music AI</a></li>
+<li><a href="audio-transcription.html">Audio and transcription</a></li>
+<li><a href="boite-a-outils.html">Toolbox and media library</a></li>
+<li><a href="drive.html">Orbit Drive</a></li>
+<li><a href="reglages.html">Settings</a></li>
+<li><a href="orbit-link.html" aria-current="page">Orbit Link</a></li>
+<li><a href="api.html">API, terminal and AI agents</a></li>
+<li><a href="premium.html">Orbit Premium</a></li>
+<li><a href="depannage.html">Troubleshooting</a></li>
+    </ul></details>
+  </nav>
+  <main id="content">
+<article>
+<h1 id="orbit-link">Orbit Link</h1>
+<p><strong>Orbit Link</strong> puts a link or an image <strong>straight into your comp or timeline</strong>. Paste a YouTube, TikTok, Twitch or
+Vimeo link, a web image or an image copied in your browser. Orbit downloads it, converts it to an editing format and
+drops it <strong>at the playhead, on a free track</strong>. It is free.</p>
+<figure><a href="images/orbit-link-extensions.jpg"><img alt="Orbit Link in the Extensions tab" src="images/orbit-link-extensions.jpg" loading="lazy"></a><figcaption>Orbit Link in the Extensions tab</figcaption></figure>
+<h2 id="install">Install</h2>
+<p><strong>Extensions › Orbit Link</strong> tab, then <strong>Install</strong> on the After Effects and/or DaVinci Resolve row.</p>
+<ul>
+<li>Installing turns on Orbit's <strong>local API</strong>, which links Orbit to your editing software. It only listens on this PC
+  and is protected by a token (see <a href="api.html">API, terminal and AI agents</a>).</li>
+<li><strong>After Effects</strong>: restart it if it was open. Every version since 2019 (CC 2019) is supported.</li>
+<li><strong>DaVinci Resolve</strong>: nothing to restart, the scripts show up in the menu right away.</li>
+<li>An Orbit Link update shows on the same row (<strong>Update</strong>). The bin icon uninstalls it.</li>
+</ul>
+<p>Orbit does not need to be open: the panel or the script starts it by itself when you import something.</p>
+<h2 id="in-after-effects">In After Effects</h2>
+<p><strong>Window › Extensions › Orbit Link.</strong> The panel docks like any After Effects panel.</p>
+<figure><a href="images/orbit-link-ae.jpg"><img alt="The Orbit Link panel in After Effects" src="images/orbit-link-ae.jpg" loading="lazy"></a><figcaption>The Orbit Link panel in After Effects</figcaption></figure>
+<p>The panel follows the language of After Effects (French or English).</p>
+<p>Three ways to import:</p>
+<ul>
+<li><strong>Paste a link</strong> in the field, then <strong>Enter</strong>. A preview (thumbnail, title, duration) shows before the import.</li>
+<li><strong>Ctrl+V</strong> in the panel with a copied image (right click › <em>Copy image</em> in your browser) or a file copied in File
+  Explorer. When the clipboard holds something importable, a chip says so: one click on <strong>Add</strong> is enough.</li>
+<li><strong>Drag</strong> an image or a link from your browser into the panel's box.</li>
+</ul>
+<p>The media lands in an <strong>Orbit</strong> folder of the project and becomes a layer of the active comp at the playhead. If no
+comp is open, Orbit Link creates one at the media's size.</p>
+<h3 id="settings">Settings</h3>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Choices</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Type</strong></td>
+<td>Auto, Video, Audio, Image</td>
+</tr>
+<tr>
+<td><strong>Quality</strong></td>
+<td>Best, 2160p, 1440p, 1080p, 720p, 480p</td>
+</tr>
+<tr>
+<td><strong>Format</strong></td>
+<td>H.264, ProRes 422 HQ, DNxHR HQ, Original (see <a href="#editing-formats">Editing formats</a>)</td>
+</tr>
+<tr>
+<td><strong>Range</strong></td>
+<td>Start → end, for example <code>1:23</code> → <code>1:40</code> (empty = all of it)</td>
+</tr>
+<tr>
+<td><strong>Place</strong></td>
+<td>At playhead, New comp, Project only</td>
+</tr>
+<tr>
+<td><strong>Size</strong></td>
+<td>100%, Fit (the whole media visible), Fill (the whole comp covered)</td>
+</tr>
+<tr>
+<td><strong>Keep media next to the project</strong></td>
+<td>Files go to an <em>Orbit Media</em> folder next to the saved <code>.aep</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="in-davinci-resolve">In DaVinci Resolve</h2>
+<p><strong>Workspace › Scripts › Orbit</strong> has two scripts:</p>
+<ul>
+<li><strong>Coller dans la timeline</strong> (paste into the timeline): imports what you copied (link, image, file) in one click,
+  with your last settings. A Windows notification tells you when it is ready.</li>
+<li><strong>Orbit Link</strong>: the full window with the link field, settings, progress and history.</li>
+</ul>
+<figure><a href="images/orbit-link-resolve.jpg"><img alt="The Orbit Link window in DaVinci Resolve" src="images/orbit-link-resolve.jpg" loading="lazy"></a><figcaption>The Orbit Link window in DaVinci Resolve</figcaption></figure>
+<p>The Resolve window is in French for now.</p>
+<p>The media lands in an <strong>Orbit</strong> folder of the Media Pool, then in the timeline at the playhead, on the <strong>first free
+track</strong> at that spot. If every track is taken, Orbit Link adds one. A video's picture and sound stay linked. <strong>Place</strong>
+also offers <em>New timeline</em> and <em>Media Pool only</em>.</p>
+<blockquote>
+<p><strong>Free Resolve (19.1 and later)</strong> no longer shows script windows. In that case <strong>Orbit Link</strong> imports the clipboard
+directly, like <em>Coller dans la timeline</em>. In Resolve Studio the full window works.</p>
+</blockquote>
+<h2 id="put-a-media-back">Put a media back</h2>
+<p>Every import stays in <strong>Recent</strong>, even after you close your editing software.</p>
+<ul>
+<li><strong>Put back</strong>: the media comes back at the playhead. If you had deleted it from the timeline, Orbit Link reuses the
+  one already in the project or the Media Pool, with no duplicate.</li>
+<li><strong>File deleted from disk</strong>: the row says so (amber or « supprimé »). <strong>Put back</strong> downloads it again from the
+  original link, with the same settings. An image pasted from the clipboard has no original link: it cannot be
+  brought back.</li>
+<li><strong>Show the file</strong> opens it in File Explorer, <strong>Remove</strong> takes it off the list (the file stays), <strong>Clear</strong> empties
+  the whole history.</li>
+<li>In Resolve, <strong>double-clicking</strong> a row puts it back too.</li>
+</ul>
+<h2 id="editing-formats">Editing formats</h2>
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>When to pick it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>H.264</strong></td>
+<td>The lightest, the default. A video already in H.264 is kept as is, with no re-encoding.</td>
+</tr>
+<tr>
+<td><strong>ProRes 422 HQ</strong></td>
+<td>Smooth playback and scrubbing in After Effects, bigger files. Keeps transparency.</td>
+</tr>
+<tr>
+<td><strong>DNxHR HQ</strong></td>
+<td>Like ProRes, very much at home in Resolve.</td>
+</tr>
+<tr>
+<td><strong>Original</strong></td>
+<td>The file as downloaded, no conversion.</td>
+</tr>
+</tbody>
+</table>
+<p>What is converted automatically:</p>
+<ul>
+<li><strong>WebP, AVIF, ICO</strong> → PNG (transparency kept). PNG, JPEG, TIFF, PSD and EXR stay as they are.</li>
+<li><strong>Animated GIF</strong> → video in the chosen format.</li>
+<li><strong>Audio</strong> (OGG, Opus, FLAC…) → WAV. MP3, WAV, M4A and AIFF stay as they are.</li>
+<li><strong>Image copied in the browser</strong>: Orbit fetches the full-size original file when the browser allows it, otherwise
+  the copied image.</li>
+<li><strong>Web page without a video</strong> (article, Pinterest, Unsplash…): its main image.</li>
+</ul>
+<p>A <strong>range</strong> is cut to the exact frame. For YouTube and other sites, only the requested part is downloaded.</p>
+<h2 id="where-the-files-go">Where the files go</h2>
+<ul>
+<li>By default: <strong>Downloads › Orbit › Montage</strong>.</li>
+<li>In After Effects with <em>Keep media next to the project</em>: an <strong>Orbit Media</strong> folder next to the saved project.</li>
+</ul>
+<h2 id="from-your-scripts">From your scripts</h2>
+<p>Orbit Link uses the <strong><code>grab</code></strong> tool of the <a href="api.html">local API</a>, also available to your scripts, the <code>orbit</code> command
+and AI agents:</p>
+<pre><code class="language-text">orbit run grab --source &quot;https://youtu.be/…&quot; --quality 1080 --editFormat prores --start 1:23 --end 1:40
+orbit run grab --source clipboard
+</code></pre>
+<p><code>GET /v1/clipboard</code> tells what the clipboard holds (image, link or file).</p>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The panel is not in <em>Window › Extensions</em></td>
+<td>Restart After Effects after installing. Otherwise, reinstall from the Extensions tab.</td>
+</tr>
+<tr>
+<td>« Orbit à mettre à jour » or « Your Orbit does not know Orbit Link yet »</td>
+<td>Update Orbit (Settings › About), then try again.</td>
+</tr>
+<tr>
+<td>« API d'Orbit désactivée » (API turned off)</td>
+<td>Settings › API &amp; integrations › Enable the local API, or reinstall Orbit Link.</td>
+</tr>
+<tr>
+<td>No <em>Orbit</em> folder in <em>Workspace › Scripts</em></td>
+<td>Check that the Resolve row says <em>Installed</em> in the Extensions tab, then reopen the menu.</td>
+</tr>
+<tr>
+<td>« Aucune image trouvée sur cette page » (no image found on this page)</td>
+<td>Copy the image itself (right click › <em>Copy image</em>), not the page link.</td>
+</tr>
+<tr>
+<td>A YouTube video does not download</td>
+<td>Try the same link in the <a href="telechargements.html">Downloads</a> tab, which shows the error in full.</td>
+</tr>
+</tbody>
+</table>
+</article>
+<nav class="pager">
+<a class="prev" href="reglages.html"><span>Previous</span>Settings</a>
+<a class="next" href="api.html"><span>Next</span>API, terminal and AI agents</a>
+</nav>
+  </main>
+  <aside class="toc"><p>On this page</p><ul><li><a href="#install">Install</a></li>
+<li><a href="#in-after-effects">In After Effects</a></li>
+<li><a href="#in-davinci-resolve">In DaVinci Resolve</a></li>
+<li><a href="#put-a-media-back">Put a media back</a></li>
+<li><a href="#editing-formats">Editing formats</a></li>
+<li><a href="#where-the-files-go">Where the files go</a></li>
+<li><a href="#from-your-scripts">From your scripts</a></li>
+<li><a href="#troubleshooting">Troubleshooting</a></li></ul></aside>
+</div>
+<footer class="foot">
+  <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
+  <span>v1.4.0</span>
+  <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
+  <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
+</footer>
+<script src="pages.js?v=1797279618" defer></script>
+<script src="../site.js?v=1797279618" defer></script>
+</body>
+</html>

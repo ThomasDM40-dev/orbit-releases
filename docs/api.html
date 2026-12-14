@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>API, terminal et agents IA — Orbit</title>
 <link rel="icon" href="logos/orbit.png">
-<link rel="stylesheet" href="style.css?v=1797254767">
+<link rel="stylesheet" href="style.css?v=1797279618">
 </head>
 <body>
 <a class="skip" href="#content">Aller au contenu</a>
@@ -30,6 +30,7 @@
 <li><a href="boite-a-outils.html">Boîte à outils et médiathèque</a></li>
 <li><a href="drive.html">Orbit Drive</a></li>
 <li><a href="reglages.html">Réglages</a></li>
+<li><a href="orbit-link.html">Orbit Link</a></li>
 <li><a href="api.html" aria-current="page">API, terminal et agents IA</a></li>
 <li><a href="premium.html">Orbit Premium</a></li>
 <li><a href="depannage.html">Dépannage</a></li>
@@ -201,6 +202,16 @@ de partage est copié tout seul. Orbit Drive doit être connecté (mode Cloud) e
 </tr>
 <tr>
 <td>GET</td>
+<td><code>/v1/clipboard</code></td>
+<td>Ce que contient le presse-papiers : <code>image</code> (taille + miniature), <code>url</code>, <code>files</code> ou <code>empty</code></td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/v1/thumb?url=…</code></td>
+<td>Miniature d'une image web (JPEG 320 px en data: URL), téléchargée par Orbit</td>
+</tr>
+<tr>
+<td>GET</td>
 <td><code>/v1/drive</code></td>
 <td>Connexion et verrou du Drive</td>
 </tr>
@@ -308,6 +319,11 @@ Les chemins de fichiers sont <strong>absolus</strong> et se trouvent sur ce PC.<
 <td>Fichiers / dossiers → Orbit Drive</td>
 <td>—</td>
 </tr>
+<tr>
+<td><code>grab</code></td>
+<td>Lien, image web, presse-papiers (<code>clipboard</code>) ou fichier → média prêt pour le montage (H.264, ProRes, DNxHR, PNG, WAV), extrait possible. Utilisé par <a href="orbit-link.html">Orbit Link</a></td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 <p><code>orbit tools &lt;outil&gt;</code> ou <code>GET /v1/tools/&lt;outil&gt;</code> donnent la liste complète des paramètres de chaque outil.</p>
@@ -329,7 +345,7 @@ $job.result.outputPath
 </ul>
 </article>
 <nav class="pager">
-<a class="prev" href="reglages.html"><span>Précédent</span>Réglages</a>
+<a class="prev" href="orbit-link.html"><span>Précédent</span>Orbit Link</a>
 <a class="next" href="premium.html"><span>Suivant</span>Orbit Premium</a>
 </nav>
   </main>
@@ -342,11 +358,11 @@ $job.result.outputPath
 </div>
 <footer class="foot">
   <span><img src="logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.3.0</span>
+  <span>v1.4.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Les noms et logos cités (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) appartiennent à leurs propriétaires ; ils désignent ici des sites et des logiciels compatibles.</small>
 </footer>
-<script src="pages.js?v=1797254767" defer></script>
-<script src="site.js?v=1797254767" defer></script>
+<script src="pages.js?v=1797279618" defer></script>
+<script src="site.js?v=1797279618" defer></script>
 </body>
 </html>

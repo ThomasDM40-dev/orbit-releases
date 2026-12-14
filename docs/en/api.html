@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>API, terminal and AI agents — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1797254767">
+<link rel="stylesheet" href="../style.css?v=1797279618">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -30,6 +30,7 @@
 <li><a href="boite-a-outils.html">Toolbox and media library</a></li>
 <li><a href="drive.html">Orbit Drive</a></li>
 <li><a href="reglages.html">Settings</a></li>
+<li><a href="orbit-link.html">Orbit Link</a></li>
 <li><a href="api.html" aria-current="page">API, terminal and AI agents</a></li>
 <li><a href="premium.html">Orbit Premium</a></li>
 <li><a href="depannage.html">Troubleshooting</a></li>
@@ -202,6 +203,16 @@ Drive must be signed in (Cloud mode) and unlocked in the app.</p>
 </tr>
 <tr>
 <td>GET</td>
+<td><code>/v1/clipboard</code></td>
+<td>What the clipboard holds: <code>image</code> (size + thumbnail), <code>url</code>, <code>files</code> or <code>empty</code></td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/v1/thumb?url=…</code></td>
+<td>Thumbnail of a web image (320 px JPEG as a data: URL), downloaded by Orbit</td>
+</tr>
+<tr>
+<td>GET</td>
 <td><code>/v1/drive</code></td>
 <td>Drive sign-in and lock state</td>
 </tr>
@@ -309,6 +320,11 @@ paths are <strong>absolute</strong> and live on this PC.</p>
 <td>Files / folders → Orbit Drive</td>
 <td>—</td>
 </tr>
+<tr>
+<td><code>grab</code></td>
+<td>Link, web image, clipboard (<code>clipboard</code>) or file → edit-ready media (H.264, ProRes, DNxHR, PNG, WAV), optional range. Used by <a href="orbit-link.html">Orbit Link</a></td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 <p><code>orbit tools &lt;tool&gt;</code> or <code>GET /v1/tools/&lt;tool&gt;</code> list every parameter of a tool.</p>
@@ -330,7 +346,7 @@ $job.result.outputPath
 </ul>
 </article>
 <nav class="pager">
-<a class="prev" href="reglages.html"><span>Previous</span>Settings</a>
+<a class="prev" href="orbit-link.html"><span>Previous</span>Orbit Link</a>
 <a class="next" href="premium.html"><span>Next</span>Orbit Premium</a>
 </nav>
   </main>
@@ -343,11 +359,11 @@ $job.result.outputPath
 </div>
 <footer class="foot">
   <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.3.0</span>
+  <span>v1.4.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1797254767" defer></script>
-<script src="../site.js?v=1797254767" defer></script>
+<script src="pages.js?v=1797279618" defer></script>
+<script src="../site.js?v=1797279618" defer></script>
 </body>
 </html>
