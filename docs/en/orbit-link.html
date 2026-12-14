@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Orbit Link — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1797279618">
+<link rel="stylesheet" href="../style.css?v=1797280334">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -108,25 +108,26 @@ comp is open, Orbit Link creates one at the media's size.</p>
 <h2 id="in-davinci-resolve">In DaVinci Resolve</h2>
 <p><strong>Workspace › Scripts › Orbit</strong> has two scripts:</p>
 <ul>
-<li><strong>Coller dans la timeline</strong> (paste into the timeline): imports what you copied (link, image, file) in one click,
-  with your last settings. A Windows notification tells you when it is ready.</li>
+<li><strong>Paste into timeline</strong>: imports what you copied (link, image, file) in one click, with your last settings. A
+  Windows notification tells you when it is ready.</li>
 <li><strong>Orbit Link</strong>: the full window with the link field, settings, progress and history.</li>
 </ul>
 <figure><a href="images/orbit-link-resolve.jpg"><img alt="The Orbit Link window in DaVinci Resolve" src="images/orbit-link-resolve.jpg" loading="lazy"></a><figcaption>The Orbit Link window in DaVinci Resolve</figcaption></figure>
-<p>The Resolve window is in French for now.</p>
+<p>The scripts follow the language of Windows: English, or French on a French Windows (the script is then called
+<em>Coller dans la timeline</em>).</p>
 <p>The media lands in an <strong>Orbit</strong> folder of the Media Pool, then in the timeline at the playhead, on the <strong>first free
 track</strong> at that spot. If every track is taken, Orbit Link adds one. A video's picture and sound stay linked. <strong>Place</strong>
 also offers <em>New timeline</em> and <em>Media Pool only</em>.</p>
 <blockquote>
 <p><strong>Free Resolve (19.1 and later)</strong> no longer shows script windows. In that case <strong>Orbit Link</strong> imports the clipboard
-directly, like <em>Coller dans la timeline</em>. In Resolve Studio the full window works.</p>
+directly, like <em>Paste into timeline</em>. In Resolve Studio the full window works.</p>
 </blockquote>
 <h2 id="put-a-media-back">Put a media back</h2>
 <p>Every import stays in <strong>Recent</strong>, even after you close your editing software.</p>
 <ul>
 <li><strong>Put back</strong>: the media comes back at the playhead. If you had deleted it from the timeline, Orbit Link reuses the
   one already in the project or the Media Pool, with no duplicate.</li>
-<li><strong>File deleted from disk</strong>: the row says so (amber or « supprimé »). <strong>Put back</strong> downloads it again from the
+<li><strong>File deleted from disk</strong>: the row says so (amber or « deleted »). <strong>Put back</strong> downloads it again from the
   original link, with the same settings. An image pasted from the clipboard has no original link: it cannot be
   brought back.</li>
 <li><strong>Show the file</strong> opens it in File Explorer, <strong>Remove</strong> takes it off the list (the file stays), <strong>Clear</strong> empties
@@ -196,11 +197,11 @@ orbit run grab --source clipboard
 <td>Restart After Effects after installing. Otherwise, reinstall from the Extensions tab.</td>
 </tr>
 <tr>
-<td>« Orbit à mettre à jour » or « Your Orbit does not know Orbit Link yet »</td>
+<td>« Orbit needs an update » or « Your Orbit does not know Orbit Link yet »</td>
 <td>Update Orbit (Settings › About), then try again.</td>
 </tr>
 <tr>
-<td>« API d'Orbit désactivée » (API turned off)</td>
+<td>« Orbit API turned off »</td>
 <td>Settings › API &amp; integrations › Enable the local API, or reinstall Orbit Link.</td>
 </tr>
 <tr>
@@ -208,7 +209,7 @@ orbit run grab --source clipboard
 <td>Check that the Resolve row says <em>Installed</em> in the Extensions tab, then reopen the menu.</td>
 </tr>
 <tr>
-<td>« Aucune image trouvée sur cette page » (no image found on this page)</td>
+<td>« No image found on this page »</td>
 <td>Copy the image itself (right click › <em>Copy image</em>), not the page link.</td>
 </tr>
 <tr>
@@ -238,7 +239,7 @@ orbit run grab --source clipboard
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1797279618" defer></script>
-<script src="../site.js?v=1797279618" defer></script>
+<script src="pages.js?v=1797280334" defer></script>
+<script src="../site.js?v=1797280334" defer></script>
 </body>
 </html>
