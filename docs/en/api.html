@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>API, terminal and AI agents — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1797280334">
+<link rel="stylesheet" href="../style.css?v=1797284316">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -48,7 +48,8 @@ the app: same engines, same settings, same GPU queue, and they show up in the <s
 <li>It only listens on this PC: <code>http://127.0.0.1:47821/v1</code> (the port can be changed on the same page).</li>
 <li>Every request must carry the <strong>access token</strong>: <code>Authorization: Bearer orb_…</code>. You can copy or regenerate it on
   the same page.</li>
-<li>Web pages can't call the API: any request coming from a browser is refused.</li>
+<li>Web pages can't call the API: any request coming from a browser is refused. One exception: the Orbit Link
+  browser extension can drop a link into <code>/v1/inbox</code>, and nothing else.</li>
 <li>If Orbit is closed, the <code>orbit</code> command and the MCP server start it for you.</li>
 </ul>
 <blockquote>
@@ -208,6 +209,11 @@ Drive must be signed in (Cloud mode) and unlocked in the app.</p>
 </tr>
 <tr>
 <td>GET</td>
+<td><code>/v1/inbox?host=ae&amp;claim=1</code></td>
+<td>Links sent from the Orbit Link browser extension (picked up once). Only Orbit's extension can drop links there (<code>POST</code>, no token)</td>
+</tr>
+<tr>
+<td>GET</td>
 <td><code>/v1/thumb?url=…</code></td>
 <td>Thumbnail of a web image (320 px JPEG as a data: URL), downloaded by Orbit</td>
 </tr>
@@ -322,7 +328,7 @@ paths are <strong>absolute</strong> and live on this PC.</p>
 </tr>
 <tr>
 <td><code>grab</code></td>
-<td>Link, web image, clipboard (<code>clipboard</code>) or file → edit-ready media (H.264, ProRes, DNxHR, PNG, WAV), optional range. Used by <a href="orbit-link.html">Orbit Link</a></td>
+<td>Link, web image, clipboard (<code>clipboard</code>) or file → edit-ready media (H.264, ProRes, DNxHR, PNG, WAV), optional range, <code>.srt</code> subtitles, whole playlist, source (link, author, date). Used by <a href="orbit-link.html">Orbit Link</a></td>
 <td>—</td>
 </tr>
 </tbody>
@@ -359,11 +365,11 @@ $job.result.outputPath
 </div>
 <footer class="foot">
   <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.4.0</span>
+  <span>v1.4.1</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1797280334" defer></script>
-<script src="../site.js?v=1797280334" defer></script>
+<script src="pages.js?v=1797284316" defer></script>
+<script src="../site.js?v=1797284316" defer></script>
 </body>
 </html>

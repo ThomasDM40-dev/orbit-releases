@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>API, terminal et agents IA — Orbit</title>
 <link rel="icon" href="logos/orbit.png">
-<link rel="stylesheet" href="style.css?v=1797280334">
+<link rel="stylesheet" href="style.css?v=1797284316">
 </head>
 <body>
 <a class="skip" href="#content">Aller au contenu</a>
@@ -48,7 +48,8 @@ que dans l'app : mêmes moteurs, mêmes réglages, même file GPU, et ils appara
 <li>Elle n'écoute que sur ce PC : <code>http://127.0.0.1:47821/v1</code> (le port se change dans la même page).</li>
 <li>Chaque requête doit porter le <strong>jeton d'accès</strong> : <code>Authorization: Bearer orb_…</code>. Tu peux le copier ou le
   régénérer dans la même page.</li>
-<li>Les pages web ne peuvent pas appeler l'API : toute requête venue d'un navigateur est refusée.</li>
+<li>Les pages web ne peuvent pas appeler l'API : toute requête venue d'un navigateur est refusée. Seule exception :
+  l'extension de navigateur Orbit Link peut déposer un lien dans <code>/v1/inbox</code>, et rien d'autre.</li>
 <li>Si Orbit est fermé, la commande <code>orbit</code> et le serveur MCP le relancent tout seuls.</li>
 </ul>
 <blockquote>
@@ -207,6 +208,11 @@ de partage est copié tout seul. Orbit Drive doit être connecté (mode Cloud) e
 </tr>
 <tr>
 <td>GET</td>
+<td><code>/v1/inbox?host=ae&amp;claim=1</code></td>
+<td>Liens envoyés depuis l'extension de navigateur Orbit Link (récupérés une seule fois). Seule l'extension d'Orbit peut y déposer (<code>POST</code>, sans jeton)</td>
+</tr>
+<tr>
+<td>GET</td>
 <td><code>/v1/thumb?url=…</code></td>
 <td>Miniature d'une image web (JPEG 320 px en data: URL), téléchargée par Orbit</td>
 </tr>
@@ -321,7 +327,7 @@ Les chemins de fichiers sont <strong>absolus</strong> et se trouvent sur ce PC.<
 </tr>
 <tr>
 <td><code>grab</code></td>
-<td>Lien, image web, presse-papiers (<code>clipboard</code>) ou fichier → média prêt pour le montage (H.264, ProRes, DNxHR, PNG, WAV), extrait possible. Utilisé par <a href="orbit-link.html">Orbit Link</a></td>
+<td>Lien, image web, presse-papiers (<code>clipboard</code>) ou fichier → média prêt pour le montage (H.264, ProRes, DNxHR, PNG, WAV), extrait possible, sous-titres <code>.srt</code>, playlist entière, source (lien, auteur, date). Utilisé par <a href="orbit-link.html">Orbit Link</a></td>
 <td>—</td>
 </tr>
 </tbody>
@@ -358,11 +364,11 @@ $job.result.outputPath
 </div>
 <footer class="foot">
   <span><img src="logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.4.0</span>
+  <span>v1.4.1</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Les noms et logos cités (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) appartiennent à leurs propriétaires ; ils désignent ici des sites et des logiciels compatibles.</small>
 </footer>
-<script src="pages.js?v=1797280334" defer></script>
-<script src="site.js?v=1797280334" defer></script>
+<script src="pages.js?v=1797284316" defer></script>
+<script src="site.js?v=1797284316" defer></script>
 </body>
 </html>

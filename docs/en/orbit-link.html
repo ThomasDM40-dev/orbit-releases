@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Orbit Link — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1797280334">
+<link rel="stylesheet" href="../style.css?v=1797284316">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -39,24 +39,31 @@
   <main id="content">
 <article>
 <h1 id="orbit-link">Orbit Link</h1>
-<p><strong>Orbit Link</strong> puts a link or an image <strong>straight into your comp or timeline</strong>. Paste a YouTube, TikTok, Twitch or
-Vimeo link, a web image or an image copied in your browser. Orbit downloads it, converts it to an editing format and
-drops it <strong>at the playhead, on a free track</strong>. It is free.</p>
+<p><strong>Orbit Link</strong> puts a link or an image <strong>straight into your comp or timeline</strong>, in <strong>After Effects</strong>, <strong>Premiere
+Pro</strong> and <strong>DaVinci Resolve</strong>. Paste a YouTube, TikTok, Twitch or Vimeo link, a web image or an image copied in your
+browser, or <strong>right-click › Send to timeline</strong> in your browser. Orbit downloads the media, converts it to an editing
+format and drops it <strong>at the playhead, on a free track</strong>, with its <strong>subtitles</strong> if you want them. It is free.</p>
 <figure><a href="images/orbit-link-extensions.jpg"><img alt="Orbit Link in the Extensions tab" src="images/orbit-link-extensions.jpg" loading="lazy"></a><figcaption>Orbit Link in the Extensions tab</figcaption></figure>
 <h2 id="install">Install</h2>
-<p><strong>Extensions › Orbit Link</strong> tab, then <strong>Install</strong> on the After Effects and/or DaVinci Resolve row.</p>
+<p><strong>Extensions › Orbit Link</strong> tab, then <strong>Install</strong> on your software's row: After Effects, Premiere Pro, DaVinci
+Resolve, and <strong>Browser</strong> for the right-click.</p>
 <ul>
 <li>Installing turns on Orbit's <strong>local API</strong>, which links Orbit to your editing software. It only listens on this PC
   and is protected by a token (see <a href="api.html">API, terminal and AI agents</a>).</li>
-<li><strong>After Effects</strong>: restart it if it was open. Every version since 2019 (CC 2019) is supported.</li>
+<li><strong>After Effects and Premiere Pro</strong> share the same panel: installing it for one installs it for the other. Restart
+  the software if it was open. After Effects since 2019 and Premiere Pro since 2020 are supported. The panel is
+  <strong>signed</strong>: it loads like any regular Adobe extension.</li>
 <li><strong>DaVinci Resolve</strong>: nothing to restart, the scripts show up in the menu right away.</li>
 <li>An Orbit Link update shows on the same row (<strong>Update</strong>). The bin icon uninstalls it.</li>
 </ul>
 <p>Orbit does not need to be open: the panel or the script starts it by itself when you import something.</p>
-<h2 id="in-after-effects">In After Effects</h2>
-<p><strong>Window › Extensions › Orbit Link.</strong> The panel docks like any After Effects panel.</p>
+<p>Orbit Link finds After Effects, Premiere Pro and Resolve wherever they are installed (another drive, another folder).
+If the row says <em>Not found on this PC</em>, you can still install: the software will find Orbit Link the next time it
+starts.</p>
+<h2 id="in-after-effects-and-premiere-pro">In After Effects and Premiere Pro</h2>
+<p><strong>Window › Extensions › Orbit Link.</strong> The panel docks like any other panel.</p>
 <figure><a href="images/orbit-link-ae.jpg"><img alt="The Orbit Link panel in After Effects" src="images/orbit-link-ae.jpg" loading="lazy"></a><figcaption>The Orbit Link panel in After Effects</figcaption></figure>
-<p>The panel follows the language of After Effects (French or English).</p>
+<p>The panel follows the language of After Effects or Premiere Pro (French or English).</p>
 <p>Three ways to import:</p>
 <ul>
 <li><strong>Paste a link</strong> in the field, then <strong>Enter</strong>. A preview (thumbnail, title, duration) shows before the import.</li>
@@ -64,8 +71,14 @@ drops it <strong>at the playhead, on a free track</strong>. It is free.</p>
   Explorer. When the clipboard holds something importable, a chip says so: one click on <strong>Add</strong> is enough.</li>
 <li><strong>Drag</strong> an image or a link from your browser into the panel's box.</li>
 </ul>
-<p>The media lands in an <strong>Orbit</strong> folder of the project and becomes a layer of the active comp at the playhead. If no
-comp is open, Orbit Link creates one at the media's size.</p>
+<p>The media lands in an <strong>Orbit</strong> folder of the project.</p>
+<ul>
+<li><strong>After Effects</strong>: it becomes a layer of the active comp at the playhead. If no comp is open, Orbit Link creates
+  one at the media's size.</li>
+<li><strong>Premiere Pro</strong>: it goes into an <strong>Orbit</strong> bin, then into the active sequence at the playhead, on the first free
+  video and audio track. If every track is taken, Orbit Link adds one. With no sequence open, it creates one from
+  the media.</li>
+</ul>
 <h3 id="settings">Settings</h3>
 <table>
 <thead>
@@ -100,11 +113,21 @@ comp is open, Orbit Link creates one at the media's size.</p>
 <td>100%, Fit (the whole media visible), Fill (the whole comp covered)</td>
 </tr>
 <tr>
+<td><strong>Subtitles</strong></td>
+<td>The video's subtitles (see <a href="#subtitles">Subtitles</a>)</td>
+</tr>
+<tr>
+<td><strong>Playlist</strong></td>
+<td>Every video of a playlist, into a project folder (see <a href="#playlists">Playlists</a>)</td>
+</tr>
+<tr>
 <td><strong>Keep media next to the project</strong></td>
-<td>Files go to an <em>Orbit Media</em> folder next to the saved <code>.aep</code></td>
+<td>Files go to an <em>Orbit Media</em> folder next to the saved project (<code>.aep</code> or <code>.prproj</code>)</td>
 </tr>
 </tbody>
 </table>
+<p><em>New comp</em> becomes <em>New sequence</em> in Premiere Pro.</p>
+<figure><a href="images/orbit-link-premiere.jpg"><img alt="The panel settings in Premiere Pro" src="images/orbit-link-premiere.jpg" loading="lazy"></a><figcaption>The panel settings in Premiere Pro</figcaption></figure>
 <h2 id="in-davinci-resolve">In DaVinci Resolve</h2>
 <p><strong>Workspace › Scripts › Orbit</strong> has two scripts:</p>
 <ul>
@@ -118,10 +141,50 @@ comp is open, Orbit Link creates one at the media's size.</p>
 <p>The media lands in an <strong>Orbit</strong> folder of the Media Pool, then in the timeline at the playhead, on the <strong>first free
 track</strong> at that spot. If every track is taken, Orbit Link adds one. A video's picture and sound stay linked. <strong>Place</strong>
 also offers <em>New timeline</em> and <em>Media Pool only</em>.</p>
+<p>Three boxes under the settings:</p>
+<ul>
+<li><strong>One folder per project</strong>: files go to <em>Downloads › Orbit › Montage › project name</em>.</li>
+<li><strong>Subtitles</strong>: on a subtitle track of the timeline (see <a href="#subtitles">Subtitles</a>).</li>
+<li><strong>Whole playlist</strong>: see <a href="#playlists">Playlists</a>.</li>
+</ul>
+<p>While it is open, the window also picks up what you send <a href="#from-your-browser-right-click">from your browser</a>.</p>
 <blockquote>
-<p><strong>Free Resolve (19.1 and later)</strong> no longer shows script windows. In that case <strong>Orbit Link</strong> imports the clipboard
-directly, like <em>Paste into timeline</em>. In Resolve Studio the full window works.</p>
+<p><strong>Free Resolve</strong>: since 19.1, script windows need Resolve Studio. In that case <strong>Orbit Link</strong> imports the clipboard
+directly, like <em>Paste into timeline</em>. Since 21.1, Blackmagic limits the free version's scripts even more: if nothing
+happens, drag the files from <em>Downloads › Orbit › Montage</em> into the Media Pool. With Resolve Studio, everything works.</p>
 </blockquote>
+<h2 id="from-your-browser-right-click">From your browser (right-click)</h2>
+<p>The <strong>Orbit Link</strong> extension for Chrome, Edge and Brave adds <strong>Send to timeline</strong> to the right-click menu: on a video,
+an image, a link or anywhere on the page. The media goes to the Orbit Link panel open in After Effects, Premiere Pro
+or Resolve, which imports it with your settings. Clicking the extension's icon sends the page.</p>
+<p>Install it once:</p>
+<ol>
+<li><strong>Extensions › Orbit Link</strong> tab, <strong>Browser</strong> row › <strong>Install</strong>. Orbit opens the browser's extensions page and the
+   extension's folder, and copies its path.</li>
+<li>On the extensions page, turn on <strong>Developer mode</strong>.</li>
+<li>Click <strong>Load unpacked</strong> and pick the folder (or paste the copied path).</li>
+</ol>
+<p>If no panel is open when you send a media, Orbit tells you. The media waits 10 minutes: open the panel and it imports
+it right away.</p>
+<h2 id="subtitles">Subtitles</h2>
+<p>Tick <strong>Subtitles</strong>: Orbit fetches the video's subtitles (written or automatic) in your language, otherwise in the
+video's language, otherwise in English. With a <strong>range</strong>, they are shifted to its start.</p>
+<ul>
+<li><strong>After Effects</strong>: a <em>Subtitles</em> text layer above the video, one line per text keyframe, centred at the bottom.
+  Change the font or size like any text.</li>
+<li><strong>Premiere Pro</strong>: a caption track in the sequence, editable in the <em>Text</em> panel.</li>
+<li><strong>Resolve</strong>: a subtitle track in the timeline. If Resolve refuses to place it, the <code>.srt</code> file stays in the Media
+  Pool: drag it onto the timeline.</li>
+</ul>
+<p>The <code>.srt</code> file stays next to the video.</p>
+<h2 id="playlists">Playlists</h2>
+<p>Tick <strong>Playlist</strong> and paste a playlist link: all its videos (<strong>50 at most</strong>) are downloaded and stored in a project
+folder (a bin in Premiere Pro, a Media Pool folder in Resolve) named after the playlist. They do not go into the
+timeline. Without the box, only the video of the link is imported.</p>
+<h2 id="media-source">Media source</h2>
+<p>Every imported media keeps <strong>where it comes from</strong> in its <strong>comment</strong>: author or channel, site, publication date and
+link. It shows in the <em>Comment</em> column of the Project panel (After Effects, Premiere Pro) or the <em>Comments</em> column of
+the Media Pool (Resolve). Handy for credits and for finding the source later.</p>
 <h2 id="put-a-media-back">Put a media back</h2>
 <p>Every import stays in <strong>Recent</strong>, even after you close your editing software.</p>
 <ul>
@@ -174,14 +237,19 @@ directly, like <em>Paste into timeline</em>. In Resolve Studio the full window w
 <h2 id="where-the-files-go">Where the files go</h2>
 <ul>
 <li>By default: <strong>Downloads › Orbit › Montage</strong>.</li>
-<li>In After Effects with <em>Keep media next to the project</em>: an <strong>Orbit Media</strong> folder next to the saved project.</li>
+<li>In After Effects and Premiere Pro with <em>Keep media next to the project</em>: an <strong>Orbit Media</strong> folder next to the
+  saved project.</li>
+<li>In Resolve with <em>One folder per project</em>: <strong>Downloads › Orbit › Montage › project name</strong>.</li>
 </ul>
 <h2 id="from-your-scripts">From your scripts</h2>
 <p>Orbit Link uses the <strong><code>grab</code></strong> tool of the <a href="api.html">local API</a>, also available to your scripts, the <code>orbit</code> command
 and AI agents:</p>
 <pre><code class="language-text">orbit run grab --source &quot;https://youtu.be/…&quot; --quality 1080 --editFormat prores --start 1:23 --end 1:40
 orbit run grab --source clipboard
+orbit run grab --source &quot;https://youtu.be/…&quot; --subtitles --subLang en
+orbit run grab --source &quot;https://www.youtube.com/playlist?list=…&quot; --playlist
 </code></pre>
+<p>Each result file also gives <code>subtitles</code> (the <code>.srt</code>) and <code>source</code> (link, site, author, date).</p>
 <p><code>GET /v1/clipboard</code> tells what the clipboard holds (image, link or file).</p>
 <h2 id="troubleshooting">Troubleshooting</h2>
 <table>
@@ -194,7 +262,19 @@ orbit run grab --source clipboard
 <tbody>
 <tr>
 <td>The panel is not in <em>Window › Extensions</em></td>
-<td>Restart After Effects after installing. Otherwise, reinstall from the Extensions tab.</td>
+<td>Restart After Effects or Premiere Pro after installing. Otherwise, reinstall from the Extensions tab.</td>
+</tr>
+<tr>
+<td>The right-click does nothing, or « Orbit is not answering »</td>
+<td>Start Orbit. Check that the local API is on (Settings › API &amp; integrations) and uses port 47821.</td>
+</tr>
+<tr>
+<td>The browser extension is gone</td>
+<td>The loaded folder was moved or deleted: reinstall it from the Extensions tab, then load it again.</td>
+</tr>
+<tr>
+<td>No subtitles</td>
+<td>The video has none in your language or in English: the history line says so.</td>
 </tr>
 <tr>
 <td>« Orbit needs an update » or « Your Orbit does not know Orbit Link yet »</td>
@@ -225,8 +305,12 @@ orbit run grab --source clipboard
 </nav>
   </main>
   <aside class="toc"><p>On this page</p><ul><li><a href="#install">Install</a></li>
-<li><a href="#in-after-effects">In After Effects</a></li>
+<li><a href="#in-after-effects-and-premiere-pro">In After Effects and Premiere Pro</a></li>
 <li><a href="#in-davinci-resolve">In DaVinci Resolve</a></li>
+<li><a href="#from-your-browser-right-click">From your browser (right-click)</a></li>
+<li><a href="#subtitles">Subtitles</a></li>
+<li><a href="#playlists">Playlists</a></li>
+<li><a href="#media-source">Media source</a></li>
 <li><a href="#put-a-media-back">Put a media back</a></li>
 <li><a href="#editing-formats">Editing formats</a></li>
 <li><a href="#where-the-files-go">Where the files go</a></li>
@@ -235,11 +319,11 @@ orbit run grab --source clipboard
 </div>
 <footer class="foot">
   <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.4.0</span>
+  <span>v1.4.1</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1797280334" defer></script>
-<script src="../site.js?v=1797280334" defer></script>
+<script src="pages.js?v=1797284316" defer></script>
+<script src="../site.js?v=1797284316" defer></script>
 </body>
 </html>
