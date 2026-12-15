@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Orbit Link — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1797284316">
+<link rel="stylesheet" href="../style.css?v=1797296844">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -154,13 +154,14 @@ directly, like <em>Paste into timeline</em>. Since 21.1, Blackmagic limits the f
 happens, drag the files from <em>Downloads › Orbit › Montage</em> into the Media Pool. With Resolve Studio, everything works.</p>
 </blockquote>
 <h2 id="from-your-browser-right-click">From your browser (right-click)</h2>
-<p>The <strong>Orbit Link</strong> extension for Chrome, Edge and Brave adds <strong>Send to timeline</strong> to the right-click menu: on a video,
+<p>The <strong>Orbit Link</strong> extension for Chromium browsers (Chrome, Edge, Brave, Opera, Opera GX, Vivaldi…) adds <strong>Send to timeline</strong> to the right-click menu: on a video,
 an image, a link or anywhere on the page. The media goes to the Orbit Link panel open in After Effects, Premiere Pro
 or Resolve, which imports it with your settings. Clicking the extension's icon sends the page.</p>
 <p>Install it once:</p>
 <ol>
-<li><strong>Extensions › Orbit Link</strong> tab, <strong>Browser</strong> row › <strong>Install</strong>. Orbit opens the browser's extensions page and the
-   extension's folder, and copies its path.</li>
+<li><strong>Extensions › Orbit Link</strong> tab, <strong>Browser</strong> row › <strong>Install</strong>. Orbit lists your browsers (the default one
+   first): pick one under <strong>Load in</strong>. Orbit opens its extensions page (for example <code>opera://extensions</code> for Opera
+   GX) and the extension's folder, and copies its path.</li>
 <li>On the extensions page, turn on <strong>Developer mode</strong>.</li>
 <li>Click <strong>Load unpacked</strong> and pick the folder (or paste the copied path).</li>
 </ol>
@@ -173,8 +174,8 @@ video's language, otherwise in English. With a <strong>range</strong>, they are 
 <li><strong>After Effects</strong>: a <em>Subtitles</em> text layer above the video, one line per text keyframe, centred at the bottom.
   Change the font or size like any text.</li>
 <li><strong>Premiere Pro</strong>: a caption track in the sequence, editable in the <em>Text</em> panel.</li>
-<li><strong>Resolve</strong>: a subtitle track in the timeline. If Resolve refuses to place it, the <code>.srt</code> file stays in the Media
-  Pool: drag it onto the timeline.</li>
+<li><strong>Resolve</strong>: a subtitle track in the timeline. If subtitles are already placed after the playhead, the <code>.srt</code> file
+  stays in the Media Pool: drag it onto the timeline.</li>
 </ul>
 <p>The <code>.srt</code> file stays next to the video.</p>
 <h2 id="playlists">Playlists</h2>
@@ -319,11 +320,11 @@ orbit run grab --source &quot;https://www.youtube.com/playlist?list=…&quot; --
 </div>
 <footer class="foot">
   <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.4.1</span>
+  <span>v1.5.1</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1797284316" defer></script>
-<script src="../site.js?v=1797284316" defer></script>
+<script src="pages.js?v=1797296844" defer></script>
+<script src="../site.js?v=1797296844" defer></script>
 </body>
 </html>
