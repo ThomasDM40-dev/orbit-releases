@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI for video and 3D — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1797435236">
+<link rel="stylesheet" href="../style.css?v=1797443641">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -174,23 +174,32 @@ animation that does not move around, then <strong>Apply to my character</strong>
 <h3 id="edit-a-take-in-forge">Edit a take in Forge</h3>
 <p>A movement is wrong? The <strong>Forge</strong> button in a take's player opens the animation workshop, full screen.</p>
 <ul>
-<li><strong>Pick a bone</strong>: click a joint on the mannequin (or in the body map on the right), then turn it with the gizmo; the
-  hips can move too (<strong>Move</strong>). The animation, the curves and the X/Y/Z values follow during the gesture. The fix
-  eases over <strong>± 12 frames</strong> around the current frame (adjustable), or applies <strong>On the whole clip</strong>. <strong>X</strong> makes the
-  other side follow as a mirror.</li>
+<li><strong>Pick</strong>: click a ring or the mannequin's body (or the body map on the right). <strong>Shift + click</strong> adds, <strong>B</strong> picks with a
+  box. The box on the hips moves them; the circle on the floor moves the whole character.</li>
+<li><strong>Fix</strong>: drag the gizmo, or use <strong>G</strong> (move) and <strong>R</strong> (rotate). The animation, the curves and the X/Y/Z values follow
+  during the gesture. The fix eases over <strong>± 12 frames</strong> around the current frame (adjustable), or applies <strong>On the whole
+  clip</strong>. <strong>X</strong> (top bar) makes the other side follow as a mirror.</li>
 <li><strong>Several people</strong>: an <strong>Everyone</strong> take opens with all its characters. Click one in the view, or its button at the
   top, to edit it; <strong>Save</strong> keeps everybody's edits.</li>
 <li><strong>Layers</strong>: edits go into layers over the capture, which stays untouched (weight, mute, solo, lock, merge).</li>
 <li><strong>Curves</strong> and <strong>Dope sheet</strong>: Bézier graph editor (handles, interpolations, right-click) and keys per bone.</li>
 <li><strong>Physics</strong>: smoothed path, turns and joints, follow-through, jump arcs, feet locked to the floor.
   <strong>Playback</strong>: mirror, reverse, in place.</li>
-<li><strong>Onion skin</strong>, <strong>Trail</strong> and <strong>On the video</strong> (the 3D over the film, through its camera) help judge the motion.</li>
+<li><strong>Onion skin</strong> (count and step adjustable), <strong>Trail</strong> and <strong>On the video</strong> (the 3D over the film, through its camera) help judge the motion.</li>
 <li><strong>View controls</strong>: on first opening, pick <strong>Orbit</strong>, <strong>Blender</strong>, <strong>Maya</strong> or <strong>Unreal Engine</strong> controls (Blender's
   numpad, Unreal's right-click + WASD fly…). Change them in <strong>Layout</strong>.</li>
 <li><strong>Keyboard shortcuts</strong>: those of the chosen software. <strong>All shortcuts</strong> (bottom of the right panel) lists them; the ones
   marked <strong>Orbit</strong> are added by Orbit. Timeline keys work when the mouse is over the timeline.</li>
-<li><strong>G</strong> and <strong>R</strong> (Blender controls): move the hips or rotate the bone with the mouse. <strong>X</strong>, <strong>Y</strong>, <strong>Z</strong> pick the axis,
-  a value can be typed (<strong>R Z 45</strong>), <strong>Enter</strong> or a click confirms, <strong>Esc</strong> or a right click cancels.</li>
+<li><strong>G</strong> and <strong>R</strong>: <strong>X</strong>, <strong>Y</strong> or <strong>Z</strong> picks the axis; the same key again switches to the bone's own axes, a third time
+  frees it. <strong>R R</strong> rotates freely, <strong>Shift + X/Y/Z</strong> moves on the other two axes. A value can be typed (<strong>R Z 45</strong>).
+  <strong>Ctrl</strong>: in steps; <strong>Shift</strong>: ten times finer. <strong>Enter</strong> or a click confirms, <strong>Esc</strong> or a right click cancels.</li>
+<li><strong>Axes</strong>, <strong>Pivot</strong>, <strong>Snap</strong>: global, bone, view or parent axes; the point the selection turns around; rotation and
+  movement steps.</li>
+<li><strong>Rig</strong>: <strong>IK</strong> per arm and leg. The hand or foot leads (box) and the elbow or knee can be aimed (diamond); a foot on IK
+  stays planted when the hips move. The sliders adjust arms, posture, chest and head over the whole take.</li>
+<li><strong>Views</strong>: click an axis of the widget at the top right to look from that side, click again for the other side; hold
+  <strong>Alt</strong> while turning the view to align with the nearest side. <strong>Four views</strong> shows top, front, right and perspective.</li>
+<li><strong>Show</strong> and <strong>Render</strong>: bones, controls, wireframe, grid, shadow; colors, clay, matcap, toon, silhouette.</li>
 <li><strong>Poses</strong>: <strong>Ctrl+C</strong> copies the pose, <strong>Ctrl+V</strong> pastes it at the current frame, <strong>Ctrl+Shift+V</strong> pastes it mirrored.</li>
 <li><strong>Layout</strong>: <strong>Animation</strong>, <strong>Curves</strong> and <strong>Pose</strong> workspaces; drag panel edges; <strong>T</strong> and <strong>N</strong> hide panels,
   <strong>Ctrl+Space</strong> keeps the 3D view alone.</li>
@@ -212,11 +221,11 @@ animation that does not move around, then <strong>Apply to my character</strong>
 </div>
 <footer class="foot">
   <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.5.8</span>
+  <span>v1.6.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1797435236" defer></script>
-<script src="../site.js?v=1797435236" defer></script>
+<script src="pages.js?v=1797443641" defer></script>
+<script src="../site.js?v=1797443641" defer></script>
 </body>
 </html>

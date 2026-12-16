@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IA pour la vidéo et la 3D — Orbit</title>
 <link rel="icon" href="logos/orbit.png">
-<link rel="stylesheet" href="style.css?v=1797435236">
+<link rel="stylesheet" href="style.css?v=1797443641">
 </head>
 <body>
 <a class="skip" href="#content">Aller au contenu</a>
@@ -180,10 +180,11 @@ place (sans déplacement)</strong> pour une animation qui ne se déplace pas, pu
 <h3 id="retoucher-une-prise-dans-forge">Retoucher une prise dans Forge</h3>
 <p>Un mouvement n'est pas bon ? Le bouton <strong>Forge</strong> du lecteur d'une prise ouvre l'atelier d'animation, en plein écran.</p>
 <ul>
-<li><strong>Choisir un os</strong> : cliquez une articulation sur le mannequin (ou dans la silhouette à droite), puis tournez-la avec
-  la poignée ; les hanches se déplacent aussi (<strong>Déplacer</strong>). L'animation, les courbes et les valeurs X/Y/Z suivent
-  pendant le geste. La correction s'adoucit sur <strong>± 12 images</strong> autour de l'image courante (réglable), ou s'applique
-  <strong>Sur tout le clip</strong>. <strong>X</strong> fait suivre le côté opposé en miroir.</li>
+<li><strong>Choisir</strong> : cliquez un anneau ou le corps du mannequin (ou la silhouette à droite). <strong>Maj + clic</strong> en ajoute,
+  <strong>B</strong> choisit par cadre. La boîte aux hanches les déplace ; le cercle au sol déplace le personnage entier.</li>
+<li><strong>Corriger</strong> : tirez la poignée, ou <strong>G</strong> (déplacer) et <strong>R</strong> (tourner). L'animation, les courbes et les valeurs
+  X/Y/Z suivent pendant le geste. La correction s'adoucit sur <strong>± 12 images</strong> autour de l'image courante (réglable),
+  ou s'applique <strong>Sur tout le clip</strong>. <strong>X</strong> (barre du haut) fait suivre le côté opposé en miroir.</li>
 <li><strong>Plusieurs personnes</strong> : une prise <strong>Tout le monde</strong> s'ouvre avec tous ses personnages. Cliquez l'un d'eux dans la vue,
   ou son bouton en haut, pour le modifier ; <strong>Enregistrer</strong> garde les retouches de tous.</li>
 <li><strong>Calques</strong> : les retouches vont dans des calques posés sur la capture, qui reste intacte (poids, muet, solo,
@@ -191,13 +192,21 @@ place (sans déplacement)</strong> pour une animation qui ne se déplace pas, pu
 <li><strong>Courbes</strong> et <strong>Feuille d'expo</strong> : éditeur de courbes Bézier (poignées, interpolations, clic droit) et clés par os.</li>
 <li><strong>Physique</strong> : trajectoire, rotations et articulations lissées, inertie, arcs de saut, pieds collés au sol.
   <strong>Lecture</strong> : miroir, à l'envers, sur place.</li>
-<li><strong>Pelures</strong>, <strong>Trajectoire</strong> et <strong>Sur la vidéo</strong> (la 3D posée sur le film, par sa caméra) aident à juger le geste.</li>
+<li><strong>Pelures</strong> (nombre et écart réglables), <strong>Trajectoire</strong> et <strong>Sur la vidéo</strong> (la 3D posée sur le film, par sa caméra) aident à juger le geste.</li>
 <li><strong>Commandes de la vue</strong> : à la première ouverture, choisissez celles d'<strong>Orbit</strong>, <strong>Blender</strong>, <strong>Maya</strong> ou
   <strong>Unreal Engine</strong> (pavé numérique de Blender, vol au clic droit + ZQSD d'Unreal…). Modifiable dans <strong>Disposition</strong>.</li>
 <li><strong>Raccourcis clavier</strong> : ceux du logiciel choisi. <strong>Tous les raccourcis</strong> (en bas du panneau de droite) les liste ; ceux
   marqués <strong>Orbit</strong> sont ajoutés par Orbit. Les touches de la timeline agissent quand la souris est dessus.</li>
-<li><strong>G</strong> et <strong>R</strong> (commandes de Blender) : déplacer les hanches ou tourner l'os à la souris. <strong>X</strong>, <strong>Y</strong>, <strong>Z</strong> choisissent
-  l'axe, une valeur se tape au clavier (<strong>R Z 45</strong>), <strong>Entrée</strong> ou clic valide, <strong>Échap</strong> ou clic droit annule.</li>
+<li><strong>G</strong> et <strong>R</strong> : <strong>X</strong>, <strong>Y</strong> ou <strong>Z</strong> choisit l'axe ; la même touche une 2e fois passe aux axes de l'os, une 3e fois
+  libère. <strong>R R</strong> tourne librement, <strong>Maj + X/Y/Z</strong> déplace sur les deux autres axes. Une valeur se tape au clavier
+  (<strong>R Z 45</strong>). <strong>Ctrl</strong> : par crans ; <strong>Maj</strong> : dix fois plus fin. <strong>Entrée</strong> ou clic valide, <strong>Échap</strong> ou clic droit annule.</li>
+<li><strong>Axes</strong>, <strong>Pivot</strong>, <strong>Aimant</strong> : axes globaux, de l'os, de la vue ou de l'os parent ; point autour duquel la sélection
+  tourne ; crans de rotation et de déplacement.</li>
+<li><strong>Rig</strong> : <strong>IK</strong> par bras et par jambe. La main ou le pied mène (boîte) et le coude ou le genou s'oriente (losange) ; un
+  pied en IK reste posé quand les hanches bougent. Les curseurs règlent bras, posture, buste et tête sur toute la prise.</li>
+<li><strong>Vues</strong> : cliquez un axe du repère en haut à droite pour regarder de ce côté, recliquez pour l'autre côté ; <strong>Alt</strong> en
+  tournant la vue s'aligne sur le côté le plus proche. <strong>Quatre vues</strong> montre dessus, face, droite et perspective.</li>
+<li><strong>Afficher</strong> et <strong>Rendu</strong> : os, contrôles, fil de fer, grille, ombre ; couleurs, argile, matcap, dessin animé, silhouette.</li>
 <li><strong>Poses</strong> : <strong>Ctrl+C</strong> copie la pose, <strong>Ctrl+V</strong> la colle à l'image courante, <strong>Ctrl+Maj+V</strong> la colle en miroir.</li>
 <li><strong>Disposition</strong> : espaces <strong>Animation</strong>, <strong>Courbes</strong> et <strong>Pose</strong> ; glissez les bords des panneaux ; <strong>T</strong> et <strong>N</strong>
   cachent les panneaux, <strong>Ctrl+Espace</strong> garde la vue 3D seule.</li>
@@ -219,11 +228,11 @@ version modifiée. <strong>Réinitialiser</strong> dans la barre de réparation 
 </div>
 <footer class="foot">
   <span><img src="logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.5.8</span>
+  <span>v1.6.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Les noms et logos cités (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) appartiennent à leurs propriétaires ; ils désignent ici des sites et des logiciels compatibles.</small>
 </footer>
-<script src="pages.js?v=1797435236" defer></script>
-<script src="site.js?v=1797435236" defer></script>
+<script src="pages.js?v=1797443641" defer></script>
+<script src="site.js?v=1797443641" defer></script>
 </body>
 </html>
