@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI for video and 3D — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1797443641">
+<link rel="stylesheet" href="../style.css?v=1797464162">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -147,32 +147,52 @@ for Blender, Unreal, Unity or Substance. Part of <a href="premium.html">Orbit Pr
 <p>Turns a <strong>video</strong> into a <strong>3D animation</strong>: the filmed person's movement becomes an animated skeleton, with no
 suit or sensors. Part of <a href="premium.html">Orbit Premium</a>; NVIDIA card required.</p>
 <figure><a href="images/mocap.jpg"><img alt="AI Mocap" src="images/mocap.jpg" loading="lazy"></a><figcaption>AI Mocap</figcaption></figure>
+<p>The tab has three pages at the top: <strong>Capture</strong>, <strong>Editing</strong> and <strong>Send</strong>.</p>
+<h3 id="capture">Capture</h3>
 <ol>
 <li><strong>Install AI mocap</strong> (once).</li>
-<li><strong>Video</strong>: paste a link or drop a file. Best result: the whole body in frame, no cuts. Choose the start and
-   the duration; a video longer than one minute is read in pieces, then
-   joined into one continuous take.</li>
-<li><strong>People</strong>: the one most present in the video, or another one.</li>
+<li><strong>Video</strong>: paste a link or drop a file. Best result: the whole body in frame, no cuts. Choose the part to
+   capture; a video longer than one minute is read in pieces, then joined into one continuous take.</li>
+<li><strong>People</strong>: the one most present in the video, or the ones you pick in the picture.</li>
 <li><strong>Camera</strong>: <strong>Auto</strong> (Orbit detects whether the camera moves), <strong>Fixed</strong> (camera on a tripod, the most
    stable) or <strong>Moving</strong> (pan, tracking shot, handheld: the camera movement is removed).</li>
-<li><strong>Motion quality</strong>: <strong>Ground contacts</strong> (flat floor, stairs or free), foot locking, hands on support
-   (push-ups, walls), <strong>Smoothing</strong> (from none to strong).</li>
+<li><strong>Type of motion</strong>: walk, dance, fight, floor or stairs. One click sets ground contacts and smoothing;
+   <strong>Motion quality</strong> adjusts them one by one.</li>
 <li><strong>Face (ARKit expressions)</strong> option: also records facial expressions (Live Link Face CSV).</li>
-<li><strong>Capture motion</strong>. The <strong>Live preview</strong> shows the detected body points during the computation.</li>
+<li><strong>Capture motion</strong>. <strong>Live tracking</strong> shows the detected body points during the computation.</li>
 </ol>
+<p>While a capture runs, set up the next one: it joins the <strong>Queue</strong> with its own settings.</p>
+<h3 id="editing">Editing</h3>
+<p>Pick a take in <strong>Clips</strong>: it plays with its video (film, 3D over the video, 3D or side by side). The timeline shows
+the parts to check and the planted feet. <strong>Fix</strong> redoes one part, <strong>Auto repair</strong> redoes them all, and <strong>Shift + drag</strong>
+on the timeline picks a part by hand.</p>
+<p><strong>Editing</strong> mode, above the timeline, puts several takes end to end, joined on the floor and facing the right way:</p>
+<ul>
+<li>Add takes with the <strong>+</strong> button of the <strong>Clips</strong> panel.</li>
+<li>On the timeline, drag a clip to move it, or its edges to shorten it. <strong>Cut</strong> (or <strong>S</strong>) cuts it at the playhead.</li>
+<li>Click a clip to set its speed, its blend and its edges.</li>
+<li><strong>Seamless loop</strong> joins the end to the start; <strong>Find the best loop</strong> looks for the part of the clip that repeats best.</li>
+<li><strong>Create the take</strong>: the edit joins your clips as a normal take.</li>
+</ul>
+<h3 id="send">Send</h3>
+<p>Tick one or more takes, choose the frame rate, then export them or send them to Blender.</p>
+<h3 id="arrange-the-panels">Arrange the panels</h3>
+<p>Drag a panel by its name to move it, or drop it into another one to stack them. Drag the separators to resize;
+double-click the name to enlarge the panel. <strong>Layout</strong> reopens a hidden panel or restores the default layout.</p>
+<h3 id="formats-and-film-camera">Formats and film camera</h3>
 <p><strong>Export as</strong> BVH, FBX, GLB or .blend. FBX, GLB and .blend need <a href="https://www.blender.org">Blender</a> (free):
 without it, only the BVH is created. Ready-made profiles for Blender, Unreal Engine and Mixamo.</p>
 <p><strong>Film camera</strong>: FBX, GLB and .blend also hold the video's camera, frame by frame (position, aim, zoom). The .blend
 also shows the video behind it (a « … - camera background.mp4 » file next to the take): in camera view (numpad 0),
-the skeleton or your character sits on the person filmed. In Orbit's player, the <strong>On the video</strong> button shows the
+the skeleton or your character sits on the person filmed. In Orbit's player, the <strong>3D over the video</strong> view shows the
 same. With <strong>Live Blender</strong>, the <strong>Film camera</strong> switch adds it to your project too, at its own frame rate (24 fps
 included).</p>
 <h3 id="apply-it-to-your-character">Apply it to your character</h3>
-<p>In <strong>Character</strong>, pick your model (FBX, GLB, VRM or .blend): Orbit recognises its bones on its own (Mixamo,
-Unreal, Unity, Rigify, VRoid…). <strong>Adjust bones</strong> lets you fix a match. Tick <strong>In place (no travel)</strong> for an
-animation that does not move around, then <strong>Apply to my character</strong> and <strong>Open in Blender</strong>.</p>
+<p>In <strong>Character and formats</strong>, pick your model (FBX, GLB, VRM or .blend): Orbit finds its bones, its rig and its root on its
+own (Mixamo, Unreal, Unity, Rigify, Auto-Rig Pro, VRoid…), even with unknown names. <strong>Adjust bones</strong> lets you fix a match.
+Tick <strong>In place (no travel)</strong> for an animation that does not move around.</p>
 <h3 id="edit-a-take-in-forge">Edit a take in Forge</h3>
-<p>A movement is wrong? The <strong>Forge</strong> button in a take's player opens the animation workshop, full screen.</p>
+<p>A movement is wrong? The <strong>Retouch by hand in Forge</strong> button opens the animation workshop, full screen.</p>
 <ul>
 <li><strong>Pick</strong>: click a ring or the mannequin's body (or the body map on the right). <strong>Shift + click</strong> adds, <strong>B</strong> picks with a
   box. The box on the hips moves them; the circle on the floor moves the whole character.</li>
@@ -221,11 +241,11 @@ animation that does not move around, then <strong>Apply to my character</strong>
 </div>
 <footer class="foot">
   <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.6.0</span>
+  <span>v1.7.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1797443641" defer></script>
-<script src="../site.js?v=1797443641" defer></script>
+<script src="pages.js?v=1797464162" defer></script>
+<script src="../site.js?v=1797464162" defer></script>
 </body>
 </html>

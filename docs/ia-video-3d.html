@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IA pour la vidéo et la 3D — Orbit</title>
 <link rel="icon" href="logos/orbit.png">
-<link rel="stylesheet" href="style.css?v=1797443641">
+<link rel="stylesheet" href="style.css?v=1797464162">
 </head>
 <body>
 <a class="skip" href="#content">Aller au contenu</a>
@@ -152,33 +152,56 @@ Blender, Unreal, Unity ou Substance. Fait partie d'<a href="premium.html">Orbit 
 <p>Transforme une <strong>vidéo</strong> en <strong>animation 3D</strong> : le mouvement de la personne filmée devient un squelette animé,
 sans combinaison ni capteurs. Fait partie d'<a href="premium.html">Orbit Premium</a> ; carte NVIDIA requise.</p>
 <figure><a href="images/mocap.jpg"><img alt="Mocap IA" src="images/mocap.jpg" loading="lazy"></a><figcaption>Mocap IA</figcaption></figure>
+<p>L'onglet a trois pages, en haut : <strong>Capturer</strong>, <strong>Monter</strong> et <strong>Envoyer</strong>.</p>
+<h3 id="capturer">Capturer</h3>
 <ol>
 <li><strong>Installer la mocap IA</strong> (une seule fois).</li>
 <li><strong>Vidéo</strong> : collez un lien ou glissez un fichier. Meilleur résultat : le corps entier dans le cadre, sans
-   coupe de plan. Choisissez le <strong>Début</strong> et la <strong>Durée</strong> ; une vidéo de plus d'une minute est lue
-   par morceaux puis raccordée en une seule prise continue.</li>
-<li><strong>Personnes</strong> : la plus présente dans la vidéo, ou une autre.</li>
+   coupe de plan. Choisissez le passage ; une vidéo de plus d'une minute est lue par morceaux puis raccordée en
+   une seule prise continue.</li>
+<li><strong>Personnes</strong> : la plus présente dans la vidéo, ou celles que vous choisissez dans l'image.</li>
 <li><strong>Caméra</strong> : <strong>Auto</strong> (Orbit détecte si la caméra bouge), <strong>Fixe</strong> (caméra sur pied, le plus stable) ou
    <strong>En mouvement</strong> (panoramique, travelling, caméra à l'épaule : le mouvement de la caméra est retiré).</li>
-<li><strong>Qualité du mouvement</strong> : <strong>Contacts au sol</strong> (<strong>Sol plat</strong>, <strong>Escaliers</strong> ou <strong>Libres</strong>), verrouillage
-   des pieds, <strong>Mains en appui</strong> (pompes, murs), <strong>Lissage</strong> (de <strong>Aucun</strong> à <strong>Fort</strong>).</li>
+<li><strong>Type de mouvement</strong> : marche, danse, combat, sol ou escaliers. Un clic règle les contacts au sol et le lissage ;
+   <strong>Qualité du mouvement</strong> permet de les ajuster un par un.</li>
 <li>Option <strong>Visage (expressions ARKit)</strong> : enregistre aussi les expressions du visage (CSV Live Link Face).</li>
-<li><strong>Capturer le mouvement</strong>. L'<strong>Aperçu en direct</strong> montre les points du corps détectés pendant le calcul.</li>
+<li><strong>Capturer le mouvement</strong>. <strong>Suivi en direct</strong> montre les points du corps détectés pendant le calcul.</li>
 </ol>
+<p>Pendant une capture, préparez la suivante : elle rejoint la <strong>File d'attente</strong> avec ses propres réglages.</p>
+<h3 id="monter">Monter</h3>
+<p>Choisissez une prise dans <strong>Clips</strong> : elle se joue avec sa vidéo (<strong>Film</strong>, <strong>3D sur la vidéo</strong>, <strong>3D</strong> ou <strong>Côte à côte</strong>).
+La timeline montre les passages à vérifier et les pieds posés. <strong>Corriger</strong> refait un passage, <strong>Réparation auto</strong> les
+refait tous, et <strong>Maj + glisser</strong> sur la timeline choisit un passage à la main.</p>
+<p><strong>Montage</strong>, au-dessus de la timeline, met plusieurs prises bout à bout, raccordées au sol et dans la bonne direction :</p>
+<ul>
+<li>Ajoutez des prises avec le bouton <strong>+</strong> du panneau <strong>Clips</strong>.</li>
+<li>Sur la timeline, glissez un clip pour le changer de place, ou ses bords pour le raccourcir. <strong>Couper</strong> (ou <strong>S</strong>) le
+  coupe à la tête de lecture.</li>
+<li>Cliquez un clip pour régler sa vitesse, son fondu et ses bords.</li>
+<li><strong>Boucle sans raccord visible</strong> relie la fin au début ; <strong>Trouver la meilleure boucle</strong> cherche le passage qui se
+  répète le mieux dans le clip choisi.</li>
+<li><strong>Créer la prise</strong> : le montage rejoint vos clips comme une prise normale.</li>
+</ul>
+<h3 id="envoyer">Envoyer</h3>
+<p>Cochez une ou plusieurs prises, choisissez les <strong>Images par seconde</strong>, puis <strong>Exporter</strong> ou <strong>Envoyer dans Blender</strong>.</p>
+<h3 id="organiser-les-panneaux">Organiser les panneaux</h3>
+<p>Glissez un panneau par son nom pour le déplacer, ou dans un autre pour les empiler. Glissez les séparations pour
+redimensionner ; un double-clic sur le nom agrandit le panneau. <strong>Disposition</strong> rouvre un panneau caché ou remet la
+disposition de départ.</p>
+<h3 id="formats-et-caméra-du-film">Formats et caméra du film</h3>
 <p><strong>Exporter en</strong> BVH, FBX, GLB ou .blend. FBX, GLB et .blend demandent <a href="https://www.blender.org">Blender</a>
 (gratuit) : sans lui, seul le BVH est créé. Profils prêts pour Blender, Unreal Engine et Mixamo.</p>
 <p><strong>Caméra du film</strong> : FBX, GLB et .blend contiennent aussi la caméra de la vidéo, image par image (position, visée,
 zoom). Le .blend montre en plus la vidéo derrière elle (fichier « … - fond caméra.mp4 » à côté de la prise) : en vue
 caméra (pavé numérique 0), le squelette ou votre personnage est posé sur la personne filmée. Dans le lecteur d'Orbit,
-le bouton <strong>Sur la vidéo</strong> montre la même chose. Avec <strong>Blender en direct</strong>, l'interrupteur <strong>Caméra du film</strong> l'ajoute
+la vue <strong>3D sur la vidéo</strong> montre la même chose. Avec <strong>Blender en direct</strong>, l'interrupteur <strong>Caméra du film</strong> l'ajoute
 aussi dans votre projet, à sa cadence (24 i/s compris).</p>
 <h3 id="appliquer-sur-votre-personnage">Appliquer sur votre personnage</h3>
-<p>Dans <strong>Personnage</strong>, choisissez votre modèle (FBX, GLB, VRM ou .blend) : Orbit reconnaît tout seul ses os
-(Mixamo, Unreal, Unity, Rigify, VRoid…). <strong>Ajuster les os</strong> permet de corriger une association. Cochez <strong>Sur
-place (sans déplacement)</strong> pour une animation qui ne se déplace pas, puis <strong>Appliquer sur mon personnage</strong> et
-<strong>Ouvrir dans Blender</strong>.</p>
+<p>Dans <strong>Personnage et formats</strong>, choisissez votre modèle (FBX, GLB, VRM ou .blend) : Orbit trouve tout seul ses os, son rig
+et sa racine (Mixamo, Unreal, Unity, Rigify, Auto-Rig Pro, VRoid…), même avec des noms inconnus. <strong>Ajuster les os</strong> permet
+de corriger une association. Cochez <strong>Sur place (sans déplacement)</strong> pour une animation qui ne se déplace pas.</p>
 <h3 id="retoucher-une-prise-dans-forge">Retoucher une prise dans Forge</h3>
-<p>Un mouvement n'est pas bon ? Le bouton <strong>Forge</strong> du lecteur d'une prise ouvre l'atelier d'animation, en plein écran.</p>
+<p>Un mouvement n'est pas bon ? Le bouton <strong>Retoucher à la main dans Forge</strong> ouvre l'atelier d'animation, en plein écran.</p>
 <ul>
 <li><strong>Choisir</strong> : cliquez un anneau ou le corps du mannequin (ou la silhouette à droite). <strong>Maj + clic</strong> en ajoute,
   <strong>B</strong> choisit par cadre. La boîte aux hanches les déplace ; le cercle au sol déplace le personnage entier.</li>
@@ -228,11 +251,11 @@ version modifiée. <strong>Réinitialiser</strong> dans la barre de réparation 
 </div>
 <footer class="foot">
   <span><img src="logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.6.0</span>
+  <span>v1.7.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Les noms et logos cités (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) appartiennent à leurs propriétaires ; ils désignent ici des sites et des logiciels compatibles.</small>
 </footer>
-<script src="pages.js?v=1797443641" defer></script>
-<script src="site.js?v=1797443641" defer></script>
+<script src="pages.js?v=1797464162" defer></script>
+<script src="site.js?v=1797464162" defer></script>
 </body>
 </html>
