@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IA pour la vidéo et la 3D — Orbit</title>
 <link rel="icon" href="logos/orbit.png">
-<link rel="stylesheet" href="style.css?v=1797418889">
+<link rel="stylesheet" href="style.css?v=1797428126">
 </head>
 <body>
 <a class="skip" href="#content">Aller au contenu</a>
@@ -177,6 +177,26 @@ aussi dans votre projet, à sa cadence (24 i/s compris).</p>
 (Mixamo, Unreal, Unity, Rigify, VRoid…). <strong>Ajuster les os</strong> permet de corriger une association. Cochez <strong>Sur
 place (sans déplacement)</strong> pour une animation qui ne se déplace pas, puis <strong>Appliquer sur mon personnage</strong> et
 <strong>Ouvrir dans Blender</strong>.</p>
+<h3 id="retoucher-une-prise-dans-forge">Retoucher une prise dans Forge</h3>
+<p>Un mouvement n'est pas bon ? Le bouton <strong>Forge</strong> du lecteur d'une prise ouvre l'atelier d'animation, en plein écran.</p>
+<ul>
+<li><strong>Choisir un os</strong> : cliquez une articulation sur le mannequin (ou dans la silhouette à droite), puis tournez-la avec
+  la poignée ; les hanches se déplacent aussi (<strong>Déplacer</strong>). L'animation, les courbes et les valeurs X/Y/Z suivent
+  pendant le geste. La correction s'adoucit sur <strong>± 12 images</strong> autour de l'image courante (réglable), ou s'applique
+  <strong>Sur tout le clip</strong>. <strong>X</strong> fait suivre le côté opposé en miroir.</li>
+<li><strong>Calques</strong> : les retouches vont dans des calques posés sur la capture, qui reste intacte (poids, muet, solo,
+  verrou, fusion).</li>
+<li><strong>Courbes</strong> et <strong>Feuille d'expo</strong> : éditeur de courbes Bézier (poignées, interpolations, clic droit) et clés par os.</li>
+<li><strong>Physique</strong> : trajectoire, rotations et articulations lissées, inertie, arcs de saut, pieds collés au sol.
+  <strong>Lecture</strong> : miroir, à l'envers, sur place.</li>
+<li><strong>Pelures</strong>, <strong>Trajectoire</strong> et <strong>Sur la vidéo</strong> (la 3D posée sur le film, par sa caméra) aident à juger le geste.</li>
+<li><strong>Commandes de la vue</strong> : à la première ouverture, choisissez celles d'<strong>Orbit</strong>, <strong>Blender</strong>, <strong>Maya</strong> ou
+  <strong>Unreal Engine</strong> (pavé numérique de Blender, vol au clic droit + ZQSD d'Unreal…). Modifiable dans <strong>Disposition</strong>.</li>
+<li><strong>Disposition</strong> : espaces <strong>Animation</strong>, <strong>Courbes</strong> et <strong>Pose</strong> ; glissez les bords des panneaux ; <strong>T</strong> et <strong>N</strong>
+  cachent les panneaux, <strong>Ctrl+Espace</strong> garde la vue 3D seule.</li>
+</ul>
+<p><strong>Enregistrer</strong> (Ctrl+S) ré-exporte BVH, FBX, GLB, .blend et votre personnage ; <strong>Envoyer vers Blender</strong> prend la
+version modifiée. <strong>Réinitialiser</strong> dans la barre de réparation revient à la prise d'origine.</p>
 </article>
 <nav class="pager">
 <a class="prev" href="ia-image.html"><span>Précédent</span>IA pour l&#x27;image</a>
@@ -192,11 +212,11 @@ place (sans déplacement)</strong> pour une animation qui ne se déplace pas, pu
 </div>
 <footer class="foot">
   <span><img src="logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.5.6</span>
+  <span>v1.5.7</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Les noms et logos cités (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) appartiennent à leurs propriétaires ; ils désignent ici des sites et des logiciels compatibles.</small>
 </footer>
-<script src="pages.js?v=1797418889" defer></script>
-<script src="site.js?v=1797418889" defer></script>
+<script src="pages.js?v=1797428126" defer></script>
+<script src="site.js?v=1797428126" defer></script>
 </body>
 </html>

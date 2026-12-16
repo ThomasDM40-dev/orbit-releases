@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI for video and 3D — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1797418889">
+<link rel="stylesheet" href="../style.css?v=1797428126">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -171,6 +171,25 @@ included).</p>
 <p>In <strong>Character</strong>, pick your model (FBX, GLB, VRM or .blend): Orbit recognises its bones on its own (Mixamo,
 Unreal, Unity, Rigify, VRoid…). <strong>Adjust bones</strong> lets you fix a match. Tick <strong>In place (no travel)</strong> for an
 animation that does not move around, then <strong>Apply to my character</strong> and <strong>Open in Blender</strong>.</p>
+<h3 id="edit-a-take-in-forge">Edit a take in Forge</h3>
+<p>A movement is wrong? The <strong>Forge</strong> button in a take's player opens the animation workshop, full screen.</p>
+<ul>
+<li><strong>Pick a bone</strong>: click a joint on the mannequin (or in the body map on the right), then turn it with the gizmo; the
+  hips can move too (<strong>Move</strong>). The animation, the curves and the X/Y/Z values follow during the gesture. The fix
+  eases over <strong>± 12 frames</strong> around the current frame (adjustable), or applies <strong>On the whole clip</strong>. <strong>X</strong> makes the
+  other side follow as a mirror.</li>
+<li><strong>Layers</strong>: edits go into layers over the capture, which stays untouched (weight, mute, solo, lock, merge).</li>
+<li><strong>Curves</strong> and <strong>Dope sheet</strong>: Bézier graph editor (handles, interpolations, right-click) and keys per bone.</li>
+<li><strong>Physics</strong>: smoothed path, turns and joints, follow-through, jump arcs, feet locked to the floor.
+  <strong>Playback</strong>: mirror, reverse, in place.</li>
+<li><strong>Onion skin</strong>, <strong>Trail</strong> and <strong>On the video</strong> (the 3D over the film, through its camera) help judge the motion.</li>
+<li><strong>View controls</strong>: on first opening, pick <strong>Orbit</strong>, <strong>Blender</strong>, <strong>Maya</strong> or <strong>Unreal Engine</strong> controls (Blender's
+  numpad, Unreal's right-click + WASD fly…). Change them in <strong>Layout</strong>.</li>
+<li><strong>Layout</strong>: <strong>Animation</strong>, <strong>Curves</strong> and <strong>Pose</strong> workspaces; drag panel edges; <strong>T</strong> and <strong>N</strong> hide panels,
+  <strong>Ctrl+Space</strong> keeps the 3D view alone.</li>
+</ul>
+<p><strong>Save</strong> (Ctrl+S) re-exports BVH, FBX, GLB, .blend and your character; <strong>Send to Blender</strong> takes the edited version.
+<strong>Reset</strong> in the repair bar goes back to the original take.</p>
 </article>
 <nav class="pager">
 <a class="prev" href="ia-image.html"><span>Previous</span>AI for images</a>
@@ -186,11 +205,11 @@ animation that does not move around, then <strong>Apply to my character</strong>
 </div>
 <footer class="foot">
   <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.5.6</span>
+  <span>v1.5.7</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1797418889" defer></script>
-<script src="../site.js?v=1797418889" defer></script>
+<script src="pages.js?v=1797428126" defer></script>
+<script src="../site.js?v=1797428126" defer></script>
 </body>
 </html>
