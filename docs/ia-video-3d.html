@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IA pour la vidéo et la 3D — Orbit</title>
 <link rel="icon" href="logos/orbit.png">
-<link rel="stylesheet" href="style.css?v=1797464162">
+<link rel="stylesheet" href="style.css?v=1797991784">
 </head>
 <body>
 <a class="skip" href="#content">Aller au contenu</a>
@@ -164,10 +164,29 @@ sans combinaison ni capteurs. Fait partie d'<a href="premium.html">Orbit Premium
    <strong>En mouvement</strong> (panoramique, travelling, caméra à l'épaule : le mouvement de la caméra est retiré).</li>
 <li><strong>Type de mouvement</strong> : marche, danse, combat, sol ou escaliers. Un clic règle les contacts au sol et le lissage ;
    <strong>Qualité du mouvement</strong> permet de les ajuster un par un.</li>
-<li>Option <strong>Visage (expressions ARKit)</strong> : enregistre aussi les expressions du visage (CSV Live Link Face).</li>
+<li>Option <strong>Visage (expressions ARKit)</strong> : enregistre aussi les expressions du visage. Voir <a href="#capturer-le-visage">Capturer le visage</a>.</li>
 <li><strong>Capturer le mouvement</strong>. <strong>Suivi en direct</strong> montre les points du corps détectés pendant le calcul.</li>
 </ol>
 <p>Pendant une capture, préparez la suivante : elle rejoint la <strong>File d'attente</strong> avec ses propres réglages.</p>
+<h3 id="capturer-le-visage">Capturer le visage</h3>
+<p>Cochez <strong>Visage (expressions ARKit)</strong> avant la capture. Orbit choisit seul la meilleure méthode disponible sur votre PC :</p>
+<ul>
+<li><strong>Avec Unreal Engine</strong> (5.6 ou plus récent, avec son plugin MetaHuman) : Orbit utilise MetaHuman Animator, l'outil
+  d'Epic, sans ouvrir de fenêtre. C'est le plus précis : clins d'œil, dents, lèvres pincées, joues, nez et mâchoire
+  suivent le film. L'étape <strong>Visage précis avec Unreal Engine</strong> ajoute environ une minute par morceau de vidéo.</li>
+<li><strong>Sans Unreal Engine</strong> : Orbit utilise son suivi du visage intégré, plus rapide. La bouche, les paupières et le regard
+  suivent bien le film. Les sourcils sont moins fiables quand la tête bouge beaucoup.</li>
+</ul>
+<p>Il n'y a rien à régler : si Unreal Engine est installé, il est utilisé. Pour un bon résultat, le visage doit être net,
+assez grand dans l'image et plutôt de face.</p>
+<p>Le visage capturé sert ensuite à :</p>
+<ul>
+<li><strong>Une MetaHuman dans Blender</strong>, avec <strong>Blender en direct</strong> et une extension qui anime son visage (Rigify For UE par
+  exemple) : ses propres manettes sont animées, jusqu'à environ 150 avec Unreal Engine.</li>
+<li><strong>Un personnage avec un visage ARKit</strong> (52 formes : <code>jawOpen</code>, <code>eyeBlinkLeft</code>…) : les expressions sont dans son FBX, son
+  GLB ou son .blend.</li>
+<li><strong>Unreal Engine</strong> : le fichier <strong>CSV Live Link Face</strong>, à côté de la prise, s'importe pour animer une MetaHuman.</li>
+</ul>
 <h3 id="monter">Monter</h3>
 <p>Choisissez une prise dans <strong>Clips</strong> : elle se joue avec sa vidéo (<strong>Film</strong>, <strong>3D sur la vidéo</strong>, <strong>3D</strong> ou <strong>Côte à côte</strong>).
 La timeline montre les passages à vérifier et les pieds posés. <strong>Corriger</strong> refait un passage, <strong>Réparation auto</strong> les
@@ -191,6 +210,9 @@ disposition de départ.</p>
 <h3 id="formats-et-caméra-du-film">Formats et caméra du film</h3>
 <p><strong>Exporter en</strong> BVH, FBX, GLB ou .blend. FBX, GLB et .blend demandent <a href="https://www.blender.org">Blender</a>
 (gratuit) : sans lui, seul le BVH est créé. Profils prêts pour Blender, Unreal Engine et Mixamo.</p>
+<p><strong>Vers Unreal Engine</strong> : choisissez <strong>Unreal</strong> dans <strong>Noms des os</strong> et exportez en FBX. Le fichier contient une petite forme
+par os, car Unreal refuse un squelette seul. Glissez-le dans votre projet : l'IK Retargeter associe les os au Mannequin
+d'Epic tout seul.</p>
 <p><strong>Caméra du film</strong> : FBX, GLB et .blend contiennent aussi la caméra de la vidéo, image par image (position, visée,
 zoom). Le .blend montre en plus la vidéo derrière elle (fichier « … - fond caméra.mp4 » à côté de la prise) : en vue
 caméra (pavé numérique 0), le squelette ou votre personnage est posé sur la personne filmée. Dans le lecteur d'Orbit,
@@ -251,11 +273,11 @@ version modifiée. <strong>Réinitialiser</strong> dans la barre de réparation 
 </div>
 <footer class="foot">
   <span><img src="logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.7.0</span>
+  <span>v1.8.1</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Les noms et logos cités (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) appartiennent à leurs propriétaires ; ils désignent ici des sites et des logiciels compatibles.</small>
 </footer>
-<script src="pages.js?v=1797464162" defer></script>
-<script src="site.js?v=1797464162" defer></script>
+<script src="pages.js?v=1797991784" defer></script>
+<script src="site.js?v=1797991784" defer></script>
 </body>
 </html>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI for video and 3D — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1797464162">
+<link rel="stylesheet" href="../style.css?v=1797991784">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -158,10 +158,28 @@ suit or sensors. Part of <a href="premium.html">Orbit Premium</a>; NVIDIA card r
    stable) or <strong>Moving</strong> (pan, tracking shot, handheld: the camera movement is removed).</li>
 <li><strong>Type of motion</strong>: walk, dance, fight, floor or stairs. One click sets ground contacts and smoothing;
    <strong>Motion quality</strong> adjusts them one by one.</li>
-<li><strong>Face (ARKit expressions)</strong> option: also records facial expressions (Live Link Face CSV).</li>
+<li><strong>Face (ARKit expressions)</strong> option: also records facial expressions. See <a href="#capture-the-face">Capture the face</a>.</li>
 <li><strong>Capture motion</strong>. <strong>Live tracking</strong> shows the detected body points during the computation.</li>
 </ol>
 <p>While a capture runs, set up the next one: it joins the <strong>Queue</strong> with its own settings.</p>
+<h3 id="capture-the-face">Capture the face</h3>
+<p>Turn on <strong>Face (ARKit expressions)</strong> before the capture. Orbit picks the best method available on your PC by itself:</p>
+<ul>
+<li><strong>With Unreal Engine</strong> (5.6 or later, with its MetaHuman plugin): Orbit runs MetaHuman Animator, Epic's own tool, without
+  opening a window. It is the most accurate: winks, teeth, pressed lips, cheeks, nose and jaw follow the video. The
+  <strong>Precise face with Unreal Engine</strong> step adds about one minute per piece of video.</li>
+<li><strong>Without Unreal Engine</strong>: Orbit uses its built-in face tracking, which is faster. Mouth, eyelids and gaze follow the
+  video well. Eyebrows are less reliable when the head moves a lot.</li>
+</ul>
+<p>There is nothing to set up: if Unreal Engine is installed, it is used. For a good result, the face should be sharp, large
+enough in the picture and mostly facing the camera.</p>
+<p>The captured face can then drive:</p>
+<ul>
+<li><strong>A MetaHuman in Blender</strong>, with <strong>Live Blender</strong> and an add-on that animates its face (Rigify For UE for example): its own
+  controls are animated, up to about 150 with Unreal Engine.</li>
+<li><strong>A character with an ARKit face</strong> (52 shapes: <code>jawOpen</code>, <code>eyeBlinkLeft</code>…): the expressions are in its FBX, GLB or .blend.</li>
+<li><strong>Unreal Engine</strong>: the <strong>Live Link Face CSV</strong> file, next to the take, can be imported to animate a MetaHuman.</li>
+</ul>
 <h3 id="editing">Editing</h3>
 <p>Pick a take in <strong>Clips</strong>: it plays with its video (film, 3D over the video, 3D or side by side). The timeline shows
 the parts to check and the planted feet. <strong>Fix</strong> redoes one part, <strong>Auto repair</strong> redoes them all, and <strong>Shift + drag</strong>
@@ -182,6 +200,9 @@ double-click the name to enlarge the panel. <strong>Layout</strong> reopens a hi
 <h3 id="formats-and-film-camera">Formats and film camera</h3>
 <p><strong>Export as</strong> BVH, FBX, GLB or .blend. FBX, GLB and .blend need <a href="https://www.blender.org">Blender</a> (free):
 without it, only the BVH is created. Ready-made profiles for Blender, Unreal Engine and Mixamo.</p>
+<p><strong>To Unreal Engine</strong>: pick <strong>Unreal</strong> under <strong>Bone names</strong> and export as FBX. The file holds a small shape per bone, because
+Unreal refuses a skeleton alone. Drop it into your project: the IK Retargeter matches the bones to Epic's Mannequin by
+itself.</p>
 <p><strong>Film camera</strong>: FBX, GLB and .blend also hold the video's camera, frame by frame (position, aim, zoom). The .blend
 also shows the video behind it (a « … - camera background.mp4 » file next to the take): in camera view (numpad 0),
 the skeleton or your character sits on the person filmed. In Orbit's player, the <strong>3D over the video</strong> view shows the
@@ -241,11 +262,11 @@ Tick <strong>In place (no travel)</strong> for an animation that does not move a
 </div>
 <footer class="foot">
   <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.7.0</span>
+  <span>v1.8.1</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1797464162" defer></script>
-<script src="../site.js?v=1797464162" defer></script>
+<script src="pages.js?v=1797991784" defer></script>
+<script src="../site.js?v=1797991784" defer></script>
 </body>
 </html>
