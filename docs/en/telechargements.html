@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Downloads — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1798029655">
+<link rel="stylesheet" href="../style.css?v=1798043732">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -126,10 +126,23 @@ is ready. The buttons on the right depend on the state:</p>
 <p>Paste a <strong>Spotify</strong> link (track, album, playlist or artist), an <strong>Apple Music</strong> link or a <strong>Deezer</strong> link in the same bar. Orbit reads
 the track list, finds each song on YouTube Music and saves it with its title, artist, album and cover (and
 synced <code>.lrc</code> lyrics when they exist).</p>
+<p>Up to 8 songs download at the same time, depending on your processor. If YouTube refuses too many requests, Orbit
+slows down by itself. The card shows how many songs are done and the time left.</p>
 <p>Spotify only shows the first 100 tracks of a playlist. For a longer playlist, export it as CSV (with Exportify,
 TuneMyMusic or Soundiiz) then import the file with the <strong>Document</strong> icon of the bar.</p>
 <p>Orbit bypasses no protection: the sound comes from the public versions found on YouTube Music, not from
 Spotify.</p>
+<h3 id="the-song-list">The song list</h3>
+<p>On an album or playlist card, <strong>Show the tracks</strong> opens the list: cover, title, artist, duration and state of every
+song.</p>
+<figure><a href="images/downloads-songs.jpg"><img alt="The song list of a finished playlist, with one song not found" src="images/downloads-songs.jpg" loading="lazy"></a><figcaption>The song list of a finished playlist, with one song not found</figcaption></figure>
+<ul>
+<li><strong>Listen</strong>: click a finished song (✓), even while the rest is still downloading.</li>
+<li><strong>Tracks not found</strong>: they carry an orange triangle, and the card shows how many there are. Click that number to
+  go to the first one.</li>
+<li><strong>Retry the missing ones</strong>: downloads only the missing songs, the other files are left alone.</li>
+</ul>
+<p>The list does not appear in grid view. Above 500 songs, it goes away when Orbit restarts; the files stay.</p>
 <h2 id="twitch">Twitch</h2>
 <p>Twitch <strong>VODs</strong> and <strong>clips</strong> download by pasting their link. For a subscriber-only VOD, first sign in to your
 Twitch account in the built-in browser (<strong>SNIFFER</strong>): Orbit reuses that session.</p>
@@ -172,11 +185,11 @@ right now. Each subscription can be paused, checked alone or removed.</p>
 </div>
 <footer class="foot">
   <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.8.3</span>
+  <span>v1.9.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1798029655" defer></script>
-<script src="../site.js?v=1798029655" defer></script>
+<script src="pages.js?v=1798043732" defer></script>
+<script src="../site.js?v=1798043732" defer></script>
 </body>
 </html>
