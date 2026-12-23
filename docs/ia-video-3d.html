@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IA pour la vidéo et la 3D — Orbit</title>
 <link rel="icon" href="logos/orbit.png">
-<link rel="stylesheet" href="style.css?v=1797991784">
+<link rel="stylesheet" href="style.css?v=1798023963">
 </head>
 <body>
 <a class="skip" href="#content">Aller au contenu</a>
@@ -162,12 +162,23 @@ sans combinaison ni capteurs. Fait partie d'<a href="premium.html">Orbit Premium
 <li><strong>Personnes</strong> : la plus présente dans la vidéo, ou celles que vous choisissez dans l'image.</li>
 <li><strong>Caméra</strong> : <strong>Auto</strong> (Orbit détecte si la caméra bouge), <strong>Fixe</strong> (caméra sur pied, le plus stable) ou
    <strong>En mouvement</strong> (panoramique, travelling, caméra à l'épaule : le mouvement de la caméra est retiré).</li>
-<li><strong>Type de mouvement</strong> : marche, danse, combat, sol ou escaliers. Un clic règle les contacts au sol et le lissage ;
-   <strong>Qualité du mouvement</strong> permet de les ajuster un par un.</li>
+<li><strong>Type de mouvement</strong> : <strong>Marche, course, combat</strong>, <strong>Danse</strong>, <strong>Au sol, acrobaties</strong> ou <strong>Escaliers, terrain</strong>. Un clic
+   règle les contacts au sol et le lissage ; <strong>Qualité du mouvement</strong> permet de les ajuster un par un.</li>
 <li>Option <strong>Visage (expressions ARKit)</strong> : enregistre aussi les expressions du visage. Voir <a href="#capturer-le-visage">Capturer le visage</a>.</li>
 <li><strong>Capturer le mouvement</strong>. <strong>Suivi en direct</strong> montre les points du corps détectés pendant le calcul.</li>
 </ol>
 <p>Pendant une capture, préparez la suivante : elle rejoint la <strong>File d'attente</strong> avec ses propres réglages.</p>
+<h3 id="mouvements-rapides-et-acrobaties">Mouvements rapides et acrobaties</h3>
+<ul>
+<li><strong>Lissage</strong> : <strong>Léger</strong> convient presque toujours. Il retire les tremblements et garde la vitesse des gestes rapides.
+  Avec <strong>Aucun</strong>, le corps peut trembler.</li>
+<li><strong>Saltos, roues, breakdance</strong> : choisissez <strong>Au sol, acrobaties</strong>. Les mains peuvent alors aussi s'appuyer au sol.</li>
+<li><strong>Caméra qui bouge vite</strong> : laissez <strong>Caméra</strong> sur <strong>Auto</strong>. Quand le décor est trop flou pour être lu, la caméra du film se
+  cale sur le corps.</li>
+<li><strong>Fond uni</strong> (fond vert, studio) : en <strong>Auto</strong>, la caméra est considérée comme fixe.</li>
+</ul>
+<p>Un corps qui bascule d'un coup, minuscule dans l'image ou en grande partie hors du cadre peut encore se retourner pendant
+quelques images. Vérifiez ces passages dans <strong>Monter</strong> : <strong>Corriger</strong> ou <strong>Maj + glisser</strong> les refait.</p>
 <h3 id="capturer-le-visage">Capturer le visage</h3>
 <p>Cochez <strong>Visage (expressions ARKit)</strong> avant la capture. Orbit choisit seul la meilleure méthode disponible sur votre PC :</p>
 <ul>
@@ -273,11 +284,11 @@ version modifiée. <strong>Réinitialiser</strong> dans la barre de réparation 
 </div>
 <footer class="foot">
   <span><img src="logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.8.1</span>
+  <span>v1.8.2</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Les noms et logos cités (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) appartiennent à leurs propriétaires ; ils désignent ici des sites et des logiciels compatibles.</small>
 </footer>
-<script src="pages.js?v=1797991784" defer></script>
-<script src="site.js?v=1797991784" defer></script>
+<script src="pages.js?v=1798023963" defer></script>
+<script src="site.js?v=1798023963" defer></script>
 </body>
 </html>

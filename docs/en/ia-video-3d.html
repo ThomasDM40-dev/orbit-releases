@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI for video and 3D — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1797991784">
+<link rel="stylesheet" href="../style.css?v=1798023963">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -156,12 +156,22 @@ suit or sensors. Part of <a href="premium.html">Orbit Premium</a>; NVIDIA card r
 <li><strong>People</strong>: the one most present in the video, or the ones you pick in the picture.</li>
 <li><strong>Camera</strong>: <strong>Auto</strong> (Orbit detects whether the camera moves), <strong>Fixed</strong> (camera on a tripod, the most
    stable) or <strong>Moving</strong> (pan, tracking shot, handheld: the camera movement is removed).</li>
-<li><strong>Type of motion</strong>: walk, dance, fight, floor or stairs. One click sets ground contacts and smoothing;
-   <strong>Motion quality</strong> adjusts them one by one.</li>
+<li><strong>Type of motion</strong>: <strong>Walk, run, fight</strong>, <strong>Dance</strong>, <strong>Floor, acrobatics</strong> or <strong>Stairs, terrain</strong>. One click sets ground
+   contacts and smoothing; <strong>Motion quality</strong> adjusts them one by one.</li>
 <li><strong>Face (ARKit expressions)</strong> option: also records facial expressions. See <a href="#capture-the-face">Capture the face</a>.</li>
 <li><strong>Capture motion</strong>. <strong>Live tracking</strong> shows the detected body points during the computation.</li>
 </ol>
 <p>While a capture runs, set up the next one: it joins the <strong>Queue</strong> with its own settings.</p>
+<h3 id="fast-moves-and-acrobatics">Fast moves and acrobatics</h3>
+<ul>
+<li><strong>Smoothing</strong>: <strong>Light</strong> suits almost every take. It removes trembling and keeps the speed of fast moves. With <strong>None</strong>, the
+  body may tremble.</li>
+<li><strong>Flips, cartwheels, breakdance</strong>: pick <strong>Floor, acrobatics</strong>. The hands can then rest on the floor too.</li>
+<li><strong>Fast camera</strong>: leave <strong>Camera</strong> on <strong>Auto</strong>. When the background is too blurred to read, the film camera follows the body.</li>
+<li><strong>Plain background</strong> (green screen, studio): in <strong>Auto</strong>, the camera is treated as fixed.</li>
+</ul>
+<p>A body that tumbles very suddenly, is tiny in the picture or is mostly out of frame can still turn over for a few frames.
+Check those parts in <strong>Editing</strong>: <strong>Fix</strong> or <strong>Shift + drag</strong> redoes them.</p>
 <h3 id="capture-the-face">Capture the face</h3>
 <p>Turn on <strong>Face (ARKit expressions)</strong> before the capture. Orbit picks the best method available on your PC by itself:</p>
 <ul>
@@ -262,11 +272,11 @@ Tick <strong>In place (no travel)</strong> for an animation that does not move a
 </div>
 <footer class="foot">
   <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.8.1</span>
+  <span>v1.8.2</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1797991784" defer></script>
-<script src="../site.js?v=1797991784" defer></script>
+<script src="pages.js?v=1798023963" defer></script>
+<script src="../site.js?v=1798023963" defer></script>
 </body>
 </html>
