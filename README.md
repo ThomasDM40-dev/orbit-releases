@@ -72,7 +72,7 @@ profil et réglages en 15 sections, **6 langues** (FR, EN, ES, DE, IT, PT) et mi
 
 ## 💎 Gratuit ou Premium
 
-Orbit est **gratuit**. **Orbit Premium** débloque les outils IA les plus avancés : **14,99 € une seule fois**,
+Orbit est **gratuit**. **Orbit Premium** débloque les outils IA les plus avancés : **29,99 € une seule fois**,
 à vie, pour un appareil.
 
 | Gratuit | Premium |

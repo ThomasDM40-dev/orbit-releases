@@ -72,7 +72,7 @@ profile and settings in 15 sections, **6 languages** (EN, FR, ES, DE, IT, PT) an
 
 ## 💎 Free or Premium
 
-Orbit is **free**. **Orbit Premium** unlocks the most advanced AI tools: **€14.99 once**, for life, on one
+Orbit is **free**. **Orbit Premium** unlocks the most advanced AI tools: **€29.99 once**, for life, on one
 device.
 
 | Free | Premium |
