@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI for images — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1798043732">
+<link rel="stylesheet" href="../style.css?v=1798075240">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -39,7 +39,7 @@
   <main id="content">
 <article>
 <h1 id="ai-for-images">AI for images</h1>
-<p>These four tools are part of <a href="premium.html">Orbit Premium</a>. They run on your computer; the models download the
+<p>Except CorridorKey, these tools are part of <a href="premium.html">Orbit Premium</a>. They run on your computer; the models download the
 first time you need them.</p>
 <h2 id="ai-generation">AI Generation</h2>
 <p>Describe an image, Orbit creates it.</p>
@@ -50,6 +50,9 @@ first time you need them.</p>
 <li>Pick a <strong>Style</strong>: None, Photorealistic, Cinematic, 3D / Blender, Anime, Digital Art, Watercolor, Cyberpunk,
    Minimalist, Logo / Vector.</li>
 <li>Pick the <strong>AI model</strong>:<ul>
+<li><strong>Orbit Local — Z-Image Turbo on your GPU</strong>: the most realistic, and it writes legible text (put the text in
+ quotes). NVIDIA card with 10 GB of video memory; about 26 GB to install once, then around fifteen seconds per
+ image;</li>
 <li><strong>Orbit Local — FLUX Klein on your GPU</strong>: the best understanding of descriptions, can write legible text;
  needs an NVIDIA card and the engine installed by <a href="ia-video-3d.html#paint-a-plate">Paint a plate</a>;</li>
 <li><strong>Orbit Local — SDXL on your GPU</strong>: NVIDIA card, about 7 GB to download the first time;</li>
@@ -124,6 +127,19 @@ Magic Eraser; the result arrives as a masked layer (one history step, Ctrl+Z und
 <li><strong>Preview (3s)</strong> shows the result over 3 seconds (the checkerboard = transparent areas).</li>
 <li><strong>Cut out</strong>, or <strong>Apply to the whole queue</strong> then <strong>Run queue</strong>.</li>
 </ol>
+<h2 id="corridorkey-green-screen">CorridorKey (green screen)</h2>
+<p>Keys a shot filmed on a <strong>green or blue screen</strong>: hair, motion blur, reflections and transparency, frame by frame.
+The tool is <strong>free for everyone</strong>. The engine, CorridorKey 2.0 by Corridor Digital, is installed separately; you need
+an <strong>NVIDIA</strong> RTX 30 card or newer.</p>
+<ol>
+<li>The first time, follow the three steps on screen: download CorridorKey from GitHub, run the commands shown in its
+   folder with Python 3.12, then choose the CorridorKey folder.</li>
+<li>Drop the video. For a difficult shot, add a <strong>starting mask</strong>: the first frame in black and white (white =
+   subject).</li>
+<li>Choose the output: a <code>.mov</code> video with transparency, two videos (matte and foreground), or 16-bit EXR sequences
+   for Nuke, Fusion and After Effects.</li>
+<li>Start the key. The preview appears from the first frames. Full 4K resolution can take several hours.</li>
+</ol>
 <h2 id="ai-enhance">AI Enhance</h2>
 <p>Upscales, cleans and stabilizes your videos and images.</p>
 <figure><a href="images/enhance.jpg"><img alt="AI Enhance" src="images/enhance.jpg" loading="lazy"></a><figcaption>AI Enhance</figcaption></figure>
@@ -149,15 +165,16 @@ Performance</strong> (live load and memory of the card).</p>
   <aside class="toc"><p>On this page</p><ul><li><a href="#ai-generation">AI Generation</a></li>
 <li><a href="#ai-magic-eraser">AI Magic Eraser</a></li>
 <li><a href="#ai-cutout">AI Cutout</a></li>
+<li><a href="#corridorkey-green-screen">CorridorKey (green screen)</a></li>
 <li><a href="#ai-enhance">AI Enhance</a></li></ul></aside>
 </div>
 <footer class="foot">
   <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.9.0</span>
+  <span>v1.10.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1798043732" defer></script>
-<script src="../site.js?v=1798043732" defer></script>
+<script src="pages.js?v=1798075240" defer></script>
+<script src="../site.js?v=1798075240" defer></script>
 </body>
 </html>

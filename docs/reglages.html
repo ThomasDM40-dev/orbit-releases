@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Réglages — Orbit</title>
 <link rel="icon" href="logos/orbit.png">
-<link rel="stylesheet" href="style.css?v=1798043732">
+<link rel="stylesheet" href="style.css?v=1798075240">
 </head>
 <body>
 <a class="skip" href="#content">Aller au contenu</a>
@@ -105,7 +105,7 @@ clic, photo de profil reprise), <strong>Discord (stockage)</strong> pour le mode
 sur votre compte. <strong>Connecter</strong>, <strong>Gérer</strong>, <strong>Relier</strong> ou <strong>Délier</strong> chacun.</p>
 <h2 id="premium">Premium</h2>
 <figure><a href="images/settings-premium.jpg"><img alt="Réglages › Premium" src="images/settings-premium.jpg" loading="lazy"></a><figcaption>Réglages › Premium</figcaption></figure>
-<p>L'état de votre licence (<strong>Active</strong>, offre <strong>À vie</strong>, date d'activation). <strong>J'ai déjà payé : synchroniser</strong>
+<p>L'état de votre licence (<strong>Active</strong>, offre <strong>À vie</strong>, date d'activation, ou jours d'essai restants). <strong>J'ai déjà payé : synchroniser</strong>
 récupère un Premium payé sur votre compte ; <strong>Retirer de cet appareil</strong> le libère. Voir
 <a href="premium.html">Orbit Premium</a>.</p>
 <h2 id="cookies">Cookies</h2>
@@ -152,8 +152,8 @@ abonnés ou aux comptes connectés.</p>
 <li><strong>Effets visuels</strong> : <strong>Auto</strong>, <strong>Complets</strong> ou <strong>Réduits</strong> (fond animé, verre liquide, intro 3D). En Auto,
 Orbit allège tout seul les effets sur un PC modeste ;</li>
 <li><strong>Désactiver l'accélération matérielle</strong> si l'interface scintille (redémarrage requis) ;</li>
-<li><strong>Encodage vidéo</strong> du Convertisseur : <strong>Auto (GPU si dispo)</strong>, <strong>GPU NVIDIA (NVENC)</strong> ou <strong>Processeur
-(CPU)</strong> ;</li>
+<li><strong>Encodage vidéo</strong> du Convertisseur : <strong>Auto (GPU si dispo)</strong>, <strong>Carte graphique</strong> (NVIDIA, AMD ou
+Intel) ou <strong>Processeur (CPU)</strong> ;</li>
 <li><strong>Téléchargements simultanés max</strong>.</li>
 </ul>
 </li>
@@ -163,6 +163,10 @@ Orbit allège tout seul les effets sur un PC modeste ;</li>
 <p>La liste de tous les moteurs et modèles IA installés (yt-dlp, ffmpeg, IA locale, Real-ESRGAN, RIFE, HandBrake,
 Gomme magique, Voix IA, Mocap…), avec leur taille et leur disque. Installez, mettez à jour, <strong>déplacez vers un
 autre disque</strong> ou supprimez chacun pour libérer de la place ; un module dont d'autres dépendent est signalé.</p>
+<p>La carte <strong>Doublons</strong> récupère de la place : Orbit réutilise ce qui est déjà sur le PC (HandBrake, modèles de
+ComfyUI, LM Studio, Hugging Face…). <strong>Regrouper les doublons</strong> compare le contenu des fichiers et n'en garde qu'un
+exemplaire sur le disque quand ils sont identiques. Les fichiers des autres logiciels ne sont jamais modifiés ; deux
+fichiers sur des disques différents ne peuvent pas être fusionnés.</p>
 <h2 id="réseau">Réseau</h2>
 <figure><a href="images/settings-network.jpg"><img alt="Réglages › Réseau" src="images/settings-network.jpg" loading="lazy"></a><figcaption>Réglages › Réseau</figcaption></figure>
 <ul>
@@ -210,11 +214,11 @@ autre disque</strong> ou supprimez chacun pour libérer de la place ; un module 
 </div>
 <footer class="foot">
   <span><img src="logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.9.0</span>
+  <span>v1.10.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Les noms et logos cités (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) appartiennent à leurs propriétaires ; ils désignent ici des sites et des logiciels compatibles.</small>
 </footer>
-<script src="pages.js?v=1798043732" defer></script>
-<script src="site.js?v=1798043732" defer></script>
+<script src="pages.js?v=1798075240" defer></script>
+<script src="site.js?v=1798075240" defer></script>
 </body>
 </html>

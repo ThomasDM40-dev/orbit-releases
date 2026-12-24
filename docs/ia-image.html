@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IA pour l&#x27;image — Orbit</title>
 <link rel="icon" href="logos/orbit.png">
-<link rel="stylesheet" href="style.css?v=1798043732">
+<link rel="stylesheet" href="style.css?v=1798075240">
 </head>
 <body>
 <a class="skip" href="#content">Aller au contenu</a>
@@ -39,7 +39,7 @@
   <main id="content">
 <article>
 <h1 id="ia-pour-limage">IA pour l'image</h1>
-<p>Ces quatre outils font partie d'<a href="premium.html">Orbit Premium</a>. Ils tournent sur votre ordinateur ; les modèles
+<p>Sauf CorridorKey, ces outils font partie d'<a href="premium.html">Orbit Premium</a>. Ils tournent sur votre ordinateur ; les modèles
 se téléchargent la première fois que vous en avez besoin.</p>
 <h2 id="génération-ia">Génération IA</h2>
 <p>Décrivez une image, Orbit la crée.</p>
@@ -50,6 +50,9 @@ se téléchargent la première fois que vous en avez besoin.</p>
 <li>Choisissez un <strong>Style</strong> : Aucun, Photoréaliste, Cinématique, 3D / Blender, Anime, Digital Art, Aquarelle,
    Cyberpunk, Minimaliste, Logo / Vecteur.</li>
 <li>Choisissez le <strong>Modèle IA</strong> :<ul>
+<li><strong>Orbit Local — Z-Image Turbo sur ton GPU</strong> : le plus réaliste, et il écrit du texte lisible (mettez le texte
+ entre guillemets). Carte NVIDIA avec 10 Go de mémoire vidéo ; environ 26 Go à installer une fois, puis une
+ quinzaine de secondes par image ;</li>
 <li><strong>Orbit Local — FLUX Klein sur ton GPU</strong> : la meilleure compréhension des descriptions, sait écrire du
  texte lisible ; demande une carte NVIDIA et le moteur installé par <a href="ia-video-3d.html#paint-a-plate">Paint a plate</a> ;</li>
 <li><strong>Orbit Local — SDXL sur ton GPU</strong> : carte NVIDIA, environ 7 Go à télécharger la première fois ;</li>
@@ -64,7 +67,8 @@ se téléchargent la première fois que vous en avez besoin.</p>
    et se précise en direct pendant le calcul.</li>
 </ol>
 <p>Chaque image de la galerie a ses boutons : ouvrir, ouvrir le dossier, <strong>Réutiliser prompt + seed</strong>, copier le
-prompt, voir les logs, supprimer. <strong>Ajouter à la file d'attente</strong> enchaîne plusieurs descriptions.</p>
+prompt, voir les logs, supprimer. <strong>Détourer</strong> rend le fond transparent, <strong>Agrandir ×2</strong> double la taille. La case
+<strong>Fond transparent (PNG détouré)</strong> le fait dès la création. <strong>Ajouter à la file d'attente</strong> enchaîne plusieurs descriptions.</p>
 <h2 id="gomme-magique-ia">Gomme magique IA</h2>
 <p>Effacez un objet d'une photo, ou remplacez-le par autre chose, comme le remplissage génératif de Photoshop.</p>
 <figure><a href="images/inpaint.jpg"><img alt="La Gomme magique : outils à gauche, photo au centre" src="images/inpaint.jpg" loading="lazy"></a><figcaption>La Gomme magique : outils à gauche, photo au centre</figcaption></figure>
@@ -128,6 +132,19 @@ Barre Photoshop</strong> ; masquez la barre d'Adobe dans <strong>Fenêtre › Ba
 <li><strong>Aperçu (3s)</strong> montre le résultat sur 3 secondes (le damier = zones transparentes).</li>
 <li><strong>Détourer</strong>, ou <strong>Appliquer à toute la file</strong> puis <strong>Lancer la file</strong>.</li>
 </ol>
+<h2 id="corridorkey-fond-vert">CorridorKey (fond vert)</h2>
+<p>Détoure un plan tourné sur <strong>fond vert ou bleu</strong> : cheveux, flou de bougé, reflets et transparences, image par
+image. L'outil est <strong>gratuit pour tous</strong>. Le moteur, CorridorKey 2.0 de Corridor Digital, s'installe à part ; il
+faut une carte <strong>NVIDIA</strong> RTX 30 ou plus récente.</p>
+<ol>
+<li>La première fois, suivez les trois étapes affichées : télécharger CorridorKey sur GitHub, lancer les commandes
+   données dans son dossier avec Python 3.12, puis <strong>Choisir le dossier CorridorKey</strong>.</li>
+<li>Glissez la vidéo. Pour un plan difficile, ajoutez un <strong>masque de départ</strong> : la première image en noir et blanc
+   (blanc = sujet).</li>
+<li>Choisissez la sortie : une vidéo <code>.mov</code> avec transparence, deux vidéos (masque et premier plan), ou des
+   séquences EXR 16 bits pour Nuke, Fusion et After Effects.</li>
+<li><strong>Détourer</strong>. L'aperçu apparaît dès les premières images. La pleine résolution en 4K peut prendre plusieurs heures.</li>
+</ol>
 <h2 id="amélioration-ia">Amélioration IA</h2>
 <p>Agrandit, nettoie et stabilise vos vidéos et vos images.</p>
 <figure><a href="images/enhance.jpg"><img alt="L'Amélioration IA" src="images/enhance.jpg" loading="lazy"></a><figcaption>L'Amélioration IA</figcaption></figure>
@@ -153,15 +170,16 @@ Barre Photoshop</strong> ; masquez la barre d'Adobe dans <strong>Fenêtre › Ba
   <aside class="toc"><p>Sur cette page</p><ul><li><a href="#génération-ia">Génération IA</a></li>
 <li><a href="#gomme-magique-ia">Gomme magique IA</a></li>
 <li><a href="#détourage-ia">Détourage IA</a></li>
+<li><a href="#corridorkey-fond-vert">CorridorKey (fond vert)</a></li>
 <li><a href="#amélioration-ia">Amélioration IA</a></li></ul></aside>
 </div>
 <footer class="foot">
   <span><img src="logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.9.0</span>
+  <span>v1.10.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Les noms et logos cités (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) appartiennent à leurs propriétaires ; ils désignent ici des sites et des logiciels compatibles.</small>
 </footer>
-<script src="pages.js?v=1798043732" defer></script>
-<script src="site.js?v=1798043732" defer></script>
+<script src="pages.js?v=1798075240" defer></script>
+<script src="site.js?v=1798075240" defer></script>
 </body>
 </html>

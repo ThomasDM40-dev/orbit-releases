@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Conversion — Orbit</title>
 <link rel="icon" href="logos/orbit.png">
-<link rel="stylesheet" href="style.css?v=1798043732">
+<link rel="stylesheet" href="style.css?v=1798075240">
 </head>
 <body>
 <a class="skip" href="#content">Aller au contenu</a>
@@ -98,8 +98,9 @@ fichier et propose les formats de sortie possibles.</p>
 <h3 id="les-réglages-vidéo">Les réglages vidéo</h3>
 <p>Sélectionnez un fichier vidéo pour voir ses réglages :</p>
 <ul>
-<li><strong>Encodeur</strong> : <strong>Auto (GPU si dispo)</strong>, <strong>GPU NVIDIA (NVENC)</strong> (bien plus rapide) ou <strong>Processeur (CPU)</strong>
-  (fichiers un peu plus légers). Si le GPU échoue, Orbit recommence tout seul sur le processeur.</li>
+<li><strong>Encodeur</strong> : <strong>Auto (GPU si dispo)</strong>, <strong>Carte graphique</strong> (NVIDIA, AMD ou Intel, bien plus rapide) ou
+  <strong>Processeur (CPU)</strong> (fichiers un peu plus légers). Orbit essaie votre carte avant de la proposer ; si elle échoue, il
+  recommence tout seul sur le processeur.</li>
 <li><strong>Codec</strong> : H.264 (compatible partout), H.265, AV1, ou <strong>Copie rapide</strong> (aucun réencodage, instantané, quand
   le format de sortie le permet).</li>
 <li><strong>Qualité</strong> : haute, équilibrée ou légère, et une <strong>hauteur maximale</strong> (1080p, 720p…).</li>
@@ -131,7 +132,7 @@ dans une autre version ou appliquer un préréglage à une composition.</p>
 <ul>
 <li><strong>Préréglage &amp; Format</strong> : un préréglage HandBrake officiel comme base, ou <strong>Aucun (réglages manuels)</strong> ;
   conteneur ; <strong>Optimisé web</strong> (lecture progressive).</li>
-<li><strong>Vidéo</strong> : encodeur, vitesse d'encodage, <strong>Qualité constante (RF)</strong> (plus bas = meilleur) ou <strong>Débit moyen</strong>
+<li><strong>Vidéo</strong> : encodeur (seuls ceux de votre carte graphique sont affichés), vitesse d'encodage, <strong>Qualité constante (RF)</strong> (plus bas = meilleur) ou <strong>Débit moyen</strong>
   avec <strong>2 passes</strong> ; résolution maximale ; images par seconde ; rotation. La <strong>taille estimée</strong> s'affiche.</li>
 <li><strong>Filtres</strong> : débruitage (NLMeans), netteté (Lapsharp), désentrelacement, deblock, noir et blanc.</li>
 <li><strong>Audio &amp; Sortie</strong> : <strong>Copier (sans réencodage)</strong> ou débit audio ; <strong>Conserver les sous-titres</strong> ; dossier de
@@ -149,11 +150,11 @@ dans une autre version ou appliquer un préréglage à une composition.</p>
 </div>
 <footer class="foot">
   <span><img src="logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.9.0</span>
+  <span>v1.10.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Les noms et logos cités (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) appartiennent à leurs propriétaires ; ils désignent ici des sites et des logiciels compatibles.</small>
 </footer>
-<script src="pages.js?v=1798043732" defer></script>
-<script src="site.js?v=1798043732" defer></script>
+<script src="pages.js?v=1798075240" defer></script>
+<script src="site.js?v=1798075240" defer></script>
 </body>
 </html>
