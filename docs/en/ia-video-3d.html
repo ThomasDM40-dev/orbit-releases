@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI for video and 3D — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1798075240">
+<link rel="stylesheet" href="../style.css?v=1798205210">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -91,7 +91,7 @@ ComfyUI down and frees the video memory.</p>
 <p>For a <strong>fluid shot</strong> (smoke, steam, fire), paint flat color areas on frame 0 and on the last frame, describe the
 fluid, then <strong>Generate</strong>. The <strong>history</strong>, on the right, keeps every try; <strong>Other seed</strong> runs a variant.</p>
 <h2 id="ai-3d-creation">AI 3D Creation</h2>
-<p>Turns an image into a <strong>textured 3D model</strong>, right on your graphics card (TRELLIS.2 engine). Free tool.</p>
+<p>Turns an image into a <strong>textured 3D model</strong>, right on your graphics card (TRELLIS.2 engine). <strong>Premium</strong> tool.</p>
 <figure><a href="images/image3d.jpg"><img alt="AI 3D Creation: settings on the left, 3D preview in the middle" src="images/image3d.jpg" loading="lazy"></a><figcaption>AI 3D Creation: settings on the left, 3D preview in the middle</figcaption></figure>
 <h3 id="install-1">Install</h3>
 <p>You need an <strong>NVIDIA</strong> card. The first time, click <strong>Install the engine</strong>: Orbit installs Python, PyTorch and the
@@ -108,6 +108,17 @@ resumes where it stopped.</p>
    texture size, steps, seed.</li>
 <li>Click <strong>Create the 3D model</strong>. Count one to three minutes depending on the quality.</li>
 </ol>
+<h3 id="supra-3d-texture-and-fine-relief">SUPRA 3D texture and Fine relief</h3>
+<ul>
+<li><strong>SUPRA 3D texture</strong> (recommended) paints color, metal and roughness straight onto the 3D surface from your photo:
+  no seams between views, and the back and the hollows are filled in. Tick it before creating, or open the <strong>Texture</strong>
+  panel on an existing model, even an imported one. Count 2 to 3 minutes.</li>
+<li><strong>Fine relief</strong> resculpts the model: folds, seams and ropes become real geometry, up to one million faces, then the
+  model is painted again. The original is kept. Made for characters and clothes; not advised for a mechanical object or
+  one covered in small text. <em>Powered by <a href="http://hi3d.ai/">Hi3D 1.0</a>.</em></li>
+</ul>
+<p>Add side and back photos whenever you have them: whatever no photo shows is invented. Each engine is downloaded the
+first time you use it (about 10 GB each).</p>
 <h3 id="view-improve-export">View, improve, export</h3>
 <p>The preview turns the model around, with several views: <strong>Texture</strong>, <strong>Clay</strong>, <strong>Mesh</strong>, <strong>Normals</strong>, <strong>UV</strong>.
 Then:</p>
@@ -274,11 +285,11 @@ Tick <strong>In place (no travel)</strong> for an animation that does not move a
 </div>
 <footer class="foot">
   <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.10.0</span>
+  <span>v1.11.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1798075240" defer></script>
-<script src="../site.js?v=1798075240" defer></script>
+<script src="pages.js?v=1798205210" defer></script>
+<script src="../site.js?v=1798205210" defer></script>
 </body>
 </html>

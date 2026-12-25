@@ -38,8 +38,8 @@ Pas d'abonnement, pas de crédits, pas de filigrane : vos fichiers restent sur v
 | ⬇️ **Télécharger** | Vidéos, playlists et musique depuis YouTube, TikTok, Instagram, X, Twitch et 1000+ sites, jusqu'en 8K. Liens **Spotify**, **Apple Music** et **Deezer** avec titres, pochettes et paroles. Hébergeurs (1fichier, MediaFire…), navigateur-renifleur intégré, abonnements aux chaînes, reprise après coupure. |
 | 🔄 **Convertir** | Vidéo (accélérée NVIDIA), audio, image, LUT, polices, modèles 3D, documents, presets **After Effects** (compatibilité de version). **HandBrake** intégré et **boîte à outils** de plus de 60 petits outils. |
 | 🎨 **IA image** | **Génération IA** locale (SDXL, FLUX.2 klein), **Gomme magique** (effacer ou remplacer un objet), **Détourage** vidéo sans fond vert, **Amélioration** (upscale jusqu'en 8K, restauration). |
-| 🎬 **IA vidéo & 3D** | **Interpolateur** jusqu'à 240 i/s, **Paint a plate** (retouche de plans), **IA Création 3D** (image → modèle GLB/FBX riggé), **Matériaux PBR** (photo → matériau complet), **Mocap IA** (vidéo → animation 3D appliquée à votre personnage). |
-| 🎙️ **IA voix & son** | **Voix IA** (voix off, création et clonage de voix), **Doublage IA** (une vidéo dans une autre langue, avec la vraie voix de chacun), **Bruitages IA**, **Musique IA** (chansons complètes, avec paroles), **Changeur de voix** en direct pour Discord/OBS, **Studio Audio** (stems, débruitage), **Transcription**. |
+| 🎬 **IA vidéo & 3D** | **Interpolateur** jusqu'à 240 i/s, **Paint a plate** (retouche de plans), **IA Création 3D** (image → modèle GLB/FBX riggé, texture peinte en 3D, relief sculpté), **Matériaux PBR** (photo → matériau complet), **Mocap IA** (vidéo → animation 3D appliquée à votre personnage). |
+| 🎙️ **IA voix & son** | **Voix IA** (voix off, création et clonage de voix), **Doublage IA** (une vidéo dans une autre langue, avec la vraie voix de chacun), **Bruitages IA**, **Musique IA** (chansons complètes, avec paroles), **Changeur de voix** en direct pour Discord/OBS (20 voix instantanées, soundboard, clonage), **Studio Audio** (stems, débruitage), **Transcription**. |
 | ☁️ **Orbit Drive** | Stockage chiffré de bout en bout (Discord ou Telegram), connexion Google / Discord. **Synchronisation de dossiers** comme Google Drive, **dossiers partagés** à plusieurs (lecture seule ou modification). Liens protégés (mot de passe, expiration, lecture seule, QR code), **Drop** sans compte. Tags et couleurs, trier/filtrer, copier/dupliquer, propriétés, miniatures, visionneuse photo et 3D, pause/reprise des transferts. Tout est aussi sur [orbit-drive.com](https://orbit-drive.com). |
 
 Interface « Liquid Glass » animée, recherche `Ctrl + K`, assistant IA, centre des tâches, **25 succès** à débloquer,
@@ -79,9 +79,10 @@ Orbit est **gratuit**. **Orbit Premium** débloque les outils IA les plus avanc�
 |:--|:--|
 | Téléchargements, Spotify / Apple Music / Deezer, abonnements | Génération IA, Gomme magique, Détourage, Amélioration |
 | Convertisseur, HandBrake, boîte à outils, médiathèque | Interpolateur IA, Topaz Video AI, Transcription |
-| IA Création 3D, Paint a plate | Voix IA, Doublage IA, Bruitages IA, Musique IA |
-| Studio Audio (débruitage, normalisation, extraction) | Changeur de voix, Matériaux PBR, Mocap IA |
-| Orbit Drive, assistant IA | Studio Audio : séparation en stems |
+| CorridorKey (fond vert), Clip Studio (3 vidéos) | IA Création 3D, Paint a plate, Dictée IA |
+| Studio Audio (débruitage, normalisation, extraction) | Voix IA, Doublage IA, Bruitages IA, Musique IA |
+| Orbit Drive, assistant IA | Changeur de voix, Matériaux PBR, Mocap IA |
+| | Studio Audio : séparation en stems, Clip Studio sans limite |
 
 Détails dans la [documentation Premium](https://docs.orbit-drive.com/premium.html).
 

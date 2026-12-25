@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IA pour la vidéo et la 3D — Orbit</title>
 <link rel="icon" href="logos/orbit.png">
-<link rel="stylesheet" href="style.css?v=1798075240">
+<link rel="stylesheet" href="style.css?v=1798205210">
 </head>
 <body>
 <a class="skip" href="#content">Aller au contenu</a>
@@ -96,7 +96,7 @@ dernière, décrivez le fluide, puis <strong>Générer</strong>. L'<strong>histo
 relance une variante.</p>
 <h2 id="ia-création-3d">IA Création 3D</h2>
 <p>Transforme une image en <strong>modèle 3D texturé</strong>, directement sur votre carte graphique (moteur TRELLIS.2). Outil
-gratuit.</p>
+<strong>Premium</strong>.</p>
 <figure><a href="images/image3d.jpg"><img alt="IA Création 3D : réglages à gauche, aperçu 3D au centre" src="images/image3d.jpg" loading="lazy"></a><figcaption>IA Création 3D : réglages à gauche, aperçu 3D au centre</figcaption></figure>
 <h3 id="installer-1">Installer</h3>
 <p>Il faut une carte <strong>NVIDIA</strong>. La première fois, cliquez <strong>Installer le moteur</strong> : Orbit installe Python,
@@ -113,6 +113,17 @@ l'installation ; si elle est interrompue, elle reprend là où elle s'était arr
    <strong>Remaillage propre</strong>, taille de texture, étapes, seed.</li>
 <li>Cliquez <strong>Créer le modèle 3D</strong>. Comptez une à trois minutes selon la qualité.</li>
 </ol>
+<h3 id="texture-supra-3d-et-relief-fin">Texture SUPRA 3D et Relief fin</h3>
+<ul>
+<li><strong>Texture SUPRA 3D</strong> (recommandée) peint la couleur, le métal et la rugosité directement sur la surface en 3D,
+  d'après votre photo : pas de couture entre les vues, et l'arrière comme les creux sont remplis. Cochez-la avant de
+  créer, ou ouvrez le panneau <strong>Texture</strong> sur un modèle existant, même importé. Comptez 2 à 3 minutes.</li>
+<li><strong>Relief fin</strong> resculpte le modèle : plis, coutures et cordages deviennent de la vraie géométrie, jusqu'à un million
+  de faces, puis le modèle est repeint. L'original est gardé. Fait pour les personnages et les vêtements ; déconseillé
+  sur un objet mécanique ou couvert de petits textes. <em>Powered by <a href="http://hi3d.ai/">Hi3D 1.0</a>.</em></li>
+</ul>
+<p>Ajoutez des photos de côté et de dos dès que vous en avez : ce qu'aucune photo ne montre est inventé. Chaque moteur se
+télécharge à la première utilisation (environ 10 Go chacun).</p>
 <h3 id="voir-améliorer-exporter">Voir, améliorer, exporter</h3>
 <p>L'aperçu tourne le modèle sous tous les angles, avec plusieurs vues : <strong>Texture</strong>, <strong>Argile</strong>, <strong>Maillage</strong>,
 <strong>Normales</strong>, <strong>UV</strong>. Ensuite :</p>
@@ -287,11 +298,11 @@ version modifiée. <strong>Réinitialiser</strong> dans la barre de réparation 
 </div>
 <footer class="foot">
   <span><img src="logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.10.0</span>
+  <span>v1.11.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Les noms et logos cités (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) appartiennent à leurs propriétaires ; ils désignent ici des sites et des logiciels compatibles.</small>
 </footer>
-<script src="pages.js?v=1798075240" defer></script>
-<script src="site.js?v=1798075240" defer></script>
+<script src="pages.js?v=1798205210" defer></script>
+<script src="site.js?v=1798205210" defer></script>
 </body>
 </html>

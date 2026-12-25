@@ -38,8 +38,8 @@ No subscription, no credits, no watermark: your files stay on your PC.
 | ⬇️ **Download** | Videos, playlists and music from YouTube, TikTok, Instagram, X, Twitch and 1000+ sites, up to 8K. **Spotify**, **Apple Music** and **Deezer** links with titles, covers and lyrics. File hosts (1fichier, MediaFire…), built-in stream sniffer browser, channel subscriptions, resume after a crash. |
 | 🔄 **Convert** | Video (NVIDIA-accelerated), audio, image, LUT, fonts, 3D models, documents, **After Effects** presets (version compatibility). Built-in **HandBrake** and a **toolbox** of more than 60 quick tools. |
 | 🎨 **Image AI** | Local **AI Generation** (SDXL, FLUX.2 klein), **Magic Eraser** (erase or replace an object), video **Cutout** without a green screen, **Enhance** (upscale up to 8K, restoration). |
-| 🎬 **Video & 3D AI** | **Interpolator** up to 240 fps, **Paint a plate** (shot retouching), **AI 3D Creation** (image → rigged GLB/FBX model), **PBR Materials** (photo → full material), **AI Mocap** (video → 3D animation applied to your character). |
-| 🎙️ **Voice & sound AI** | **AI Voice** (voice-over, voice design and cloning), **AI Dubbing** (a video in another language, with each person's real voice), **AI Foley**, **AI Music** (full songs, with lyrics), live **Voice Changer** for Discord/OBS, **Audio Studio** (stems, denoise), **Transcription**. |
+| 🎬 **Video & 3D AI** | **Interpolator** up to 240 fps, **Paint a plate** (shot retouching), **AI 3D Creation** (image → rigged GLB/FBX model, texture painted in 3D, sculpted relief), **PBR Materials** (photo → full material), **AI Mocap** (video → 3D animation applied to your character). |
+| 🎙️ **Voice & sound AI** | **AI Voice** (voice-over, voice design and cloning), **AI Dubbing** (a video in another language, with each person's real voice), **AI Foley**, **AI Music** (full songs, with lyrics), live **Voice Changer** for Discord/OBS (20 instant voices, soundboard, cloning), **Audio Studio** (stems, denoise), **Transcription**. |
 | ☁️ **Orbit Drive** | End-to-end encrypted storage (Discord or Telegram), Google / Discord sign-in. Google-Drive-style **folder sync**, **shared folders** for teams (read-only or edit). Protected links (password, expiry, view only, QR code), **Drop** with no account. Tags and colours, sort/filter, copy/duplicate, properties, thumbnails, photo and 3D viewer, pause/resume transfers. Everything is also on [orbit-drive.com](https://orbit-drive.com). |
 
 Animated "Liquid Glass" interface, `Ctrl + K` search, AI assistant, task center, **25 achievements** to unlock,
@@ -79,9 +79,10 @@ device.
 |:--|:--|
 | Downloads, Spotify / Apple Music / Deezer, subscriptions | AI Generation, Magic Eraser, Cutout, Enhance |
 | Converter, HandBrake, toolbox, media library | AI Interpolator, Topaz Video AI, Transcription |
-| AI 3D Creation, Paint a plate | AI Voice, AI Dubbing, AI Foley, AI Music |
-| Audio Studio (denoise, normalize, extract) | Voice Changer, PBR Materials, AI Mocap |
-| Orbit Drive, AI assistant | Audio Studio: stem separation |
+| CorridorKey (green screen), Clip Studio (3 videos) | AI 3D Creation, Paint a plate, AI Dictation |
+| Audio Studio (denoise, normalize, extract) | AI Voice, AI Dubbing, AI Foley, AI Music |
+| Orbit Drive, AI assistant | Voice Changer, PBR Materials, AI Mocap |
+| | Audio Studio: stem separation, unlimited Clip Studio |
 
 Details in the [Premium documentation](https://docs.orbit-drive.com/en/premium.html).
 
