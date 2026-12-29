@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Conversion — Orbit</title>
 <link rel="icon" href="logos/orbit.png">
-<link rel="stylesheet" href="style.css?v=1798205210">
+<link rel="stylesheet" href="style.css?v=1798554829">
 </head>
 <body>
 <a class="skip" href="#content">Aller au contenu</a>
@@ -119,26 +119,33 @@ nécessaires</strong>. Il peut aussi changer la version d'After Effects d'un fic
 ancienne ou plus récente, et, si After Effects est installé sur votre PC, l'utiliser pour enregistrer un projet
 dans une autre version ou appliquer un préréglage à une composition.</p>
 <h2 id="handbrake">HandBrake</h2>
-<p>L'onglet <strong>HandBrake</strong> pilote le célèbre encodeur pour les compressions avancées. La première fois, cliquez
-<strong>Installer HandBrake</strong> (téléchargement automatique).</p>
+<p>L'onglet <strong>HandBrake</strong> reprend la fenêtre du célèbre encodeur, avec son moteur officiel et tous ses préréglages.
+La première fois, cliquez <strong>Installer HandBrake</strong> (téléchargement automatique). Quand Orbit prend en
+charge une nouvelle version, un bouton de mise à jour apparaît en haut de l'onglet.</p>
 <figure><a href="images/handbrake.jpg"><img alt="L'onglet HandBrake" src="images/handbrake.jpg" loading="lazy"></a><figcaption>L'onglet HandBrake</figcaption></figure>
 <ol>
-<li>Glissez vos vidéos dans la zone (plusieurs à la fois).</li>
-<li>Sélectionnez un fichier pour régler son encodage, ou réglez une fois et cliquez <strong>Réglages appliqués à toute
-   la file</strong>.</li>
-<li>Cliquez <strong>Encoder la file</strong>.</li>
+<li>Glissez vos vidéos ou un dossier entier dans la zone. <strong>Dossier, DVD ou Blu-ray</strong> ouvre aussi un disque.</li>
+<li>Choisissez un préréglage : officiel (<strong>Fast 1080p30</strong> au départ), à vous, ou un raccourci comme <strong>Discord (8 Mo)</strong>.</li>
+<li>Cliquez <strong>Encoder cette vidéo</strong> pour celle-ci seulement, ou <strong>Encoder la file</strong> pour toutes.</li>
 </ol>
-<p>Les réglages, par section :</p>
+<p>Les onglets sont ceux de HandBrake :</p>
 <ul>
-<li><strong>Préréglage &amp; Format</strong> : un préréglage HandBrake officiel comme base, ou <strong>Aucun (réglages manuels)</strong> ;
-  conteneur ; <strong>Optimisé web</strong> (lecture progressive).</li>
-<li><strong>Vidéo</strong> : encodeur (seuls ceux de votre carte graphique sont affichés), vitesse d'encodage, <strong>Qualité constante (RF)</strong> (plus bas = meilleur) ou <strong>Débit moyen</strong>
-  avec <strong>2 passes</strong> ; résolution maximale ; images par seconde ; rotation. La <strong>taille estimée</strong> s'affiche.</li>
-<li><strong>Filtres</strong> : débruitage (NLMeans), netteté (Lapsharp), désentrelacement, deblock, noir et blanc.</li>
-<li><strong>Audio &amp; Sortie</strong> : <strong>Copier (sans réencodage)</strong> ou débit audio ; <strong>Conserver les sous-titres</strong> ; dossier de
-  sortie.</li>
+<li><strong>Résumé</strong> : conteneur (MP4, MOV, MKV, WebM), options du fichier, taille estimée, images d'aperçu. <strong>Aperçu en
+  direct</strong> encode quelques secondes avec vos réglages pour juger du résultat.</li>
+<li><strong>Dimensions</strong> : limite de résolution ou taille exacte, anamorphose, rognage, rotation, bordures.</li>
+<li><strong>Filtres</strong> : entrelacement, débruitage, netteté, anti-blocs, anti-bandes, couleurs.</li>
+<li><strong>Vidéo</strong> : encodeur (processeur ou carte graphique), images par seconde, qualité constante ou débit moyen,
+  calcul du débit pour une taille visée, vitesse, profil, niveau, options avancées.</li>
+<li><strong>Audio</strong> : autant de pistes que voulu, encodées ou copiées, avec débit, canaux, volume et filtres.</li>
+<li><strong>Sous-titres</strong> : pistes de la vidéo, fichiers SRT et ASS, incrustation dans l'image.</li>
+<li><strong>Chapitres</strong> : noms modifiables, import et export CSV.</li>
 </ul>
-<p>Enregistrez vos réglages comme préréglage personnel pour les retrouver plus tard.</p>
+<p>En haut, choisissez un passage à garder : chapitres, durée ou numéros d'images. <strong>À tous</strong> copie les réglages sur le
+reste de la file. <strong>À la fin</strong> peut ouvrir le dossier, mettre en veille ou éteindre le PC.</p>
+<p>Les préréglages s'enregistrent, s'importent et s'exportent en JSON, le format de HandBrake. L'étoile choisit celui des
+prochaines vidéos.</p>
+<p>Si une vidéo est refusée, Orbit dit pourquoi : fichier déplacé, vide, incomplet ou protégé. Le bouton <strong>Journal
+d'activité</strong> montre le détail d'un encodage.</p>
 </article>
 <nav class="pager">
 <a class="prev" href="telechargements.html"><span>Précédent</span>Téléchargements</a>
@@ -150,11 +157,11 @@ dans une autre version ou appliquer un préréglage à une composition.</p>
 </div>
 <footer class="foot">
   <span><img src="logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.11.0</span>
+  <span>v1.12.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Les noms et logos cités (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) appartiennent à leurs propriétaires ; ils désignent ici des sites et des logiciels compatibles.</small>
 </footer>
-<script src="pages.js?v=1798205210" defer></script>
-<script src="site.js?v=1798205210" defer></script>
+<script src="pages.js?v=1798554829" defer></script>
+<script src="site.js?v=1798554829" defer></script>
 </body>
 </html>

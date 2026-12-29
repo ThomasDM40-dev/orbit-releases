@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Conversion — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1798205210">
+<link rel="stylesheet" href="../style.css?v=1798554829">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -117,24 +117,33 @@ It can also change the After Effects version of a file so it opens in an older o
 Effects is installed on your PC, use it to save a project in another version or apply a preset to a
 composition.</p>
 <h2 id="handbrake">HandBrake</h2>
-<p>The <strong>HandBrake</strong> tab drives the well-known encoder for advanced compression. The first time, click <strong>Install
-HandBrake</strong> (automatic download).</p>
+<p>The <strong>HandBrake</strong> tab mirrors the window of the well-known encoder, with its official engine and all its presets. The
+first time, click <strong>Install HandBrake</strong> (automatic download). When Orbit supports a newer version, an update button
+appears at the top of the tab.</p>
 <figure><a href="images/handbrake.jpg"><img alt="The HandBrake tab" src="images/handbrake.jpg" loading="lazy"></a><figcaption>The HandBrake tab</figcaption></figure>
 <ol>
-<li>Drop your videos in the area (several at once).</li>
-<li>Select a file to set its encoding, or set it once and apply it to the whole queue.</li>
-<li>Click <strong>Encode queue</strong>.</li>
+<li>Drop your videos or a whole folder in the area. <strong>Folder, DVD or Blu-ray</strong> opens a disc too.</li>
+<li>Choose a preset: an official one (<strong>Fast 1080p30</strong> at first), one of yours, or a shortcut such as <strong>Discord (8 MB)</strong>.</li>
+<li>Click <strong>Encode this video</strong> for this one only, or <strong>Encode queue</strong> for all of them.</li>
 </ol>
-<p>The settings, by section:</p>
+<p>The tabs are those of HandBrake:</p>
 <ul>
-<li><strong>Preset &amp; Format</strong>: an official HandBrake preset as a base, or <strong>None (manual settings)</strong>; container; <strong>Web
-  optimized (progressive playback)</strong>.</li>
-<li><strong>Video</strong>: encoder, encoding speed, <strong>Constant quality (RF)</strong> (lower = better) or <strong>Average bitrate</strong> with
-  <strong>2-pass</strong>; maximum resolution; frames per second; rotation. The estimated size is shown.</li>
-<li><strong>Filters</strong>: denoise (NLMeans), sharpen (Lapsharp), deinterlace, deblock, black and white.</li>
-<li><strong>Audio &amp; Output</strong>: <strong>Copy (no re-encoding)</strong> or audio bitrate; <strong>Keep subtitles</strong>; output folder.</li>
+<li><strong>Summary</strong>: container (MP4, MOV, MKV, WebM), file options, estimated size, preview pictures. <strong>Live preview</strong>
+  encodes a few seconds with your settings so you can judge the result.</li>
+<li><strong>Dimensions</strong>: resolution limit or exact size, anamorphic, cropping, rotation, borders.</li>
+<li><strong>Filters</strong>: interlacing, denoise, sharpen, deblock, deband, colors.</li>
+<li><strong>Video</strong>: encoder (processor or graphics card), frame rate, constant quality or average bitrate, bitrate worked out
+  for a target size, speed, profile, level, advanced options.</li>
+<li><strong>Audio</strong>: as many tracks as you want, encoded or copied, with bitrate, channels, volume and filters.</li>
+<li><strong>Subtitles</strong>: the video's tracks, SRT and ASS files, burning into the picture.</li>
+<li><strong>Chapters</strong>: editable names, CSV import and export.</li>
 </ul>
-<p>Save your settings as a personal preset to find them later.</p>
+<p>At the top, choose a part to keep: chapters, duration or frame numbers. <strong>To all</strong> copies the settings to the rest of
+the queue. <strong>When done</strong> can open the folder, put the PC to sleep or shut it down.</p>
+<p>Presets can be saved, imported and exported as JSON, HandBrake's own format. The star picks the one used for the next
+videos.</p>
+<p>If a video is refused, Orbit says why: file moved, empty, incomplete or protected. The <strong>Activity log</strong> button shows the
+details of an encode.</p>
 </article>
 <nav class="pager">
 <a class="prev" href="telechargements.html"><span>Previous</span>Downloads</a>
@@ -146,11 +155,11 @@ HandBrake</strong> (automatic download).</p>
 </div>
 <footer class="foot">
   <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.11.0</span>
+  <span>v1.12.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1798205210" defer></script>
-<script src="../site.js?v=1798205210" defer></script>
+<script src="pages.js?v=1798554829" defer></script>
+<script src="../site.js?v=1798554829" defer></script>
 </body>
 </html>
