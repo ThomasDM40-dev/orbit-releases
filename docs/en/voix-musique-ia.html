@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Voice, dubbing and music AI — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1798554829">
+<link rel="stylesheet" href="../style.css?v=1798574183">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -149,16 +149,43 @@ does not move).</p>
 <figure><a href="images/voicechanger.jpg"><img alt="Voice Changer" src="images/voicechanger.jpg" loading="lazy"></a><figcaption>Voice Changer</figcaption></figure>
 <ol>
 <li><strong>Audio</strong> tab: choose the <strong>Mic</strong> and the <strong>Output</strong>. For Discord or a game to hear you, you need a virtual audio
-   cable, VB-CABLE for example (free): choose it as the output, then as the microphone in Discord.</li>
-<li><strong>Voice</strong> tab: pick a voice (Deep, High, Giant, Helium, Demon, Robot, Walkie-talkie, Cave…). On the right, adjust
-   the <strong>Pitch</strong>, the <strong>Voice size</strong>, <strong>Robot</strong>, <strong>Drive</strong>, <strong>Echo</strong> and <strong>Reverb</strong>.</li>
+   cable, VB-CABLE for example (free): choose it as the output, then as the microphone in Discord.
+   In Discord, also set <strong>Settings › Voice &amp; Video › Noise Suppression</strong> to <strong>None</strong>: otherwise it erases the
+   soundboard and damages the effects. To remove a fan or a keyboard, tick <strong>Remove background noise (AI)</strong> in Orbit
+   instead (about 55 ms of extra delay).</li>
+<li><strong>Voice</strong> tab: pick one of 89 voices (Man, Woman, Boy, Girl, Baby, Demon, Robot, Autotune, Whisper…). Search,
+   categories and <strong>Surprise me</strong> help you find one. On the right, adjust the <strong>Pitch</strong>, the <strong>Voice size</strong>, <strong>Robot</strong>,
+   <strong>Autotune</strong>, <strong>Drive</strong>, <strong>Echo</strong> and <strong>Reverb</strong>.</li>
 <li>Click the <strong>Start</strong> button. <strong>Hear myself</strong> plays your voice back in your headphones.</li>
 </ol>
-<p>These voices need no installation and no graphics card.</p>
+<p>These voices need no installation and no graphics card. Those that keep your pitch (Robot, Phone, the places…) have about
+60 ms of delay, the others about 100 ms.</p>
+<p><strong>Realistic voices</strong>: 5 invented people (man, woman, narrator, soft voice, grandfather), the most natural ones of the voice
+changer. They keep your rhythm and your intonation, in 48 kHz quality. You need a recent graphics card (NVIDIA, AMD or
+Intel) with some free memory. On the first click, Orbit offers a 255 MB download. The delay is about 0.4 seconds. If a game
+takes the whole card, Orbit tells you: pick an <strong>AI voice</strong> instead, which runs on the processor.</p>
+<p><strong>AI voices</strong>: 18 characters (man, woman, storyteller, butler, witch, anime heroine…). Your voice is no longer bent but
+rebuilt as another, invented person, the same whoever is speaking. Everything happens on your PC, on the processor, with
+no graphics card. On the first click, Orbit offers a single 167 MB download. The delay is about 0.3 seconds in
+<strong>Responsive</strong>, 0.45 in <strong>Smoother</strong>. Wear headphones: with speakers, the microphone would pick up your changed voice.</p>
+<p><strong>Create your voice</strong>: adjust a voice, then <strong>Save as a new voice</strong>. It appears in <strong>My voices</strong>, with its own name and
+shortcut. <strong>Ambience behind the voice</strong> adds a background (Rain, Thunderstorm, Wind, Seaside, Fireplace, Summer night, On a
+train, Spaceship, Horror film). <strong>More settings</strong> opens the second voice, the synthesizer, the old console, bass and
+treble. <strong>Share</strong> copies a code: your friend pastes it into Orbit with <strong>I have a code</strong>.</p>
+<p>The voices of the <strong>People</strong> group fit yours: speak for two seconds, Orbit measures your pitch and works out the right
+shift. "Girl" therefore sounds right whether your own voice is low or high.</p>
 <p><strong>Soundboard</strong>: drop your audio or video files. Orbit evens out their volume; each sound has its own volume, trim,
 loop and shortcut. A second click stops the sound, <strong>Stop sounds</strong> stops them all.</p>
-<p><strong>Shortcuts</strong>: one key per voice, per sound, for the <strong>Natural voice</strong> and to stop the sounds. They work in games, as
-long as the voice is started and Orbit stays open.</p>
+<p><strong>Find sounds</strong>: search the MyInstants site without leaving Orbit, listen in your headphones, then click <strong>+</strong> to add the
+sound. These sounds come from the site's visitors: some are copyrighted, check before you broadcast them.</p>
+<p><strong>Several soundboards</strong>: <strong>New soundboard</strong> creates one per game or mood. Sounds you add go to the one on screen; the
+<strong>Soundboard</strong> menu of a sound moves it. Deleting a soundboard keeps its sounds.</p>
+<p><strong>Remote</strong>: click <strong>Remote</strong> in Soundboard and scan the code with your phone, on the same Wi-Fi as the PC. It plays the
+sounds, changes the voice, brings back the natural voice and stops the sounds, with nothing to install. It cannot turn the
+microphone on. <strong>Turn off the remote</strong> closes the access; a new code is made each time.</p>
+<p><strong>Shortcuts</strong>: one key per voice, per sound, for the <strong>Natural voice</strong> and to stop the sounds. They work
+everywhere, even in games and with the voice stopped, as long as Orbit stays open. A single letter or digit is refused,
+because it would get in the way when you type: add Ctrl, Alt or Shift, or use F1 to F11 or the numeric keypad.</p>
 <h3 id="ai-cloning">AI cloning</h3>
 <p>To take the voice of a clip, open the <strong>AI cloning</strong> tab.</p>
 <ol>
@@ -192,11 +219,11 @@ mode first).</p>
 </div>
 <footer class="foot">
   <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.12.0</span>
+  <span>v1.13.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1798554829" defer></script>
-<script src="../site.js?v=1798554829" defer></script>
+<script src="pages.js?v=1798574183" defer></script>
+<script src="../site.js?v=1798574183" defer></script>
 </body>
 </html>
