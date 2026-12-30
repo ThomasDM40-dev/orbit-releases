@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI for video and 3D — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1798574183">
+<link rel="stylesheet" href="../style.css?v=1798663255">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -98,6 +98,8 @@ fluid, then <strong>Generate</strong>. The <strong>history</strong>, on the righ
 libraries, then the models (several GB). You can keep using Orbit during the install; if it is interrupted, it
 resumes where it stopped.</p>
 <h3 id="create-a-model">Create a model</h3>
+<p>Not sure about the settings? Pick <strong>Object</strong> (recommended), <strong>Character or clothing</strong> or
+<strong>Quick preview</strong>: Orbit ticks the right boxes. While it works, the 3D view shows the real steps, from the volume to the colors.</p>
 <ol>
 <li>Drop an <strong>Image</strong>: one object, clearly visible, on a simple background gives the best results. No image?
    Describe the object ("a wooden barrel") and click <strong>Create the image</strong> (SDXL, locally).</li>
@@ -131,6 +133,24 @@ Then:</p>
 <li><strong>Export</strong>: GLB, OBJ, STL, PLY, or <strong>Rigged FBX</strong> (skeleton, weights and textures for Unity or Unreal).</li>
 </ul>
 <p>All your creations stay in the gallery at the bottom of the screen.</p>
+<h2 id="3d-library">3D library</h2>
+<p>Find <strong>Quixel Megascans</strong>, <strong>Fab</strong> and <strong>Sketchfab</strong> models without leaving Orbit, and send them to your Blender scene
+with their textures. Free tool.</p>
+<ol>
+<li>Click <strong>Turn on the library</strong> (less than 30 MB, once). Orbit uses
+   <a href="https://github.com/ThomasDM40-dev/meteor">Meteor</a>, a free and open-source Blender add-on (GPL-3.0).</li>
+<li>Search ("rock", "chair"), then filter by site, type or commercial use. The star keeps a model in <strong>Favorites</strong>.</li>
+<li><strong>View in 3D</strong> shows the model before you download it.</li>
+<li>Open <strong>Accounts</strong> to sign in to Epic Games and Sketchfab: downloading needs an account. Orbit never sees your
+   password.</li>
+<li>Pick the texture quality, then <strong>Import into Blender</strong> or <strong>Download only</strong>. If no linked Blender is open, Orbit
+   opens the newest one.</li>
+</ol>
+<p>The first time, click <strong>Link Blender</strong> (4.2 or newer), then restart Blender if it was open. <strong>On this PC</strong> finds what
+you already downloaded, also with Meteor in Blender.</p>
+<p>The 3D view of a downloaded model has three lights (studio, day, night) that you can turn, clay, textures-only and
+wireframe modes, the real size, a PNG picture and full screen. Double-click to get closer to a detail.</p>
+<p>Each model keeps its author's license: check it before commercial use.</p>
 <h2 id="pbr-materials">PBR Materials</h2>
 <p>Turns <strong>a single photo</strong> of a surface (wood, stone, concrete, fabric…) into a <strong>complete PBR material</strong>, ready
 for Blender, Unreal, Unity or Substance. Part of <a href="premium.html">Orbit Premium</a>; NVIDIA card required.</p>
@@ -280,16 +300,17 @@ Tick <strong>In place (no travel)</strong> for an animation that does not move a
 <li><a href="#topaz-video-ai">Topaz Video AI</a></li>
 <li><a href="#paint-a-plate">Paint a plate</a></li>
 <li><a href="#ai-3d-creation">AI 3D Creation</a></li>
+<li><a href="#3d-library">3D library</a></li>
 <li><a href="#pbr-materials">PBR Materials</a></li>
 <li><a href="#ai-mocap">AI Mocap</a></li></ul></aside>
 </div>
 <footer class="foot">
   <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.13.0</span>
+  <span>v1.14.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1798574183" defer></script>
-<script src="../site.js?v=1798574183" defer></script>
+<script src="pages.js?v=1798663255" defer></script>
+<script src="../site.js?v=1798663255" defer></script>
 </body>
 </html>
