@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI for video and 3D — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1798663255">
+<link rel="stylesheet" href="../style.css?v=1798811272">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -61,11 +61,61 @@ must be installed and activated on your PC (Topaz licence). Part of <a href="pre
 <strong>Enhance &amp; Upscale</strong> (AI model, scale, compression reduction, detail, sharpness, noise, dehalo, grain), frame
 interpolation (frames per second, slow motion), <strong>Stabilization</strong> (strength, shake, rolling shutter) and
 <strong>Export</strong>.</p>
+<h2 id="ai-video">AI Video</h2>
+<p>Describe a shot and it becomes a video with its sound. Everything runs on your PC.</p>
+<h3 id="install">Install</h3>
+<p>AI Video uses the ComfyUI and the <strong>LTX-2.5</strong> engine of the <a href="#paint-a-plate">Paint a plate</a> tab: install it there
+first. You need an <strong>NVIDIA</strong> card with 16 GB of video memory. Two modules can be added, from the tab or from
+<strong>Settings</strong>, <strong>Modules</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Size</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>References (LTX-2.5)</td>
+<td>2.2 GB</td>
+<td>keeps your characters, objects and places</td>
+</tr>
+<tr>
+<td>MiniMax H3</td>
+<td>56 GB</td>
+<td>a second engine, up to 9 references and 15 seconds per shot</td>
+</tr>
+</tbody>
+</table>
+<p><strong>MiniMax H3 licence</strong>: its free licence gives no right of use in the European Union, the United Kingdom, South Korea
+and the United States. In these countries you need a licence granted by MiniMax. Orbit shows these conditions before
+the download. LTX-2.5 does not have this limit.</p>
+<h3 id="make-a-video">Make a video</h3>
+<ol>
+<li><strong>Add</strong> one picture per character, object or place. The pencil sets its name, what it shows and, for a character,
+   a clip of their voice (2 to 15 seconds, with the person's consent).</li>
+<li>Write the sentence in your own language. Type <strong>@</strong> to name a reference: “@Sailor crosses @Deck”. If none is
+   named, all the references are used.</li>
+<li>Choose the engine, the format, the duration, the quality and the camera movement.</li>
+<li><strong>Shot</strong> adds a shot: each one has its sentence, duration and camera, and they are joined one after the other.</li>
+<li><strong>Generate</strong>. The picture forms behind the page, step by step.</li>
+</ol>
+<p>With the first video, the AI describes each reference. You can correct this description with the pencil
+(<strong>What the AI sees</strong>): it is the first thing to check when a detail is not respected.</p>
+<h3 id="after-the-video">After the video</h3>
+<ul>
+<li><strong>Extend</strong>: write what happens next. It starts from the last frame and both parts are joined.</li>
+<li><strong>A variation</strong>: the same sentence, another version.</li>
+<li><strong>Edit the sentence</strong>: brings back the sentence and every setting.</li>
+<li><strong>Enlarge</strong>: sends the video to AI Enhance.</li>
+</ul>
+<p>Videos are saved in the <strong>Vidéo IA</strong> folder of your output folder, and marked as made by AI.</p>
 <h2 id="paint-a-plate">Paint a plate</h2>
 <p>Retouch a video shot by painting its first frame: erase an object, add one, change the light or add smoke,
 fire, steam. The AI applies the retouch to the whole shot.</p>
 <figure><a href="images/paintaplate.jpg"><img alt="Paint a plate: tools on the left, frame in the middle, history on the right" src="images/paintaplate.jpg" loading="lazy"></a><figcaption>Paint a plate: tools on the left, frame in the middle, history on the right</figcaption></figure>
-<h3 id="install">Install</h3>
+<h3 id="install-1">Install</h3>
 <p>Paint a plate relies on <strong>ComfyUI</strong> and on the open-source <strong>Paint a plate</strong> pack (AInVFX). The tab guides the
 install:</p>
 <ol>
@@ -93,7 +143,7 @@ fluid, then <strong>Generate</strong>. The <strong>history</strong>, on the righ
 <h2 id="ai-3d-creation">AI 3D Creation</h2>
 <p>Turns an image into a <strong>textured 3D model</strong>, right on your graphics card (TRELLIS.2 engine). <strong>Premium</strong> tool.</p>
 <figure><a href="images/image3d.jpg"><img alt="AI 3D Creation: settings on the left, 3D preview in the middle" src="images/image3d.jpg" loading="lazy"></a><figcaption>AI 3D Creation: settings on the left, 3D preview in the middle</figcaption></figure>
-<h3 id="install-1">Install</h3>
+<h3 id="install-2">Install</h3>
 <p>You need an <strong>NVIDIA</strong> card. The first time, click <strong>Install the engine</strong>: Orbit installs Python, PyTorch and the
 libraries, then the models (several GB). You can keep using Orbit during the install; if it is interrupted, it
 resumes where it stopped.</p>
@@ -151,6 +201,34 @@ you already downloaded, also with Meteor in Blender.</p>
 <p>The 3D view of a downloaded model has three lights (studio, day, night) that you can turn, clay, textures-only and
 wireframe modes, the real size, a PNG picture and full screen. Double-click to get closer to a detail.</p>
 <p>Each model keeps its author's license: check it before commercial use.</p>
+<h2 id="render-queue">Render queue</h2>
+<p>Render several <strong>Blender</strong> scenes in a row, without opening Blender on screen. Free tool; Blender must be installed
+(tested with versions 3.6 to 5.3).</p>
+<ol>
+<li>Drop <strong>.blend</strong> files (or a folder), or click a project <strong>recently opened in Blender</strong>. Orbit picks the Blender that matches each file.</li>
+<li>Choose the scene, camera, view layer and frames. Frame examples: <code>1-20</code>, <code>5</code>, <code>1,25,89</code>, <code>1-100x5</code> (one in five),
+   <code>10th</code> (one in ten), <code>10f</code> (ten frames spread out).</li>
+<li>The panel on the right has five tabs: <strong>Scene</strong>, <strong>Render</strong>, <strong>Image</strong>, <strong>Output</strong>, <strong>Advanced</strong>. In Render, keep <strong>As in Blender</strong>,
+   or pick <strong>Quick draft</strong> or <strong>Final quality</strong>. A dot marks a changed setting; the arrow restores the file's value. Select several
+   lines to change them together. Your Blender file is never modified.</li>
+<li><strong>Test one image</strong> renders a single frame with these settings: you see the result and the expected time before you start.</li>
+<li><strong>Start rendering</strong>. The preview shows the last frame; click it to enlarge it. Below, one bar per frame: the taller it is, the
+   longer the frame took, red if it failed. Click a bar to see its frame.</li>
+</ol>
+<p>By default, frames go to <code>Downloads\Orbit\Rendus</code>.</p>
+<ul>
+<li><strong>Crash</strong>: Orbit restarts Blender and resumes at the missing frame. After three failures it skips that frame and tells you.</li>
+<li><strong>Pause</strong>: by hand, from the icon near the clock, or by itself when a game comes to the front. The render resumes when you
+  quit the game.</li>
+<li><strong>Video at the end</strong>: MP4, or ProRes 4444 to keep transparency, with the scene's sound.</li>
+<li><strong>When done</strong>: do nothing, sleep, shut down the PC or close Orbit. The arrow next to <strong>Start rendering</strong> schedules the start.</li>
+<li><strong>Phone</strong>: the phone icon shows a QR code to see the last frame, follow the queue and pause it, on the same Wi-Fi.</li>
+<li><strong>From Blender</strong>: in the queue settings, <strong>Link Blender</strong> adds "Send to Orbit's render queue" to the Render menu.</li>
+<li><strong>Right-click</strong> (or "⋯") a line: one line per scene, camera or layer, colour, render again, show the folder.</li>
+<li><strong>Queue name</strong>, at the top: switch queues, create one, rename it, save it to a file.</li>
+</ul>
+<p>Shortcuts: ↑ ↓ select, A select all, Shift D duplicate, M turn off, Del remove, Ctrl R render again, Alt R read the file again.</p>
+<p>A file can contain scripts: Orbit blocks them. Allow them only for a file you trust.</p>
 <h2 id="pbr-materials">PBR Materials</h2>
 <p>Turns <strong>a single photo</strong> of a surface (wood, stone, concrete, fabric…) into a <strong>complete PBR material</strong>, ready
 for Blender, Unreal, Unity or Substance. Part of <a href="premium.html">Orbit Premium</a>; NVIDIA card required.</p>
@@ -298,19 +376,21 @@ Tick <strong>In place (no travel)</strong> for an animation that does not move a
   </main>
   <aside class="toc"><p>On this page</p><ul><li><a href="#ai-interpolator">AI Interpolator</a></li>
 <li><a href="#topaz-video-ai">Topaz Video AI</a></li>
+<li><a href="#ai-video">AI Video</a></li>
 <li><a href="#paint-a-plate">Paint a plate</a></li>
 <li><a href="#ai-3d-creation">AI 3D Creation</a></li>
 <li><a href="#3d-library">3D library</a></li>
+<li><a href="#render-queue">Render queue</a></li>
 <li><a href="#pbr-materials">PBR Materials</a></li>
 <li><a href="#ai-mocap">AI Mocap</a></li></ul></aside>
 </div>
 <footer class="foot">
   <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.14.0</span>
+  <span>v1.16.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1798663255" defer></script>
-<script src="../site.js?v=1798663255" defer></script>
+<script src="pages.js?v=1798811272" defer></script>
+<script src="../site.js?v=1798811272" defer></script>
 </body>
 </html>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Conversion — Orbit</title>
 <link rel="icon" href="../logos/orbit.png">
-<link rel="stylesheet" href="../style.css?v=1798663255">
+<link rel="stylesheet" href="../style.css?v=1798811272">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -55,18 +55,18 @@ possible output formats.</p>
 <tbody>
 <tr>
 <td>Video</td>
-<td>MP4, MKV, MOV, AVI, WEBM…</td>
-<td>MP4, MOV, ProRes, MKV, WEBM, AVI, GIF, or audio extraction (MP3, WAV, FLAC, M4A)</td>
+<td>MP4, MKV, MOV, AVI, WEBM, WMV, FLV, MTS, VOB, MXF, 3GP…</td>
+<td>MP4, MOV, ProRes, DNxHR, MKV, WEBM, AVI, WMV, MPG, TS, FLV, OGV, 3GP; animated picture (GIF, WEBP, APNG); sound only (MP3, WAV, FLAC, M4A, AAC, OGG, OPUS, AIFF, AC3)</td>
 </tr>
 <tr>
 <td>Audio</td>
-<td>MP3, WAV, FLAC, M4A, OGG…</td>
-<td>WAV, MP3, FLAC, AAC, OGG, OPUS, M4A, with tag editing (title, artist, album, year, cover)</td>
+<td>MP3, WAV, FLAC, M4A, OGG, AIFF, WMA, AC3, AMR, CAF, APE…</td>
+<td>WAV, MP3, FLAC, AAC, OGG, OPUS, M4A, ALAC, AIFF, WMA, AC3, MP2, CAF, with tag editing (title, artist, album, year, cover)</td>
 </tr>
 <tr>
 <td>Image</td>
-<td>JPG, PNG, WEBP, HEIC, TIFF, BMP…</td>
-<td>PNG, JPG, WEBP, AVIF, TIFF, BMP</td>
+<td>JPG, PNG, WEBP, TIFF, BMP, HEIC, RAW photos (CR2, NEF, ARW, DNG…), SVG, PSD, EXR, HDR, TGA, JPEG XL…</td>
+<td>PNG, JPG, WEBP, AVIF, HEIC, GIF, PDF, PSD, TIFF, BMP, ICO, EXR, HDR, TGA, JPEG 2000, QOI, PPM</td>
 </tr>
 <tr>
 <td>LUT</td>
@@ -75,18 +75,38 @@ possible output formats.</p>
 </tr>
 <tr>
 <td>Fonts</td>
-<td>TTF, OTF</td>
-<td>TTF, WOFF, WOFF2</td>
+<td>TTF, OTF, WOFF, WOFF2, EOT</td>
+<td>TTF, WOFF, WOFF2, EOT</td>
 </tr>
 <tr>
 <td>3D</td>
-<td>FBX, OBJ, GLB, GLTF, STL, PLY, DAE…</td>
-<td>GLB, OBJ, STL, PLY</td>
+<td>FBX, OBJ, GLB, GLTF, STL, PLY, DAE, 3DS, OFF, 3MF, DXF</td>
+<td>GLB, OBJ, STL, PLY, 3MF</td>
+</tr>
+<tr>
+<td>PDF</td>
+<td>PDF</td>
+<td>pictures (JPG, PNG, WEBP), DOCX, HTML, Markdown, TXT, EPUB, RTF</td>
 </tr>
 <tr>
 <td>Documents</td>
-<td>DOCX, XLSX, Markdown</td>
-<td>PDF, HTML</td>
+<td>DOCX, DOC, ODT, RTF, PPTX, PPT, EPUB, HTML, Markdown, TXT</td>
+<td>PDF, DOCX, HTML, Markdown, TXT, EPUB, RTF</td>
+</tr>
+<tr>
+<td>Spreadsheets</td>
+<td>XLSX, XLS, XLSB, ODS, CSV, TSV, JSON</td>
+<td>PDF, XLSX, XLS, ODS, CSV, TSV, JSON, HTML, Markdown</td>
+</tr>
+<tr>
+<td>Subtitles</td>
+<td>SRT, VTT, ASS, SSA, SBV, LRC</td>
+<td>SRT, VTT, ASS, LRC, TTML, TXT</td>
+</tr>
+<tr>
+<td>Archives</td>
+<td>ZIP, 7Z, RAR, TAR, TAR.GZ, CAB, ISO…</td>
+<td>ZIP, 7Z, TAR, TAR.GZ</td>
 </tr>
 <tr>
 <td>After Effects</td>
@@ -95,6 +115,16 @@ possible output formats.</p>
 </tr>
 </tbody>
 </table>
+<h3 id="pdf-and-documents">PDF and documents</h3>
+<ul>
+<li><strong>PDF to picture</strong>: one picture per page. From two pages on, they go into a folder next to the file.</li>
+<li><strong>PDF to Word, text or EPUB</strong>: Orbit keeps the text and headings, not the layout or the pictures. If the PDF is a scan,
+  Windows recognises the text in the picture of the pages: check the result.</li>
+<li><strong>Word and PowerPoint to PDF</strong>: if Microsoft Office is installed, Orbit uses it in the background to keep the exact
+  layout. Otherwise it does the job alone, with a simple layout. The old DOC and PPT formats need Office.</li>
+<li><strong>HEIC, RAW and JPEG XL</strong>: Orbit uses the Windows image extensions (free in the Microsoft Store, HEVC is sometimes
+  paid). If one is missing, the row says which.</li>
+</ul>
 <h3 id="video-settings">Video settings</h3>
 <p>Select a video file to see its settings:</p>
 <ul>
@@ -155,11 +185,11 @@ details of an encode.</p>
 </div>
 <footer class="foot">
   <span><img src="../logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.14.0</span>
+  <span>v1.16.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Names and logos mentioned (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) belong to their owners; they refer here to compatible sites and software.</small>
 </footer>
-<script src="pages.js?v=1798663255" defer></script>
-<script src="../site.js?v=1798663255" defer></script>
+<script src="pages.js?v=1798811272" defer></script>
+<script src="../site.js?v=1798811272" defer></script>
 </body>
 </html>

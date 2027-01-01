@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IA pour la vidéo et la 3D — Orbit</title>
 <link rel="icon" href="logos/orbit.png">
-<link rel="stylesheet" href="style.css?v=1798663255">
+<link rel="stylesheet" href="style.css?v=1798811272">
 </head>
 <body>
 <a class="skip" href="#content">Aller au contenu</a>
@@ -62,11 +62,62 @@ d'<a href="premium.html">Orbit Premium</a>.</p>
 ceux de Topaz : <strong>Amélioration &amp; Upscale</strong> (modèle IA, échelle, réduction de compression, détail, netteté,
 bruit, dehalo, grain), <strong>Interpolation d'images</strong> (images par seconde, ralenti), <strong>Stabilisation</strong> (force,
 secousses, rolling shutter) et <strong>Export</strong>.</p>
+<h2 id="vidéo-ia">Vidéo IA</h2>
+<p>Décrivez un plan, il devient une vidéo avec son son. Tout se calcule sur votre PC.</p>
+<h3 id="installer">Installer</h3>
+<p>Vidéo IA utilise le ComfyUI et le moteur <strong>LTX-2.5</strong> de l'onglet <a href="#paint-a-plate">Paint a plate</a> : installez-le
+d'abord là-bas. Il faut une carte <strong>NVIDIA</strong> avec 16 Go de mémoire vidéo. Deux modules s'ajoutent, depuis l'onglet
+ou depuis <strong>Paramètres</strong>, <strong>Modules</strong> :</p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Taille</th>
+<th>Sert à</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Références (LTX-2.5)</td>
+<td>2,2 Go</td>
+<td>garder vos personnages, objets et lieux</td>
+</tr>
+<tr>
+<td>MiniMax H3</td>
+<td>56 Go</td>
+<td>un deuxième moteur, jusqu'à 9 références et 15 secondes par plan</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Licence de MiniMax H3</strong> : sa licence gratuite ne donne aucun droit d'utilisation dans l'Union européenne, au
+Royaume-Uni, en Corée du Sud et aux États-Unis. Dans ces pays, il faut une licence accordée par MiniMax. Orbit
+affiche ces conditions avant le téléchargement. LTX-2.5 n'a pas cette limite.</p>
+<h3 id="créer-une-vidéo">Créer une vidéo</h3>
+<ol>
+<li><strong>Ajouter</strong> une image par personnage, objet ou lieu. Le crayon règle son nom, ce qu'elle représente et, pour un
+   personnage, un extrait de sa voix (2 à 15 secondes, avec l'accord de la personne).</li>
+<li>Écrivez la phrase dans votre langue. Tapez <strong>@</strong> pour citer une référence : « @Marin traverse @Pont ».
+   Sans citation, toutes les références servent.</li>
+<li>Choisissez le moteur, le format, la durée, la qualité et le mouvement de caméra.</li>
+<li><strong>Plan</strong> ajoute un plan : chacun a sa phrase, sa durée et sa caméra, et ils sont montés bout à bout.</li>
+<li><strong>Générer</strong>. L'image se forme derrière la page, étape par étape.</li>
+</ol>
+<p>Lors de la première vidéo, l'IA décrit chaque référence. Cette description se corrige avec le crayon
+(<strong>Ce que l'IA voit</strong>) : c'est le premier réglage à revoir si un détail n'est pas respecté.</p>
+<h3 id="après-la-vidéo">Après la vidéo</h3>
+<ul>
+<li><strong>Prolonger</strong> : écrivez la suite, elle repart de la dernière image et les deux morceaux sont réunis.</li>
+<li><strong>Une variante</strong> : la même phrase, une autre version.</li>
+<li><strong>Modifier la phrase</strong> : reprend la phrase et tous les réglages.</li>
+<li><strong>Améliorer l'image</strong> : envoie la vidéo dans Amélioration IA.</li>
+</ul>
+<p>Les vidéos sont enregistrées dans le dossier <strong>Vidéo IA</strong> de votre dossier de sortie, et marquées comme créées par
+une IA.</p>
 <h2 id="paint-a-plate">Paint a plate</h2>
 <p>Retouchez un plan vidéo en peignant sa première image : effacer un objet, en ajouter un, changer la lumière ou
 ajouter de la fumée, du feu, de la vapeur. L'IA applique la retouche sur tout le plan.</p>
 <figure><a href="images/paintaplate.jpg"><img alt="Paint a plate : outils à gauche, image au centre, historique à droite" src="images/paintaplate.jpg" loading="lazy"></a><figcaption>Paint a plate : outils à gauche, image au centre, historique à droite</figcaption></figure>
-<h3 id="installer">Installer</h3>
+<h3 id="installer-1">Installer</h3>
 <p>Paint a plate s'appuie sur <strong>ComfyUI</strong> et sur le pack open source <strong>Paint a plate</strong> (AInVFX). L'onglet guide
 l'installation :</p>
 <ol>
@@ -98,7 +149,7 @@ relance une variante.</p>
 <p>Transforme une image en <strong>modèle 3D texturé</strong>, directement sur votre carte graphique (moteur TRELLIS.2). Outil
 <strong>Premium</strong>.</p>
 <figure><a href="images/image3d.jpg"><img alt="IA Création 3D : réglages à gauche, aperçu 3D au centre" src="images/image3d.jpg" loading="lazy"></a><figcaption>IA Création 3D : réglages à gauche, aperçu 3D au centre</figcaption></figure>
-<h3 id="installer-1">Installer</h3>
+<h3 id="installer-2">Installer</h3>
 <p>Il faut une carte <strong>NVIDIA</strong>. La première fois, cliquez <strong>Installer le moteur</strong> : Orbit installe Python,
 PyTorch et les bibliothèques, puis les modèles (plusieurs Go). Vous pouvez continuer à utiliser Orbit pendant
 l'installation ; si elle est interrompue, elle reprend là où elle s'était arrêtée.</p>
@@ -158,6 +209,34 @@ scène Blender avec leurs textures. Outil gratuit.</p>
 textures seules et fil de fer, les dimensions réelles, une photo PNG et le plein écran. Un double-clic s'approche d'un
 détail.</p>
 <p>Chaque modèle garde la licence de son auteur : vérifiez-la avant un usage commercial.</p>
+<h2 id="file-de-rendus">File de rendus</h2>
+<p>Rendez plusieurs scènes <strong>Blender</strong> à la suite, sans ouvrir Blender à l'écran. Outil gratuit ; Blender doit être installé
+(testé avec les versions 3.6 à 5.3).</p>
+<ol>
+<li>Déposez des fichiers <strong>.blend</strong> (ou un dossier), ou cliquez sur un projet <strong>ouvert récemment dans Blender</strong>. Orbit choisit le Blender qui correspond à chaque fichier.</li>
+<li>Choisissez la scène, la caméra, le calque de vue et les images. Exemples d'images : <code>1-20</code>, <code>5</code>, <code>1,25,89</code>, <code>1-100x5</code>
+   (une sur cinq), <code>10th</code> (une sur dix), <code>10f</code> (dix images réparties).</li>
+<li>Le panneau de droite a cinq onglets : <strong>Scène</strong>, <strong>Rendu</strong>, <strong>Image</strong>, <strong>Sortie</strong>, <strong>Avancé</strong>. Dans Rendu, laissez <strong>Comme dans
+   Blender</strong>, ou prenez <strong>Brouillon rapide</strong> ou <strong>Qualité finale</strong>. Un point signale un réglage changé ; la flèche remet la valeur
+   du fichier. Sélectionnez plusieurs lignes pour les changer ensemble. Votre fichier Blender n'est jamais modifié.</li>
+<li><strong>Tester une image</strong> rend une seule image avec ces réglages : vous voyez le résultat et la durée prévue avant de lancer.</li>
+<li><strong>Lancer les rendus</strong>. L'aperçu montre la dernière image ; un clic l'agrandit. Dessous, une barre par image : plus elle est haute,
+   plus l'image a pris de temps, rouge si elle a échoué. Cliquez une barre pour voir son image.</li>
+</ol>
+<p>Sans réglage, les images vont dans <code>Téléchargements\Orbit\Rendus</code>.</p>
+<ul>
+<li><strong>Plantage</strong> : Orbit relance Blender et reprend à l'image manquante. Après trois échecs, il saute cette image et le signale.</li>
+<li><strong>Pause</strong> : à la main, depuis l'icône près de l'horloge, ou toute seule quand un jeu passe devant. Le rendu repart quand vous
+  quittez le jeu.</li>
+<li><strong>Vidéo à la fin</strong> : MP4, ou ProRes 4444 pour garder la transparence, avec le son de la scène.</li>
+<li><strong>À la fin</strong> : ne rien faire, mettre en veille, éteindre le PC ou fermer Orbit. La flèche à côté de <strong>Lancer les rendus</strong> programme l'heure de départ.</li>
+<li><strong>Téléphone</strong> : l'icône téléphone affiche un QR code pour voir la dernière image, suivre la file et la mettre en pause, sur le même Wi-Fi.</li>
+<li><strong>Depuis Blender</strong> : dans les réglages de la file, <strong>Relier Blender</strong> ajoute « Send to Orbit's render queue » au menu Render.</li>
+<li><strong>Clic droit</strong> (ou « ⋯ ») sur une ligne : une ligne par scène, par caméra ou par calque, couleur, tout refaire, montrer le dossier.</li>
+<li><strong>Nom de la file</strong>, en haut : changer de file, en créer, la renommer, l'enregistrer dans un fichier.</li>
+</ul>
+<p>Raccourcis : ↑ ↓ choisir, A tout choisir, Maj D dupliquer, M désactiver, Suppr retirer, Ctrl R refaire, Alt R relire le fichier.</p>
+<p>Un fichier peut contenir des scripts : Orbit les bloque. Autorisez-les seulement pour un fichier de confiance.</p>
 <h2 id="matériaux-pbr">Matériaux PBR</h2>
 <p>Transforme <strong>une seule photo</strong> d'une surface (bois, pierre, béton, tissu…) en <strong>matériau PBR complet</strong>, prêt pour
 Blender, Unreal, Unity ou Substance. Fait partie d'<a href="premium.html">Orbit Premium</a> ; carte NVIDIA requise.</p>
@@ -313,19 +392,21 @@ version modifiée. <strong>Réinitialiser</strong> dans la barre de réparation 
   </main>
   <aside class="toc"><p>Sur cette page</p><ul><li><a href="#interpolateur-ia">Interpolateur IA</a></li>
 <li><a href="#topaz-video-ai">Topaz Video AI</a></li>
+<li><a href="#vidéo-ia">Vidéo IA</a></li>
 <li><a href="#paint-a-plate">Paint a plate</a></li>
 <li><a href="#ia-création-3d">IA Création 3D</a></li>
 <li><a href="#bibliothèque-3d">Bibliothèque 3D</a></li>
+<li><a href="#file-de-rendus">File de rendus</a></li>
 <li><a href="#matériaux-pbr">Matériaux PBR</a></li>
 <li><a href="#mocap-ia">Mocap IA</a></li></ul></aside>
 </div>
 <footer class="foot">
   <span><img src="logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.14.0</span>
+  <span>v1.16.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Les noms et logos cités (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) appartiennent à leurs propriétaires ; ils désignent ici des sites et des logiciels compatibles.</small>
 </footer>
-<script src="pages.js?v=1798663255" defer></script>
-<script src="site.js?v=1798663255" defer></script>
+<script src="pages.js?v=1798811272" defer></script>
+<script src="site.js?v=1798811272" defer></script>
 </body>
 </html>

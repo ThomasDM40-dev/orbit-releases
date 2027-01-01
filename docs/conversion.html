@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Conversion — Orbit</title>
 <link rel="icon" href="logos/orbit.png">
-<link rel="stylesheet" href="style.css?v=1798663255">
+<link rel="stylesheet" href="style.css?v=1798811272">
 </head>
 <body>
 <a class="skip" href="#content">Aller au contenu</a>
@@ -55,18 +55,18 @@ fichier et propose les formats de sortie possibles.</p>
 <tbody>
 <tr>
 <td>Vidéo</td>
-<td>MP4, MKV, MOV, AVI, WEBM…</td>
-<td>MP4, MOV, ProRes, MKV, WEBM, AVI, GIF, ou extraction audio (MP3, WAV, FLAC, M4A)</td>
+<td>MP4, MKV, MOV, AVI, WEBM, WMV, FLV, MTS, VOB, MXF, 3GP…</td>
+<td>MP4, MOV, ProRes, DNxHR, MKV, WEBM, AVI, WMV, MPG, TS, FLV, OGV, 3GP ; image animée (GIF, WEBP, APNG) ; son seul (MP3, WAV, FLAC, M4A, AAC, OGG, OPUS, AIFF, AC3)</td>
 </tr>
 <tr>
 <td>Audio</td>
-<td>MP3, WAV, FLAC, M4A, OGG…</td>
-<td>WAV, MP3, FLAC, AAC, OGG, OPUS, M4A, avec modification des tags (titre, artiste, album, année, pochette)</td>
+<td>MP3, WAV, FLAC, M4A, OGG, AIFF, WMA, AC3, AMR, CAF, APE…</td>
+<td>WAV, MP3, FLAC, AAC, OGG, OPUS, M4A, ALAC, AIFF, WMA, AC3, MP2, CAF, avec modification des tags (titre, artiste, album, année, pochette)</td>
 </tr>
 <tr>
 <td>Image</td>
-<td>JPG, PNG, WEBP, HEIC, TIFF, BMP…</td>
-<td>PNG, JPG, WEBP, AVIF, TIFF, BMP</td>
+<td>JPG, PNG, WEBP, TIFF, BMP, HEIC, photos RAW (CR2, NEF, ARW, DNG…), SVG, PSD, EXR, HDR, TGA, JPEG XL…</td>
+<td>PNG, JPG, WEBP, AVIF, HEIC, GIF, PDF, PSD, TIFF, BMP, ICO, EXR, HDR, TGA, JPEG 2000, QOI, PPM</td>
 </tr>
 <tr>
 <td>LUT</td>
@@ -75,18 +75,38 @@ fichier et propose les formats de sortie possibles.</p>
 </tr>
 <tr>
 <td>Polices</td>
-<td>TTF, OTF</td>
-<td>TTF, WOFF, WOFF2</td>
+<td>TTF, OTF, WOFF, WOFF2, EOT</td>
+<td>TTF, WOFF, WOFF2, EOT</td>
 </tr>
 <tr>
 <td>3D</td>
-<td>FBX, OBJ, GLB, GLTF, STL, PLY, DAE…</td>
-<td>GLB, OBJ, STL, PLY</td>
+<td>FBX, OBJ, GLB, GLTF, STL, PLY, DAE, 3DS, OFF, 3MF, DXF</td>
+<td>GLB, OBJ, STL, PLY, 3MF</td>
+</tr>
+<tr>
+<td>PDF</td>
+<td>PDF</td>
+<td>images (JPG, PNG, WEBP), DOCX, HTML, Markdown, TXT, EPUB, RTF</td>
 </tr>
 <tr>
 <td>Documents</td>
-<td>DOCX, XLSX, Markdown</td>
-<td>PDF, HTML</td>
+<td>DOCX, DOC, ODT, RTF, PPTX, PPT, EPUB, HTML, Markdown, TXT</td>
+<td>PDF, DOCX, HTML, Markdown, TXT, EPUB, RTF</td>
+</tr>
+<tr>
+<td>Tableurs</td>
+<td>XLSX, XLS, XLSB, ODS, CSV, TSV, JSON</td>
+<td>PDF, XLSX, XLS, ODS, CSV, TSV, JSON, HTML, Markdown</td>
+</tr>
+<tr>
+<td>Sous-titres</td>
+<td>SRT, VTT, ASS, SSA, SBV, LRC</td>
+<td>SRT, VTT, ASS, LRC, TTML, TXT</td>
+</tr>
+<tr>
+<td>Archives</td>
+<td>ZIP, 7Z, RAR, TAR, TAR.GZ, CAB, ISO…</td>
+<td>ZIP, 7Z, TAR, TAR.GZ</td>
 </tr>
 <tr>
 <td>After Effects</td>
@@ -95,6 +115,16 @@ fichier et propose les formats de sortie possibles.</p>
 </tr>
 </tbody>
 </table>
+<h3 id="pdf-et-documents">PDF et documents</h3>
+<ul>
+<li><strong>PDF vers image</strong> : une image par page. À partir de deux pages, elles vont dans un dossier à côté du fichier.</li>
+<li><strong>PDF vers Word, texte ou EPUB</strong> : Orbit reprend le texte et les titres, pas la mise en page ni les images. Si le PDF
+  est un scan, Windows reconnaît le texte dans l'image des pages : relisez le résultat.</li>
+<li><strong>Word et PowerPoint vers PDF</strong> : si Microsoft Office est installé, Orbit l'utilise en arrière-plan pour garder la mise
+  en page exacte. Sinon il s'en charge seul, avec une mise en page simple. Les vieux formats DOC et PPT demandent Office.</li>
+<li><strong>HEIC, RAW et JPEG XL</strong> : Orbit utilise les extensions d'image de Windows (gratuites dans le Microsoft Store, HEVC
+  parfois payante). S'il en manque une, la ligne indique laquelle.</li>
+</ul>
 <h3 id="les-réglages-vidéo">Les réglages vidéo</h3>
 <p>Sélectionnez un fichier vidéo pour voir ses réglages :</p>
 <ul>
@@ -157,11 +187,11 @@ d'activité</strong> montre le détail d'un encodage.</p>
 </div>
 <footer class="foot">
   <span><img src="logos/orbit.png" alt="" width="20" height="20"> Orbit</span>
-  <span>v1.14.0</span>
+  <span>v1.16.0</span>
   <a href="https://github.com/ThomasDM40-dev/orbit-releases/releases">GitHub</a>
   <small>Les noms et logos cités (YouTube, Spotify, Discord, Topaz, HandBrake, After Effects…) appartiennent à leurs propriétaires ; ils désignent ici des sites et des logiciels compatibles.</small>
 </footer>
-<script src="pages.js?v=1798663255" defer></script>
-<script src="site.js?v=1798663255" defer></script>
+<script src="pages.js?v=1798811272" defer></script>
+<script src="site.js?v=1798811272" defer></script>
 </body>
 </html>
